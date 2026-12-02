@@ -1,0 +1,310 @@
+{
+  "subject": "TT",
+  "basePath": "/figures/tt/",
+  "totalImageFiles": 100,
+  "matchedQidCount": 100,
+  "unmatchedQidCount": 0,
+  "matchedByQid": {
+    "7": [
+      "/figures/tt/7.png"
+    ],
+    "8": [
+      "/figures/tt/8.png"
+    ],
+    "12": [
+      "/figures/tt/12.png"
+    ],
+    "20": [
+      "/figures/tt/20.png"
+    ],
+    "21": [
+      "/figures/tt/21.png"
+    ],
+    "22": [
+      "/figures/tt/22.png"
+    ],
+    "23": [
+      "/figures/tt/23.png"
+    ],
+    "24": [
+      "/figures/tt/24.png"
+    ],
+    "31": [
+      "/figures/tt/31.png"
+    ],
+    "35": [
+      "/figures/tt/35.png"
+    ],
+    "36": [
+      "/figures/tt/36.png"
+    ],
+    "37": [
+      "/figures/tt/37.png"
+    ],
+    "40": [
+      "/figures/tt/40.png"
+    ],
+    "41": [
+      "/figures/tt/41.png"
+    ],
+    "43": [
+      "/figures/tt/43.png"
+    ],
+    "48": [
+      "/figures/tt/48.png"
+    ],
+    "49": [
+      "/figures/tt/49.png"
+    ],
+    "50": [
+      "/figures/tt/50.png"
+    ],
+    "51": [
+      "/figures/tt/51.png"
+    ],
+    "52": [
+      "/figures/tt/52.png"
+    ],
+    "66": [
+      "/figures/tt/66.png"
+    ],
+    "67": [
+      "/figures/tt/67.png"
+    ],
+    "72": [
+      "/figures/tt/72.png"
+    ],
+    "78": [
+      "/figures/tt/78.png"
+    ],
+    "87": [
+      "/figures/tt/87.png"
+    ],
+    "89": [
+      "/figures/tt/89.png"
+    ],
+    "111": [
+      "/figures/tt/111.png"
+    ],
+    "112": [
+      "/figures/tt/112.png"
+    ],
+    "113": [
+      "/figures/tt/113.png"
+    ],
+    "114": [
+      "/figures/tt/114.png"
+    ],
+    "116": [
+      "/figures/tt/116.png"
+    ],
+    "134": [
+      "/figures/tt/134.png"
+    ],
+    "138": [
+      "/figures/tt/138.png"
+    ],
+    "139": [
+      "/figures/tt/139.png"
+    ],
+    "140": [
+      "/figures/tt/140.png"
+    ],
+    "141": [
+      "/figures/tt/141.png"
+    ],
+    "145": [
+      "/figures/tt/145.png"
+    ],
+    "147": [
+      "/figures/tt/147.png"
+    ],
+    "148": [
+      "/figures/tt/148.png"
+    ],
+    "149": [
+      "/figures/tt/149.png"
+    ],
+    "150": [
+      "/figures/tt/150.png"
+    ],
+    "151": [
+      "/figures/tt/151.png"
+    ],
+    "159": [
+      "/figures/tt/159.png"
+    ],
+    "160": [
+      "/figures/tt/160.png"
+    ],
+    "164": [
+      "/figures/tt/164.png"
+    ],
+    "178": [
+      "/figures/tt/178.png"
+    ],
+    "191": [
+      "/figures/tt/191.png"
+    ],
+    "193": [
+      "/figures/tt/193.png"
+    ],
+    "195": [
+      "/figures/tt/195.png"
+    ],
+    "196": [
+      "/figures/tt/196.png"
+    ],
+    "198": [
+      "/figures/tt/198.png"
+    ],
+    "199": [
+      "/figures/tt/199.png"
+    ],
+    "200": [
+      "/figures/tt/200.png"
+    ],
+    "201": [
+      "/figures/tt/201.png"
+    ],
+    "202": [
+      "/figures/tt/202.png"
+    ],
+    "220": [
+      "/figures/tt/220.png"
+    ],
+    "240": [
+      "/figures/tt/240.png"
+    ],
+    "241": [
+      "/figures/tt/241.png"
+    ],
+    "246": [
+      "/figures/tt/246.png"
+    ],
+    "256": [
+      "/figures/tt/256.png"
+    ],
+    "272": [
+      "/figures/tt/272.png"
+    ],
+    "273": [
+      "/figures/tt/273.png"
+    ],
+    "274": [
+      "/figures/tt/274.png"
+    ],
+    "276": [
+      "/figures/tt/276.png"
+    ],
+    "277": [
+      "/figures/tt/277.png"
+    ],
+    "278": [
+      "/figures/tt/278.png"
+    ],
+    "286": [
+      "/figures/tt/286.png"
+    ],
+    "292": [
+      "/figures/tt/292.png"
+    ],
+    "300": [
+      "/figures/tt/300.png"
+    ],
+    "306": [
+      "/figures/tt/306.png"
+    ],
+    "307": [
+      "/figures/tt/307.png"
+    ],
+    "308": [
+      "/figures/tt/308.png"
+    ],
+    "316": [
+      "/figures/tt/316.png"
+    ],
+    "317": [
+      "/figures/tt/317.png"
+    ],
+    "342": [
+      "/figures/tt/342.png"
+    ],
+    "343": [
+      "/figures/tt/343.png"
+    ],
+    "347": [
+      "/figures/tt/347.png"
+    ],
+    "354": [
+      "/figures/tt/354.png"
+    ],
+    "355": [
+      "/figures/tt/355.png"
+    ],
+    "359": [
+      "/figures/tt/359.png"
+    ],
+    "364": [
+      "/figures/tt/364.png"
+    ],
+    "396": [
+      "/figures/tt/396.png"
+    ],
+    "409": [
+      "/figures/tt/409.png"
+    ],
+    "412": [
+      "/figures/tt/412.png"
+    ],
+    "413": [
+      "/figures/tt/413.png"
+    ],
+    "421": [
+      "/figures/tt/421.png"
+    ],
+    "422": [
+      "/figures/tt/422.png"
+    ],
+    "438": [
+      "/figures/tt/438.png"
+    ],
+    "440": [
+      "/figures/tt/440.png"
+    ],
+    "446": [
+      "/figures/tt/446.png"
+    ],
+    "448": [
+      "/figures/tt/448.png"
+    ],
+    "449": [
+      "/figures/tt/449.png"
+    ],
+    "455": [
+      "/figures/tt/455.png"
+    ],
+    "466": [
+      "/figures/tt/466.png"
+    ],
+    "474": [
+      "/figures/tt/474.png"
+    ],
+    "476": [
+      "/figures/tt/476.png"
+    ],
+    "478": [
+      "/figures/tt/478.png"
+    ],
+    "480": [
+      "/figures/tt/480.png"
+    ],
+    "484": [
+      "/figures/tt/484.png"
+    ],
+    "486": [
+      "/figures/tt/486.png"
+    ]
+  },
+  "unmatchedByQid": {}
+}

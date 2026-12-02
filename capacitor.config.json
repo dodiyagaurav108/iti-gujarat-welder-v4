@@ -1,0 +1,10 @@
+{
+  "appId": "in.iti.porbandar.weldercbt",
+  "appName": "ITI Welder CBT",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0F294A"
+  }
+}

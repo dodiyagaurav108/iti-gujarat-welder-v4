@@ -1,0 +1,5406 @@
+[
+  {
+    "uid": "ES::545",
+    "subject": "ES",
+    "qid": "545",
+    "questionEn": "To be in a job or work is ________.",
+    "questionGu": "નોકરી કે કામમાં રહેવું એ છે _______",
+    "options": [
+      {
+        "textEn": "knowledge",
+        "textGu": "જ્ઞાાન"
+      },
+      {
+        "textEn": "aptitude",
+        "textGu": "યોગ્યતા"
+      },
+      {
+        "textEn": "employ",
+        "textGu": "રોજગાર"
+      },
+      {
+        "textEn": "skill",
+        "textGu": "કૌશલ્ય"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::546",
+    "subject": "ES",
+    "qid": "546",
+    "questionEn": "A person with a growth mindset is always willing to __________.",
+    "questionGu": "વૃદ્ધિની માનસિકતા ધરાવતી વ્યક્તિ હંમેશા _______ તૈયાર હોય છે.",
+    "options": [
+      {
+        "textEn": "grow, change, learn",
+        "textGu": "વધો, બદલો, શીખો"
+      },
+      {
+        "textEn": "become rich",
+        "textGu": "શ્રીમંત બનો"
+      },
+      {
+        "textEn": "relax",
+        "textGu": "આરામ કરો"
+      },
+      {
+        "textEn": "keep quiet",
+        "textGu": "શાંતિ જાળવો"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::547",
+    "subject": "ES",
+    "qid": "547",
+    "questionEn": "Jobs that have become outdated in the past 5 years __________.",
+    "questionGu": "છેલ્લા 5 વર્ષમાં જૂની થઈ ગયેલી નોકરીઓ _______",
+    "options": [
+      {
+        "textEn": "Swiggy",
+        "textGu": "Swiggy"
+      },
+      {
+        "textEn": "STD booth",
+        "textGu": "STD booth"
+      },
+      {
+        "textEn": "Ola",
+        "textGu": "Ola"
+      },
+      {
+        "textEn": "Uber",
+        "textGu": "Uber"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::548",
+    "subject": "ES",
+    "qid": "548",
+    "questionEn": "Ethics means __________.",
+    "questionGu": "નૈતિકતા એટલે _______",
+    "options": [
+      {
+        "textEn": "not relevant to society",
+        "textGu": "સમાજ સાથે સંબંધિત નથી"
+      },
+      {
+        "textEn": "name of a city",
+        "textGu": "એક શહેરનું નામ"
+      },
+      {
+        "textEn": "decide what is right and wrong for a human conduct",
+        "textGu": "માનવ વર્તન માટે શું સાચું અને ખોટું તે નક્કીી કરો"
+      },
+      {
+        "textEn": "employability skills",
+        "textGu": "રોજગાર કુશળતા"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::549",
+    "subject": "ES",
+    "qid": "549",
+    "questionEn": "Values are _________.",
+    "questionGu": "મૂલ્યો છે _______",
+    "options": [
+      {
+        "textEn": "motivates our attitude and action",
+        "textGu": "આપણા વલણ અને કાર્યને પ્રેરિત કરે છે"
+      },
+      {
+        "textEn": "all have same value",
+        "textGu": "બધાની સમાન કિંમત છે"
+      },
+      {
+        "textEn": "not punctual",
+        "textGu": "સમયના પાબંદ નથી"
+      },
+      {
+        "textEn": "very costly",
+        "textGu": "ખૂબ ખર્ચાળ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::550",
+    "subject": "ES",
+    "qid": "550",
+    "questionEn": "________ is a brief statement about purpose and principles of the Constitution.",
+    "questionGu": "_______ બંધારણના હેતુ અને સિદ્ધાંતો વિશેનું સંક્ષિપ્ત નિવેદન છે.",
+    "options": [
+      {
+        "textEn": "Syllabus",
+        "textGu": "સિલેબસ"
+      },
+      {
+        "textEn": "Unit",
+        "textGu": "એકમ"
+      },
+      {
+        "textEn": "The preamble",
+        "textGu": "પ્રસ્તાવના"
+      },
+      {
+        "textEn": "Module",
+        "textGu": "મોડ્યુલ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::551",
+    "subject": "ES",
+    "qid": "551",
+    "questionEn": "_______ is major changes takes place in manufacturing sector.",
+    "questionGu": "_______ ઉત્પાદન ક્ષેત્રમાં મોટા ફેરફારો થાય છે.",
+    "options": [
+      {
+        "textEn": "Water revolution",
+        "textGu": "જળ ક્રાંતિ"
+      },
+      {
+        "textEn": "Industry revolution",
+        "textGu": "ઉદ્યોોગ ક્રાંતિ"
+      },
+      {
+        "textEn": "Food revolution",
+        "textGu": "ખાદ્ય ક્રાંતિ"
+      },
+      {
+        "textEn": "Green revolution",
+        "textGu": "હરિયાળી ક્રાંતિ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::552",
+    "subject": "ES",
+    "qid": "552",
+    "questionEn": "1st industrial revolution started in ________.",
+    "questionGu": "1લી ઔદ્યોોગિક ક્રાંાંતિની શરૂઆત _______",
+    "options": [
+      {
+        "textEn": "20th century",
+        "textGu": "20 મી સદી"
+      },
+      {
+        "textEn": "19th century",
+        "textGu": "19 મી સદી"
+      },
+      {
+        "textEn": "21st century",
+        "textGu": "21મી સદી"
+      },
+      {
+        "textEn": "18th century",
+        "textGu": "18મી સદી"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::553",
+    "subject": "ES",
+    "qid": "553",
+    "questionEn": "Hard Skill __________.",
+    "questionGu": "હાર્ડ સ્કીલ __________।",
+    "options": [
+      {
+        "textEn": "Stress Management",
+        "textGu": "સ્ટ્રેસ મેનેજમેન્ટ"
+      },
+      {
+        "textEn": "Time management",
+        "textGu": "ટાઈમ મેનેજમેન્ટ"
+      },
+      {
+        "textEn": "Running",
+        "textGu": "રનિંગ"
+      },
+      {
+        "textEn": "Spoken english",
+        "textGu": "સ્પોકન અંગ્રેજી"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::554",
+    "subject": "ES",
+    "qid": "554",
+    "questionEn": "Most suitable term for Time management is _________.",
+    "questionGu": "ટાઈમ મેનેજમેન્ટ માટે સૌથી યોગ્ય ટર્મ _________ છે।",
+    "options": [
+      {
+        "textEn": "Time Budgeting",
+        "textGu": "સમય બજેટ"
+      },
+      {
+        "textEn": "Hard skill",
+        "textGu": "હાર્ડ સ્કિલ"
+      },
+      {
+        "textEn": "Problem solving",
+        "textGu": "સમસ્યાનું નિરાકરણ"
+      },
+      {
+        "textEn": "Managing time",
+        "textGu": "સમયનું સંચાલન"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::555",
+    "subject": "ES",
+    "qid": "555",
+    "questionEn": "A resume should be ___________.",
+    "questionGu": "રેઝ્યૂમે _________હોવું જોઈએ",
+    "options": [
+      {
+        "textEn": "fancy and colourful",
+        "textGu": "ફેન્સી અને રંગીન"
+      },
+      {
+        "textEn": "short and precise",
+        "textGu": "ટૂંકો અને ચોક્કસ"
+      },
+      {
+        "textEn": "having long and detailed information",
+        "textGu": "લાંબો અને વિગતવાર માહિતી"
+      },
+      {
+        "textEn": "having acronyms and abbreviation",
+        "textGu": "ટૂંકાક્ષર અને સંક્ષેપ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::556",
+    "subject": "ES",
+    "qid": "556",
+    "questionEn": "A written description of duties and responsibilities to be carried out in a job is called ___________.",
+    "questionGu": "નોકરીમાં કરવાની ફરજો અને જવાબદારીઓનું લેખિત વર્ણન _________કહેવામાં આવે છે",
+    "options": [
+      {
+        "textEn": "resume",
+        "textGu": "રેઝ્યૂમે"
+      },
+      {
+        "textEn": "CV",
+        "textGu": "CV"
+      },
+      {
+        "textEn": "job description",
+        "textGu": "જોબ વર્ણન"
+      },
+      {
+        "textEn": "job application",
+        "textGu": "નોકરી માટેની અરજી"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::557",
+    "subject": "ES",
+    "qid": "557",
+    "questionEn": "After receiving interview call, what is the next step?",
+    "questionGu": "ઇન્ટરવ્યુ નું કોલ પ્રાપ્ત કર્યા પછી, આગળનું પગલું શું છે?",
+    "options": [
+      {
+        "textEn": "Prepare the resume",
+        "textGu": "રેઝ્યૂમે તૈયાર કરવો"
+      },
+      {
+        "textEn": "Appear at interview",
+        "textGu": "ઇન્ટરવ્યૂ પર"
+      },
+      {
+        "textEn": "Send resume",
+        "textGu": "રેઝ્યૂમે મોકલવો"
+      },
+      {
+        "textEn": "Send application letter",
+        "textGu": "આવેદન પત્ર મોકલો"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::558",
+    "subject": "ES",
+    "qid": "558",
+    "questionEn": "Choose suitable “wh” word for the given sentence. “___________ animal do you like?”",
+    "questionGu": "આપેલ વાક્ય માટે યોગ્ય “wh” શબ્દ પસંદ કરો. “___________ animal do you like?”",
+    "options": [
+      {
+        "textEn": "Why",
+        "textGu": "Why"
+      },
+      {
+        "textEn": "Where",
+        "textGu": "Where"
+      },
+      {
+        "textEn": "Which",
+        "textGu": "Which"
+      },
+      {
+        "textEn": "When",
+        "textGu": "When"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::559",
+    "subject": "ES",
+    "qid": "559",
+    "questionEn": "Choose the correct punctuation mark after the word “Rohan” in the given sentence. “Rohan David and Ram are\nplaying hide and seek”",
+    "questionGu": "આપેલા વાક્યમાં “રોહન” શબ્દ પછી સાચો વિરામચિહ્ન પસંદ કરો. “Rohan David and Ram are playing hide and seek”",
+    "options": [
+      {
+        "textEn": "Comma (,)",
+        "textGu": "અલ્પવિરામ (,)"
+      },
+      {
+        "textEn": "Hyphen (-)",
+        "textGu": "હાઇફન (-)"
+      },
+      {
+        "textEn": "Period (_)",
+        "textGu": "અવધિ (_)"
+      },
+      {
+        "textEn": "Slash (/)",
+        "textGu": "સ્લેશ (/)"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::560",
+    "subject": "ES",
+    "qid": "560",
+    "questionEn": "Choose the correct response of the given question. “At what time the program started”?",
+    "questionGu": "આપેલા પ્રશ્ન માટે યોગ્ય પ્રતિક્રિયા ચયન કરો। \"At what time the program started”?",
+    "options": [
+      {
+        "textEn": "In the hotel",
+        "textGu": "In the hotel"
+      },
+      {
+        "textEn": "At 10:30 AM",
+        "textGu": "At 10:30 AM"
+      },
+      {
+        "textEn": "During travelling",
+        "textGu": "During travelling"
+      },
+      {
+        "textEn": "On the table",
+        "textGu": "On the table"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::561",
+    "subject": "ES",
+    "qid": "561",
+    "questionEn": "Choose the correct tense of the verb. “I __________ music when I was child”.",
+    "questionGu": "ક્રિયાપદનો સાચો તંગ પસંદ કરો.“I __________ music when I was child”",
+    "options": [
+      {
+        "textEn": "had learnt",
+        "textGu": "had learnt"
+      },
+      {
+        "textEn": "learn",
+        "textGu": "learn"
+      },
+      {
+        "textEn": "am learning",
+        "textGu": "am learning"
+      },
+      {
+        "textEn": "will learn",
+        "textGu": "will learn"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::562",
+    "subject": "ES",
+    "qid": "562",
+    "questionEn": "Curriculum vitae is also known as ___________ .",
+    "questionGu": "કરીકુલમ વિટિએ ___________ તરીકે પણ ઓળખાય છે",
+    "options": [
+      {
+        "textEn": "job application form",
+        "textGu": "જોબ એપ્લિકેશન ફોર્મ"
+      },
+      {
+        "textEn": "resume",
+        "textGu": "રેઝ્યૂમે"
+      },
+      {
+        "textEn": "leave application",
+        "textGu": "રજા અરજી"
+      },
+      {
+        "textEn": "circular",
+        "textGu": "પરિપત્ર"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::563",
+    "subject": "ES",
+    "qid": "563",
+    "questionEn": "Fill in the blank with comparative adjective. “Your pencil is __________ than mine”.",
+    "questionGu": "તુલનાત્મક વિશેષણ સાથે ખાલી જગ્યા ભરો.“Your pencil is __________ than mine”",
+    "options": [
+      {
+        "textEn": "sharp",
+        "textGu": "sharp"
+      },
+      {
+        "textEn": "thick",
+        "textGu": "thick"
+      },
+      {
+        "textEn": "blunt",
+        "textGu": "blunt"
+      },
+      {
+        "textEn": "sharper",
+        "textGu": "sharper"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::564",
+    "subject": "ES",
+    "qid": "564",
+    "questionEn": "Fill in the blank with correct word. “They _________ good friends”.",
+    "questionGu": "સાચા શબ્દથી ખાલી જગ્યા ભરો. “They _________ good friends”",
+    "options": [
+      {
+        "textEn": "is",
+        "textGu": "is"
+      },
+      {
+        "textEn": "was",
+        "textGu": "was"
+      },
+      {
+        "textEn": "are",
+        "textGu": "are"
+      },
+      {
+        "textEn": "am",
+        "textGu": "am"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::565",
+    "subject": "ES",
+    "qid": "565",
+    "questionEn": "Fill in the blank with present progressive tense of the verb. “The train __________ through the tunnel”.",
+    "questionGu": "ક્રિયાપદના વર્તમાન પ્રગતિશીલ તાલીમ સાથે ખાલી જગ્યા ભરો.“The train __________ through the tunnel”",
+    "options": [
+      {
+        "textEn": "passed",
+        "textGu": "passed"
+      },
+      {
+        "textEn": "was passing",
+        "textGu": "was passing"
+      },
+      {
+        "textEn": "had passed",
+        "textGu": "had passed"
+      },
+      {
+        "textEn": "is passing",
+        "textGu": "is passing"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::566",
+    "subject": "ES",
+    "qid": "566",
+    "questionEn": "Fill in the blank with proper interrogative adjective. ___________ are you going",
+    "questionGu": "યોગ્ય પૂછપરછ વિશેષણ સાથે ખાલી જગ્યા ભરો. ___________ are you going?",
+    "options": [
+      {
+        "textEn": "Who",
+        "textGu": "Who"
+      },
+      {
+        "textEn": "What",
+        "textGu": "What"
+      },
+      {
+        "textEn": "Which",
+        "textGu": "Which"
+      },
+      {
+        "textEn": "Where",
+        "textGu": "Where"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::567",
+    "subject": "ES",
+    "qid": "567",
+    "questionEn": "Fill in the blank with proper pronoun. “I made this cake ___________”.",
+    "questionGu": "યોગ્ય સર્વનામ સાથે ખાલી જગ્યા ભરો.“I made this cake ___________”",
+    "options": [
+      {
+        "textEn": "itself",
+        "textGu": "itself"
+      },
+      {
+        "textEn": "myself",
+        "textGu": "myself"
+      },
+      {
+        "textEn": "himself",
+        "textGu": "himself"
+      },
+      {
+        "textEn": "yourself",
+        "textGu": "yourself"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::568",
+    "subject": "ES",
+    "qid": "568",
+    "questionEn": "Fill in the blank with proper pronoun. “She made this cake ___________”.",
+    "questionGu": "યોગ્ય સર્વનામ સાથે ખાલી જગ્યા ભરો.“She made this cake ___________”",
+    "options": [
+      {
+        "textEn": "itself",
+        "textGu": "itself"
+      },
+      {
+        "textEn": "himself",
+        "textGu": "himself"
+      },
+      {
+        "textEn": "herself",
+        "textGu": "herself"
+      },
+      {
+        "textEn": "myself",
+        "textGu": "myself"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::569",
+    "subject": "ES",
+    "qid": "569",
+    "questionEn": "Fill in the blank with suitable adjective for the given sentence “The little girl’s ___________ eyes revealed\nher mischief”.",
+    "questionGu": "આપેલ વાક્ય માટે યોગ્ય વિશેષણ સાથે ખાલી જગ્યા ભરો.“The little girl’s _______ eyes revealed her mischief”",
+    "options": [
+      {
+        "textEn": "weak",
+        "textGu": "weak"
+      },
+      {
+        "textEn": "twinkling",
+        "textGu": "twinkling"
+      },
+      {
+        "textEn": "chubby",
+        "textGu": "chubby"
+      },
+      {
+        "textEn": "short sighted",
+        "textGu": "short sighted"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::570",
+    "subject": "ES",
+    "qid": "570",
+    "questionEn": "Fill in the correct question word. “__________ is the speaker at the function”.",
+    "questionGu": "સાચો પ્રશ્ન શબ્દ ભરો. _________ is the speaker at the function”?",
+    "options": [
+      {
+        "textEn": "When",
+        "textGu": "When"
+      },
+      {
+        "textEn": "Who",
+        "textGu": "Who"
+      },
+      {
+        "textEn": "Why",
+        "textGu": "Why"
+      },
+      {
+        "textEn": "What",
+        "textGu": "What"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::571",
+    "subject": "ES",
+    "qid": "571",
+    "questionEn": "Re-arrange the following set of words into meaningful sentence. “teacher / school / worked / she / a / as”\n__________.",
+    "questionGu": "શબ્દોના સમૂહને અર્થપૂર્ણ વાક્યમાં ફરીથી ગોઠવો.“teacher / school / worked / she / a / as” _______",
+    "options": [
+      {
+        "textEn": "worked she as a school teacher",
+        "textGu": "worked she as a school teacher"
+      },
+      {
+        "textEn": "school worked as a she teacher",
+        "textGu": "school worked as a she teacher"
+      },
+      {
+        "textEn": "she teacher worked as a school",
+        "textGu": "she teacher worked as a school"
+      },
+      {
+        "textEn": "she worked as a school teacher",
+        "textGu": "she worked as a school teacher"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::572",
+    "subject": "ES",
+    "qid": "572",
+    "questionEn": "When you greet higher official’s such as Teacher, Instructor or Supervisor, you should use ___________.",
+    "questionGu": "જ્યાારે તમે ઉચ્ચ ઓફિશિયલ જેવા કે શિક્ષક, પ્રશિક્ષક અથવા સુપરવાઈઝરને અભિવાદન કરો છો, ત્યારે તમારે ___________ નો\nઉપયોગ કરવો જોઈએ",
+    "options": [
+      {
+        "textEn": "Hey",
+        "textGu": "Hey"
+      },
+      {
+        "textEn": "Good morning",
+        "textGu": "Good morning"
+      },
+      {
+        "textEn": "Hello",
+        "textGu": "Hello"
+      },
+      {
+        "textEn": "Hi",
+        "textGu": "Hi"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::573",
+    "subject": "ES",
+    "qid": "573",
+    "questionEn": "Which is a silent letter in the word “ANSWER”?",
+    "questionGu": "આ શબ્દમાં સાઇલેંટ લેટર કયો છે \"ANSWER\"?",
+    "options": [
+      {
+        "textEn": "S",
+        "textGu": "S"
+      },
+      {
+        "textEn": "E",
+        "textGu": "E"
+      },
+      {
+        "textEn": "W",
+        "textGu": "W"
+      },
+      {
+        "textEn": "R",
+        "textGu": "R"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::574",
+    "subject": "ES",
+    "qid": "574",
+    "questionEn": "Which one is a “Do’s” of discussion etiquettes?",
+    "questionGu": "ચર્ચા શિષ્ટાચારનું એક \"Do’s\" કયું છે?",
+    "options": [
+      {
+        "textEn": "Talk about irrelevant details",
+        "textGu": "અપ્રસ્તુત વિગતો વિશે વાત કવી"
+      },
+      {
+        "textEn": "Loose your temper",
+        "textGu": "તમારા સ્વભાવ ગુમાવવું"
+      },
+      {
+        "textEn": "Listen to others",
+        "textGu": "બીજાને સાંભળવું"
+      },
+      {
+        "textEn": "Use impolite or rude language",
+        "textGu": "અશિષ્ટ અથવા અસભ્ય ભાષાનો ઉપયોગ કરવો"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::575",
+    "subject": "ES",
+    "qid": "575",
+    "questionEn": "Which one is a brain of computer?",
+    "questionGu": "કમ્પ્યુટરનું મગજ કયું છે?",
+    "options": [
+      {
+        "textEn": "Keyboard",
+        "textGu": "કીબોર્ડ"
+      },
+      {
+        "textEn": "Monitor",
+        "textGu": "મોનિટર"
+      },
+      {
+        "textEn": "CPU",
+        "textGu": "સી.પી. યુ"
+      },
+      {
+        "textEn": "Hard disk",
+        "textGu": "હાર્ડ ડિસ્ક"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::576",
+    "subject": "ES",
+    "qid": "576",
+    "questionEn": "Which one is an exclamatory sentence?",
+    "questionGu": "કયુ એક અક્સકલેમેટ્રીી વાક્ય છે?",
+    "options": [
+      {
+        "textEn": "What a beautiful house it is!",
+        "textGu": "What a beautiful house it is!"
+      },
+      {
+        "textEn": "Your house is beautiful.",
+        "textGu": "Your house is beautiful."
+      },
+      {
+        "textEn": "Is it a beautiful house?",
+        "textGu": "Is it a beautiful house?"
+      },
+      {
+        "textEn": "It is a beautiful house.",
+        "textGu": "It is a beautiful house."
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::577",
+    "subject": "ES",
+    "qid": "577",
+    "questionEn": "Which one is NOT a conjunction?",
+    "questionGu": "કયો કંજંગ્શન નથી?",
+    "options": [
+      {
+        "textEn": "But",
+        "textGu": "But"
+      },
+      {
+        "textEn": "And",
+        "textGu": "And"
+      },
+      {
+        "textEn": "On",
+        "textGu": "On"
+      },
+      {
+        "textEn": "Or",
+        "textGu": "Or"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::578",
+    "subject": "ES",
+    "qid": "578",
+    "questionEn": "Which one is NOT a benefit of the role playing?",
+    "questionGu": "કયો એક ફાયદો ભૂમિકા ભજવવાનો નથી?",
+    "options": [
+      {
+        "textEn": "Develops boredom",
+        "textGu": "કંટાળાને વિકસાવે છે"
+      },
+      {
+        "textEn": "Builds confidence",
+        "textGu": "આત્મવિશ્વાાસ ઉભો કરે છે"
+      },
+      {
+        "textEn": "Develops creative problem-solving skill",
+        "textGu": "સર્જનાત્મક સમસ્યા હલ કરવાની કુશળતા વિકસાવે છે"
+      },
+      {
+        "textEn": "Develops listening skill",
+        "textGu": "સાંભળવાની કુશળતા વિકસાવે છે"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::579",
+    "subject": "ES",
+    "qid": "579",
+    "questionEn": "Which one is a vowel?",
+    "questionGu": "સ્વર કયો છે?",
+    "options": [
+      {
+        "textEn": "U",
+        "textGu": "U"
+      },
+      {
+        "textEn": "T",
+        "textGu": "T"
+      },
+      {
+        "textEn": "V",
+        "textGu": "V"
+      },
+      {
+        "textEn": "S",
+        "textGu": "S"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::580",
+    "subject": "ES",
+    "qid": "580",
+    "questionEn": "Which one of the following is a good office etiquette?",
+    "questionGu": "નીચેનામાંથી કયું સારું ઓફિસ શિષ્ટાચાર છે?",
+    "options": [
+      {
+        "textEn": "One should have fancy mobile ring tone",
+        "textGu": "ફેન્સી મોબાઇલ રિંગ ટોન હોવો જોઈએ"
+      },
+      {
+        "textEn": "One should dress formally",
+        "textGu": "કોઈએ ફોર્મલ પોશાક પહેરવો જોઈએ"
+      },
+      {
+        "textEn": "One should not be punctual to work",
+        "textGu": "કોઈએ કામ કરવા માટે નિયમિત ન હોવું જોઈએ"
+      },
+      {
+        "textEn": "One should litter one’s work place",
+        "textGu": "એકના કાર્યસ્થળ પર કચરા કરવો જોઈએ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::581",
+    "subject": "ES",
+    "qid": "581",
+    "questionEn": "Which punctuation mark should be used in the following sentence? Is there any site engineer here.",
+    "questionGu": "નીચેના વાક્યમાં કયા punctuation mark (વિરામચિહ્ન)નો ઉપયોગ કરવો જોઈએ? Is there any site engineer here",
+    "options": [
+      {
+        "textEn": ". (full stop)",
+        "textGu": ". (full stop)"
+      },
+      {
+        "textEn": "! (exclamation)",
+        "textGu": "! (exclamation)"
+      },
+      {
+        "textEn": "? (question mark)",
+        "textGu": "? (question mark)"
+      },
+      {
+        "textEn": ", (comma)",
+        "textGu": ", (comma)"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::582",
+    "subject": "ES",
+    "qid": "582",
+    "questionEn": "Which one of the following is a describing word?",
+    "questionGu": "નીચેનામાંથી કયો એક વર્ણન કરતો શબ્દ છે?",
+    "options": [
+      {
+        "textEn": "Soup",
+        "textGu": "સૂપ"
+      },
+      {
+        "textEn": "Repair",
+        "textGu": "સમારકામ"
+      },
+      {
+        "textEn": "Hot",
+        "textGu": "ગરમ"
+      },
+      {
+        "textEn": "Eat",
+        "textGu": "ખાવું"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::583",
+    "subject": "ES",
+    "qid": "583",
+    "questionEn": "When someone says 'Thank you' we should reply and say ______.",
+    "questionGu": "જ્યાારે કોઈ વ્યક્તિ 'Thank you (આભાર)' કહે ત્યારે આપણે જવાબ આપવો જોઈએ અને ________ કહેવું જોઈએ.",
+    "options": [
+      {
+        "textEn": "Bye-bye",
+        "textGu": "આવજો"
+      },
+      {
+        "textEn": "How are you?",
+        "textGu": "તમે કેમ છો?"
+      },
+      {
+        "textEn": "Thank you.",
+        "textGu": "આભાર"
+      },
+      {
+        "textEn": "You're welcome.",
+        "textGu": "ભલે પધાર્યા"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::584",
+    "subject": "ES",
+    "qid": "584",
+    "questionEn": "Choose the odd word.",
+    "questionGu": "odd (વિચિત્ર) શબ્દ પસંદ કરો.",
+    "options": [
+      {
+        "textEn": "thanks",
+        "textGu": "આભાર"
+      },
+      {
+        "textEn": "paper",
+        "textGu": "કાગળ"
+      },
+      {
+        "textEn": "sorry",
+        "textGu": "માફ કરશો"
+      },
+      {
+        "textEn": "please",
+        "textGu": "કૃપા કરીને"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::585",
+    "subject": "ES",
+    "qid": "585",
+    "questionEn": "I am a welder. I work with _________.",
+    "questionGu": "હું વેલ્ડર છું. હું _________ સાથે કામ કરુંં છું",
+    "options": [
+      {
+        "textEn": "laptops",
+        "textGu": "લેપટોપ"
+      },
+      {
+        "textEn": "nail polish",
+        "textGu": "નેઇલ પોલીશ"
+      },
+      {
+        "textEn": "robots",
+        "textGu": "રોબોટ્સ"
+      },
+      {
+        "textEn": "welding tools",
+        "textGu": "વેલ્ડીંગ સાધનો"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::586",
+    "subject": "ES",
+    "qid": "586",
+    "questionEn": "Today's weather is going to be _________.",
+    "questionGu": "આજનું હવામાન ___________ રહેશે.",
+    "options": [
+      {
+        "textEn": "hopeful",
+        "textGu": "આશાવાદી"
+      },
+      {
+        "textEn": "blue",
+        "textGu": "વાદળી"
+      },
+      {
+        "textEn": "warm",
+        "textGu": "ગરમ"
+      },
+      {
+        "textEn": "urgent",
+        "textGu": "અર્જન્ટ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::587",
+    "subject": "ES",
+    "qid": "587",
+    "questionEn": "The word 'when' denotes __________.",
+    "questionGu": "when (જ્યાારે)' શબ્દ ____________ નો અર્થ કરે છે",
+    "options": [
+      {
+        "textEn": "person",
+        "textGu": "વ્યક્તિ"
+      },
+      {
+        "textEn": "time",
+        "textGu": "સમય"
+      },
+      {
+        "textEn": "thing",
+        "textGu": "વસ્તુ"
+      },
+      {
+        "textEn": "place",
+        "textGu": "સ્થળ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::588",
+    "subject": "ES",
+    "qid": "588",
+    "questionEn": "Rahul enjoys __________ with his pet dog.",
+    "questionGu": "રાહુલ તેના પાલતુ કૂતરા સાથે ____________ નો આનંદ માણી રહ્યોો છે.",
+    "options": [
+      {
+        "textEn": "doing",
+        "textGu": "કરી રહ્યાા છીએ"
+      },
+      {
+        "textEn": "washing",
+        "textGu": "ધોવા"
+      },
+      {
+        "textEn": "playing",
+        "textGu": "રમતા"
+      },
+      {
+        "textEn": "writing",
+        "textGu": "લેખન"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::589",
+    "subject": "ES",
+    "qid": "589",
+    "questionEn": "Having a clear idea of our personality including strengths, weaknesses, thoughts, beliefs, motivation,\nvalues etc is called __________.",
+    "questionGu": "શક્તિઓ, નબળાઈઓ, વિચારો, માન્યતાઓ, પ્રેરણા, મૂલ્યો વગેરે સહિત આપણા વ્યક્તિત્વનો સ્પષ્ટ ખ્યાલ રાખવાને\n__________ કહેવાય છે.",
+    "options": [
+      {
+        "textEn": "belief",
+        "textGu": "માન્યતા"
+      },
+      {
+        "textEn": "threat",
+        "textGu": "ધમકી"
+      },
+      {
+        "textEn": "self awareness",
+        "textGu": "સ્વ જાગૃતિ"
+      },
+      {
+        "textEn": "myth",
+        "textGu": "દંતકથા"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::590",
+    "subject": "ES",
+    "qid": "590",
+    "questionEn": "___________ are the abilities and qualities you have as a person that helps you grow well in life and career.",
+    "questionGu": "___________ એ વ્યક્તિ તરીકે તમારી પાસે રહેલી ક્ષમતાઓ અને ગુણો છે જે તમને જીવન અને કારકિર્દીમાં સારી રીતે વિકાસ કરવામાં\nમદદ કરે છે.",
+    "options": [
+      {
+        "textEn": "Threats",
+        "textGu": "ધમકીઓ"
+      },
+      {
+        "textEn": "Opportunities",
+        "textGu": "તકો"
+      },
+      {
+        "textEn": "Personal strengths",
+        "textGu": "વ્યક્તિગત શક્તિઓ"
+      },
+      {
+        "textEn": "Personal weaknesses",
+        "textGu": "વ્યક્તિગત નબળાઈઓ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::591",
+    "subject": "ES",
+    "qid": "591",
+    "questionEn": "__________ are the qualities that are considered negative, and need to be worked on.",
+    "questionGu": "__________ એ એવા ગુણો છે જેને નકારાત્મક ગણવામાં આવે છે અને તેના પર કામ કરવાની જરૂર છે.",
+    "options": [
+      {
+        "textEn": "Opportunities",
+        "textGu": "તકો"
+      },
+      {
+        "textEn": "Threats",
+        "textGu": "ધમકીઓ"
+      },
+      {
+        "textEn": "Personal strengths",
+        "textGu": "વ્યક્તિગત શક્તિઓ"
+      },
+      {
+        "textEn": "Personal weaknesses",
+        "textGu": "વ્યક્તિગત નબળાઈઓ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::592",
+    "subject": "ES",
+    "qid": "592",
+    "questionEn": "Which of the following is an example of personal weakness?",
+    "questionGu": "નીચેનામાંથી કયું વ્યક્તિગત નબળાઈનું ઉદાહરણ છે?",
+    "options": [
+      {
+        "textEn": "Active",
+        "textGu": "સક્રિય"
+      },
+      {
+        "textEn": "Being lazy",
+        "textGu": "આળસુ બનવું"
+      },
+      {
+        "textEn": "Confidence",
+        "textGu": "આત્મવિશ્વાાસ"
+      },
+      {
+        "textEn": "Hard working",
+        "textGu": "ખુબ મહેનતું"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::593",
+    "subject": "ES",
+    "qid": "593",
+    "questionEn": "Goals are of 2 types __________.",
+    "questionGu": "લક્ષ્યોો 2 પ્રકારના હોય છે ________",
+    "options": [
+      {
+        "textEn": "fixed-term and non-fixed term goals",
+        "textGu": "ફિક્સ્ડ ટર્મ અને નોન-ફિક્સ ટર્મ ગોલ્સ"
+      },
+      {
+        "textEn": "rich and poor goals",
+        "textGu": "શ્રીીમંત અને ગરીબ લક્ષ્યોો"
+      },
+      {
+        "textEn": "good and bad goals",
+        "textGu": "સારા અને ખરાબ લક્ષ્યોો"
+      },
+      {
+        "textEn": "long-term and short-term goals",
+        "textGu": "લાંબા ગાળાના અને ટૂંકા ગાળાના લક્ષ્યોો"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::594",
+    "subject": "ES",
+    "qid": "594",
+    "questionEn": "What is stress?",
+    "questionGu": "તણાવ શું છે?",
+    "options": [
+      {
+        "textEn": "Feeling of joy",
+        "textGu": "આનંદની લાગણી"
+      },
+      {
+        "textEn": "Feeling of frustration / disappointment",
+        "textGu": "હતાશા/નિરાશાની લાગણી"
+      },
+      {
+        "textEn": "Feeling of delight",
+        "textGu": "આનંદની અનુભૂતિ થાય"
+      },
+      {
+        "textEn": "Feeling of surprise",
+        "textGu": "આશ્ચર્યની લાગણી"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::595",
+    "subject": "ES",
+    "qid": "595",
+    "questionEn": "Which of these is a sign of good stress?",
+    "questionGu": "આમાંથી કયું સારા તણાવની નિશાની છે?",
+    "options": [
+      {
+        "textEn": "It makes you doubt yourself",
+        "textGu": "તે તમને તમારી જાત પર શંકા કરે છે"
+      },
+      {
+        "textEn": "Does not lead to long-term tension, loss of sleep",
+        "textGu": "લાંબા ગાળાના તણાવ, ઊંઘની ખોટ તરફ દોરી જતું નથી"
+      },
+      {
+        "textEn": "It prevents you from pursuing your goals",
+        "textGu": "તે તમને તમારા ધ્યેયોને અનુસરતા અટકાવે છે"
+      },
+      {
+        "textEn": "Makes you physically ill or causes pain",
+        "textGu": "તમને શારીરિક રીતે બીમાર બનાવે છે અથવા પીડાનું કારણ બને છે"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::596",
+    "subject": "ES",
+    "qid": "596",
+    "questionEn": "What is mindfulness?",
+    "questionGu": "માઇન્ડફુલનેસ શું છે?",
+    "options": [
+      {
+        "textEn": "It is the word used to describe people who are full of thoughts",
+        "textGu": "તે એવા લોકોનું વર્ણન કરવા માટે વપરાતો શબ્દ છે જેઓ વિચારોથી ભરેલા છે."
+      },
+      {
+        "textEn": "It is the technique of not minding anything",
+        "textGu": "તે કંઈપણ વાંધો ન કરવાની તકનીક છે."
+      },
+      {
+        "textEn": "It is about sharpening your brain",
+        "textGu": "તે તમારા મગજને તીક્ષ્ણ બનાવવા વિશે છે."
+      },
+      {
+        "textEn": "It is the ability to be fully present in a moment",
+        "textGu": "તે એક ક્ષણમાં સંપૂર્ણ રીતે હાજર રહેવાની ક્ષમતા છે."
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::597",
+    "subject": "ES",
+    "qid": "597",
+    "questionEn": "Which of the following is true about stress?",
+    "questionGu": "તણાવ વિશે નીચેનામાંથી કયું સાચું છે?",
+    "options": [
+      {
+        "textEn": "Stress can be managed",
+        "textGu": "તણાવને નિયંત્રિત કરી શકાય છે"
+      },
+      {
+        "textEn": "Stress cannot be controlled",
+        "textGu": "તણાવને કાબૂમાં રાખી શકાતો નથી"
+      },
+      {
+        "textEn": "Stress can not be decreased",
+        "textGu": "તણાવ ઓછો થઈ શકતો નથી"
+      },
+      {
+        "textEn": "All of the above",
+        "textGu": "ઉપરોક્ત તમામ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::598",
+    "subject": "ES",
+    "qid": "598",
+    "questionEn": "Which of the following statements is true?",
+    "questionGu": "નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      {
+        "textEn": "We need to pursue a course to even solve a simple problem",
+        "textGu": "અમારે એક સરળ સમસ્યાને ઉકેલવા માટે પણ કોર્સ કરવાની જરૂર છે"
+      },
+      {
+        "textEn": "The more problems you solve, the better you will get at problem solving!",
+        "textGu": "તમે જેટલી વધુ સમસ્યાઓ હલ કરશો, તેટલી સારી રીતે તમે સમસ્યાનું નિરાકરણ મેળવશો!"
+      },
+      {
+        "textEn": "Only experts can solve any problem",
+        "textGu": "માત્ર નિષ્ણાતો કોઈપણ સમસ્યા હલ કરી શકે છે"
+      },
+      {
+        "textEn": "It is not important to solve any problem",
+        "textGu": "કોઈપણ સમસ્યાનો ઉકેલ લાવવા માટે તે મહત્વનું નથી"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::599",
+    "subject": "ES",
+    "qid": "599",
+    "questionEn": "Which of these should be considered while making decisions?",
+    "questionGu": "નિર્ણય લેતી વખતે આમાંથી કયું ધ્યાન રાખવું જોઈએ?",
+    "options": [
+      {
+        "textEn": "The rules of your community",
+        "textGu": "તમારા સમુદાયના નિયમો"
+      },
+      {
+        "textEn": "Your mood",
+        "textGu": "તમારો મૂડ"
+      },
+      {
+        "textEn": "Your personal priorities",
+        "textGu": "તમારી વ્યક્તિગત પ્રાથમિકતાઓ."
+      },
+      {
+        "textEn": "The choices of your friends",
+        "textGu": "તમારા મિત્રોની પસંદગીઓ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::600",
+    "subject": "ES",
+    "qid": "600",
+    "questionEn": "Which of these is the full form of SWOT?",
+    "questionGu": "આમાંથી કયું SWOT નું પૂર્ણ સ્વરૂપ છે?",
+    "options": [
+      {
+        "textEn": "Special Wellness Organization Theme",
+        "textGu": "Special Wellness Organization Theme"
+      },
+      {
+        "textEn": "Speak Work Openly Together",
+        "textGu": "Speak Work Openly Together"
+      },
+      {
+        "textEn": "Strong World Olympic Team",
+        "textGu": "Strong World Olympic Team"
+      },
+      {
+        "textEn": "Strength Weakness Opportunity Threat",
+        "textGu": "Strength Weakness Opportunity Threat"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::601",
+    "subject": "ES",
+    "qid": "601",
+    "questionEn": "This intention to move out of one’s place to another for better jobs is called _________.",
+    "questionGu": "વધુ સારી નોકરીઓ માટે પોતાની જગ્યાએથી બીજા સ્થળે જવાના આ ઈરાદાને _________ કહેવાય છે.",
+    "options": [
+      {
+        "textEn": "irrigation",
+        "textGu": "સિંચાઈ"
+      },
+      {
+        "textEn": "mitigation",
+        "textGu": "શમન"
+      },
+      {
+        "textEn": "litigation",
+        "textGu": "મુકદ્દમા"
+      },
+      {
+        "textEn": "migration",
+        "textGu": "સ્થળાંતર"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::602",
+    "subject": "ES",
+    "qid": "602",
+    "questionEn": "What is a comfort zone?",
+    "questionGu": "કમ્ફર્ટ ઝોન શું છે?",
+    "options": [
+      {
+        "textEn": "Our familiar lifestyle and behaviour is our comfort zone",
+        "textGu": "આપણી પરિચિત જીવનશૈલી અને વર્તન એ આપણો કમ્ફર્ટ ઝોન છે."
+      },
+      {
+        "textEn": "It is a place where we go to sleep",
+        "textGu": "તે એવી જગ્યા છે જ્યાંાં આપણે સૂવા જઈએ છીએ."
+      },
+      {
+        "textEn": "It is a place where children live",
+        "textGu": "તે એક એવી જગ્યા છે જ્યાંાં બાળકો રહે છે."
+      },
+      {
+        "textEn": "A place designed in airport for resting",
+        "textGu": "એરપોર્ટમાં આરામ કરવા માટે રચાયેલ જગ્યા."
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::603",
+    "subject": "ES",
+    "qid": "603",
+    "questionEn": "Communication that involves exchanging information without use of words is called __________.",
+    "questionGu": "શબ્દોનો ઉપયોગ કર્યા વિના માહિતીની આદાનપ્રદાન કરવામાં આવે તે પ્રકારના કમ્યુનિકેશનને __________ કહેવામાં આવે છે।",
+    "options": [
+      {
+        "textEn": "Non verbal communication",
+        "textGu": "નૉન-વર્બલ કમ્યુનિકેશન"
+      },
+      {
+        "textEn": "Speaking communication",
+        "textGu": "સ્પીકિંગ કમ્યુનિકેશન"
+      },
+      {
+        "textEn": "Verbal communication",
+        "textGu": "વર્બલ કમ્યુનિકેશન"
+      },
+      {
+        "textEn": "Written communication",
+        "textGu": "રિટન કમ્યુનિકેશન"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::604",
+    "subject": "ES",
+    "qid": "604",
+    "questionEn": "Dedication to a particular work is called _________.",
+    "questionGu": "કોઈ ચોક્કસ કાર્યને સમર્પિત હોય તેને _______ કહેવામાં આવે છે",
+    "options": [
+      {
+        "textEn": "commitment",
+        "textGu": "પ્રતિબદ્ધતા"
+      },
+      {
+        "textEn": "intelligence",
+        "textGu": "બુદ્ધિ"
+      },
+      {
+        "textEn": "integrity",
+        "textGu": "અખંડિતતા"
+      },
+      {
+        "textEn": "confidence",
+        "textGu": "આત્મવિશ્વાાસ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::605",
+    "subject": "ES",
+    "qid": "605",
+    "questionEn": "Expansions of SMS is __________.",
+    "questionGu": "SMS ના વિસ્તરણ _______ છે",
+    "options": [
+      {
+        "textEn": "Simple Memo Service",
+        "textGu": "Simple Memo Service"
+      },
+      {
+        "textEn": "Short Message Service",
+        "textGu": "Short Message Service"
+      },
+      {
+        "textEn": "Simple Message Service",
+        "textGu": "Simple Message Service"
+      },
+      {
+        "textEn": "Short Mail Service",
+        "textGu": "Short Mail Service"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::606",
+    "subject": "ES",
+    "qid": "606",
+    "questionEn": "For “SMART” Goal, S stands for _________",
+    "questionGu": "“SMART” લક્ષ્ય માટે, S નો અર્થ _________ થાય છે",
+    "options": [
+      {
+        "textEn": "Social",
+        "textGu": "Social"
+      },
+      {
+        "textEn": "Strength",
+        "textGu": "Strength"
+      },
+      {
+        "textEn": "Specific",
+        "textGu": "Specific"
+      },
+      {
+        "textEn": "Scientific",
+        "textGu": "Scientific"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::607",
+    "subject": "ES",
+    "qid": "607",
+    "questionEn": "Gesture “biting nails” shows __________.",
+    "questionGu": "\"દાંત થી નખ કાપવા\" ના હાવભાવ __________ બતાવે છે",
+    "options": [
+      {
+        "textEn": "confidence",
+        "textGu": "આત્મવિશ્વાાસ"
+      },
+      {
+        "textEn": "insecurity",
+        "textGu": "અસલામતી"
+      },
+      {
+        "textEn": "boredom",
+        "textGu": "કંટાળો"
+      },
+      {
+        "textEn": "defensiveness",
+        "textGu": "રક્ષણાત્મકતા"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::608",
+    "subject": "ES",
+    "qid": "608",
+    "questionEn": "Gesture “Brisk and erect walking” shows ___________.",
+    "questionGu": "\"ઝડપી અને ટટ્ટાાર ચાલવું\" ના હાવભાવ __________ બતાવે છે",
+    "options": [
+      {
+        "textEn": "confidence",
+        "textGu": "આત્મવિશ્વાાસ"
+      },
+      {
+        "textEn": "boredom",
+        "textGu": "કંટાળો"
+      },
+      {
+        "textEn": "insecurity",
+        "textGu": "અસલામતી"
+      },
+      {
+        "textEn": "defensiveness",
+        "textGu": "રક્ષણાત્મકતા"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::609",
+    "subject": "ES",
+    "qid": "609",
+    "questionEn": "Intrinsic motivation is __________.",
+    "questionGu": "આંતરિક પ્રેરણા એ __________ છે।",
+    "options": [
+      {
+        "textEn": "to gain social acceptance",
+        "textGu": "સામાજિક સ્વીકાર મેળવવા માટે"
+      },
+      {
+        "textEn": "short lived",
+        "textGu": "શૉર્ટ લિવ્ડ"
+      },
+      {
+        "textEn": "for money or reward",
+        "textGu": "પૈસા અથવા ઇનામ માટે"
+      },
+      {
+        "textEn": "self motivation",
+        "textGu": "સ્વ-પ્રેરણા"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::610",
+    "subject": "ES",
+    "qid": "610",
+    "questionEn": "Listening to Railway or Flight announcement, teacher’s lecture comes under ___________.",
+    "questionGu": "રેલ્વે અથવા ફ્લાઇટની ઘોષણા સાંભળવાનું, શિક્ષકનું વ્યાખ્યાન _ __________ હેઠળ આવે છે",
+    "options": [
+      {
+        "textEn": "critical listening",
+        "textGu": "ટીકાત્મક સાંભળવું"
+      },
+      {
+        "textEn": "appreciative listening",
+        "textGu": "પ્રશંસાત્મક શ્રવણ"
+      },
+      {
+        "textEn": "therapeutic listening",
+        "textGu": "રોગનિવારક શ્રવણ"
+      },
+      {
+        "textEn": "comprehensive listening",
+        "textGu": "વ્યાપક શ્રવણ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::611",
+    "subject": "ES",
+    "qid": "611",
+    "questionEn": "Motivation is categories into ___________.",
+    "questionGu": "પ્રેરણા એ __________વર્ગમાં આવે છે",
+    "options": [
+      {
+        "textEn": "good and bad",
+        "textGu": "સારુંં અને ખરાબ"
+      },
+      {
+        "textEn": "intrinsic and extrinsic",
+        "textGu": "ઇન્ટરિનસિક એન્ડ એક્સટ્રીીન્સિક"
+      },
+      {
+        "textEn": "inner and outer",
+        "textGu": "આંતરિક અને બાહ્ય"
+      },
+      {
+        "textEn": "high and low",
+        "textGu": "ઉચ્ચ અને નીચું"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::612",
+    "subject": "ES",
+    "qid": "612",
+    "questionEn": "Noise, physical discomfort of hotness or coldness comes under _________.",
+    "questionGu": "અવાજ, શારીરિક અગવડતા - ઉષ્મા અથવા ઠંડક _________ હેઠળ આવે છે",
+    "options": [
+      {
+        "textEn": "culture barrier",
+        "textGu": "સંસ્કૃતિ અવરોધ"
+      },
+      {
+        "textEn": "perception barrier",
+        "textGu": "કલ્પના અવરોધ"
+      },
+      {
+        "textEn": "language barrier",
+        "textGu": "ભાષા અવરોધ"
+      },
+      {
+        "textEn": "environment barrier",
+        "textGu": "પર્યાવરણ અવરોધ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::613",
+    "subject": "ES",
+    "qid": "613",
+    "questionEn": "Moral principles that govern a person's behaviour is called __________.",
+    "questionGu": "વ્યક્તિના વર્તનને નિયંત્રિત કરતા નૈતિક સિદ્ધાંતોને __________ કહેવામાં આવે છે।",
+    "options": [
+      {
+        "textEn": "Motivation",
+        "textGu": "પ્રેરણા"
+      },
+      {
+        "textEn": "Goal",
+        "textGu": "લક્ષ્ય"
+      },
+      {
+        "textEn": "Ethics",
+        "textGu": "નૈતિકતા"
+      },
+      {
+        "textEn": "Self awareness",
+        "textGu": "સ્વ-જાગૃતિ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::614",
+    "subject": "ES",
+    "qid": "614",
+    "questionEn": "What should come next after “getting successful solution” in problem solving process?",
+    "questionGu": "સમસ્યા સમાધાનવાની પ્રક્રિયામાં “સફળ સમાધાન મેળવ્યા પછી” આગળનું પગલું શું હોવું જોઈએ?",
+    "options": [
+      {
+        "textEn": "Look for alternate",
+        "textGu": "વિકલ્પો શોધવા"
+      },
+      {
+        "textEn": "Identify the problem",
+        "textGu": "સમસ્યાની ઓળખ કરવી"
+      },
+      {
+        "textEn": "Implement the solution",
+        "textGu": "સમાધાન અમલમાં મૂકવો"
+      },
+      {
+        "textEn": "Root cause analysis",
+        "textGu": "રૂટ કારણનું વિશ્લેષણ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::615",
+    "subject": "ES",
+    "qid": "615",
+    "questionEn": "Which one is 3P’s of public speaking?",
+    "questionGu": "કયું એક જાહેરમાં બોલવાના 3P છે?",
+    "options": [
+      {
+        "textEn": "Publish, Pleasant, Perfect",
+        "textGu": "Publish, Pleasant, Perfect"
+      },
+      {
+        "textEn": "Prepare, Practice, Perform",
+        "textGu": "Prepare, Practice, Perform"
+      },
+      {
+        "textEn": "Possess, Present, Practice",
+        "textGu": "Possess, Present, Practice"
+      },
+      {
+        "textEn": "Perfection, Performance, Painstaking",
+        "textGu": "Perfection, Performance, Painstaking"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::616",
+    "subject": "ES",
+    "qid": "616",
+    "questionEn": "Which one is a “Do’s” for interview etiquette?",
+    "questionGu": "ઇન્ટરવ્યૂ એટિકેટ માટે નીચેમાંથી કયું “Do’s” છે?",
+    "options": [
+      {
+        "textEn": "Informal dress",
+        "textGu": "અનૌપચારિક વસ્ત્રોો"
+      },
+      {
+        "textEn": "Excessive gesture",
+        "textGu": "અતિશય હાવભાવ"
+      },
+      {
+        "textEn": "Formal dress",
+        "textGu": "ઔપચારિક વસ્ત્રોો"
+      },
+      {
+        "textEn": "Nervousness",
+        "textGu": "ગભરાટ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::617",
+    "subject": "ES",
+    "qid": "617",
+    "questionEn": "Which one is a Do’s in interview etiquette?",
+    "questionGu": "કયું એક ઇન્ટરવ્યુ શિષ્ટાચાર કહેવાય છે",
+    "options": [
+      {
+        "textEn": "Dress too casually",
+        "textGu": "આકસ્મિક રીતે પોશાક પહેરો"
+      },
+      {
+        "textEn": "Too excessive in gesture",
+        "textGu": "હાવભાવમાં અતિશય વધારો"
+      },
+      {
+        "textEn": "Be confident",
+        "textGu": "આત્મવિશ્વાાસ રાખો"
+      },
+      {
+        "textEn": "Lie about abilities to get job",
+        "textGu": "નોકરી મેળવવા માટે ક્ષમતાઓ વિશે જૂઠું બોલો"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::618",
+    "subject": "ES",
+    "qid": "618",
+    "questionEn": "Which one is a good communication?",
+    "questionGu": "કયો એક સારો સંપર્ક છે?",
+    "options": [
+      {
+        "textEn": "Receiver doesn’t listen to sender",
+        "textGu": "પ્રાપ્તકર્તા પ્રેષકને સાંભળતો નથી"
+      },
+      {
+        "textEn": "Message is ambiguous",
+        "textGu": "સંદેશ અસ્પષ્ટ છે"
+      },
+      {
+        "textEn": "Sender attacks receiver",
+        "textGu": "પ્રેષક પ્રાપ્તકર્તા પર હુમલો કરે છે"
+      },
+      {
+        "textEn": "Message is clear and direct",
+        "textGu": "સંદેશ સ્પષ્ટ અને સીધો છે"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::619",
+    "subject": "ES",
+    "qid": "619",
+    "questionEn": "Which one is considered to be a good communication?",
+    "questionGu": "કયું એક સારો સંપર્ક માનવામાં આવે છે?",
+    "options": [
+      {
+        "textEn": "Sender is positive towards receiver",
+        "textGu": "પ્રેષક પ્રાપ્તકર્તા તરફ સકારાત્મક છે"
+      },
+      {
+        "textEn": "Receiver doesn’t listen to sender",
+        "textGu": "પ્રાપ્તકર્તા પ્રેષકને સાંભળતો નથી"
+      },
+      {
+        "textEn": "Sender attacks receiver",
+        "textGu": "પ્રેષક પ્રાપ્તકર્તા પર હુમલો કરે છે"
+      },
+      {
+        "textEn": "Message is ambiguous",
+        "textGu": "સંદેશ અસ્પષ્ટ છે"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::620",
+    "subject": "ES",
+    "qid": "620",
+    "questionEn": "Which one is considered to be a poor communication?",
+    "questionGu": "કયું એક નબળું સંપર્ક માનવામાં આવે છે?",
+    "options": [
+      {
+        "textEn": "Sender is positive towards receiver",
+        "textGu": "પ્રેષક પ્રાપ્તકર્તા તરફ સકારાત્મક છે"
+      },
+      {
+        "textEn": "Receiver is open to listen",
+        "textGu": "પ્રાપ્તકર્તા સાંભળવા માટે તૈયાર છે"
+      },
+      {
+        "textEn": "Message is clear and direct",
+        "textGu": "સંદેશ સ્પષ્ટ અને સીધો છે"
+      },
+      {
+        "textEn": "Message is ambiguous",
+        "textGu": "સંદેશ અસ્પષ્ટ છે"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::621",
+    "subject": "ES",
+    "qid": "621",
+    "questionEn": "Which one is the latest and effective means of modern communication?",
+    "questionGu": "આધુનિક સંદેશાવ્યવહારનું નવીનતમ અને અસરકારક માધ્યમ કયું છે?",
+    "options": [
+      {
+        "textEn": "Fax",
+        "textGu": "ફેક્સ"
+      },
+      {
+        "textEn": "Electronic mail",
+        "textGu": "ઈ - મેઈલ"
+      },
+      {
+        "textEn": "Message through TV",
+        "textGu": "ટીવી દ્વાારા સંદેશ"
+      },
+      {
+        "textEn": "Postal mail",
+        "textGu": "ટપાલ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::622",
+    "subject": "ES",
+    "qid": "622",
+    "questionEn": "An angry person’s body language will be _________.",
+    "questionGu": "ગુસ્સાવાળા વ્યક્તિની બોડી લેંગ્વેજ કેવી હશે?",
+    "options": [
+      {
+        "textEn": "aggressive",
+        "textGu": "આક્રમક"
+      },
+      {
+        "textEn": "friendly",
+        "textGu": "મૈત્રીપૂર્ણ"
+      },
+      {
+        "textEn": "calm",
+        "textGu": "શાંત"
+      },
+      {
+        "textEn": "relaxed and soothing",
+        "textGu": "હળવાશ અને સુખદાયક"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::623",
+    "subject": "ES",
+    "qid": "623",
+    "questionEn": "A good way to respond to the question ‘Shall we start the discussion?’ is _______.",
+    "questionGu": "પ્રશ્નનો જવાબ આપવાની સારી રીત ‘Shall we start the discussion?’ is _______.",
+    "options": [
+      {
+        "textEn": "To sum up",
+        "textGu": "To sum up"
+      },
+      {
+        "textEn": "Yes, let’s start.",
+        "textGu": "Yes, let’s start."
+      },
+      {
+        "textEn": "But, don’t you think?",
+        "textGu": "But, don’t you think?"
+      },
+      {
+        "textEn": "To conclude",
+        "textGu": "To conclude"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::624",
+    "subject": "ES",
+    "qid": "624",
+    "questionEn": "When you send your resume through email, you are sending it in the form of _________.",
+    "questionGu": "જ્યાારે તમે તમારો બાયોડેટા ઈમેલ દ્વાારા મોકલો છો, ત્યારે તમે તેને ______ ના રૂપમાં મોકલો છો.",
+    "options": [
+      {
+        "textEn": "marked text",
+        "textGu": "ચિહ્નિત ટેક્સ્ટ"
+      },
+      {
+        "textEn": "attachment",
+        "textGu": "જોડાણ"
+      },
+      {
+        "textEn": "drive",
+        "textGu": "વાહન"
+      },
+      {
+        "textEn": "cookie advertisement",
+        "textGu": "કૂકી જાહેરાત"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::625",
+    "subject": "ES",
+    "qid": "625",
+    "questionEn": "When you speak to a person, you need to ___________.",
+    "questionGu": "જ્યાારે તમે કોઈ વ્યક્તિ સાથે વાત કરો, ત્યારે તમે જરૂર _________ છે",
+    "options": [
+      {
+        "textEn": "look at the floor",
+        "textGu": "ફ્લોર પર જુઓ"
+      },
+      {
+        "textEn": "stare at the person",
+        "textGu": "વ્યક્તિ તરફ જુઓ"
+      },
+      {
+        "textEn": "look at the person in a friendly manner",
+        "textGu": "વ્યક્તિને મૈત્રીપૂર્ણ રીતે જુઓ."
+      },
+      {
+        "textEn": "look away from the person",
+        "textGu": "વ્યક્તિથી દૂર જુઓ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::626",
+    "subject": "ES",
+    "qid": "626",
+    "questionEn": "How do successful people handle failure?",
+    "questionGu": "સફળ લોકો નિષ્ફળતાને કેવી રીતે હેન્ડલ કરે છે?",
+    "options": [
+      {
+        "textEn": "They give up their ambitions",
+        "textGu": "તેઓ તેમની મહત્વાકાંક્ષાઓ છોડી દે છે."
+      },
+      {
+        "textEn": "They blame others",
+        "textGu": "તેઓ બીજાઓને દોષ આપે છે."
+      },
+      {
+        "textEn": "They learn from their mistakes",
+        "textGu": "તેઓ તેમની ભૂલોમાંથી શીખે છે."
+      },
+      {
+        "textEn": "They get demotivated",
+        "textGu": "તેઓ નિરાશ થઈ જાય છે."
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::627",
+    "subject": "ES",
+    "qid": "627",
+    "questionEn": "Gender stereotypes can be __________.",
+    "questionGu": "લિંગ સ્ટીરિયોટાઇપ્સ _______ હોઈ શકે છે.",
+    "options": [
+      {
+        "textEn": "playful",
+        "textGu": "રમતિયાળ"
+      },
+      {
+        "textEn": "harmful and hurtful",
+        "textGu": "હાનિકારક અને નુકસાનકારક"
+      },
+      {
+        "textEn": "personality development",
+        "textGu": "વ્યક્તિત્વ વિકાસ"
+      },
+      {
+        "textEn": "cheerful",
+        "textGu": "ખુશખુશાલ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::628",
+    "subject": "ES",
+    "qid": "628",
+    "questionEn": "Most suitable option for the statement: Women are soft-spoken and forgiving __________.",
+    "questionGu": "આ વિધાન માટે સૌથી યોગ્ય વિકલ્પ: સ્ત્રીીઓ મૃદુભાષી અને ક્ષમાશીલ હોય છે __________।",
+    "options": [
+      {
+        "textEn": "sometimes",
+        "textGu": "ક્યાારેક"
+      },
+      {
+        "textEn": "gender stereotype",
+        "textGu": "લિંગ રૂઢિપ્રયોગ"
+      },
+      {
+        "textEn": "always false",
+        "textGu": "હંમેશા ખોટું"
+      },
+      {
+        "textEn": "always true",
+        "textGu": "હંમેશા સાચું"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::629",
+    "subject": "ES",
+    "qid": "629",
+    "questionEn": "Someone is treated differently on their skin colour, income __________.",
+    "questionGu": "કોઈની ત્વચાના રંગ, આવક પર અલગ રીતે વ્યવહાર કરવામાં આવે છે _______",
+    "options": [
+      {
+        "textEn": "unity",
+        "textGu": "એકતા"
+      },
+      {
+        "textEn": "nature",
+        "textGu": "પ્રકૃતિ"
+      },
+      {
+        "textEn": "correct",
+        "textGu": "યોગ્ય"
+      },
+      {
+        "textEn": "discrimination",
+        "textGu": "ભેદભાવ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::630",
+    "subject": "ES",
+    "qid": "630",
+    "questionEn": "Same situation people should be treated in the same way __________.",
+    "questionGu": "સમાન પરિસ્થિતિના લોકો સાથે સમાન રીતે વ્યવહાર કરવો જોઈએ _______",
+    "options": [
+      {
+        "textEn": "society",
+        "textGu": "સમાજ"
+      },
+      {
+        "textEn": "status",
+        "textGu": "દરજ્જોો"
+      },
+      {
+        "textEn": "equality",
+        "textGu": "સમાનતા"
+      },
+      {
+        "textEn": "unity",
+        "textGu": "એકતા"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::631",
+    "subject": "ES",
+    "qid": "631",
+    "questionEn": "Something is made of different types of units ___________.",
+    "questionGu": "કંઈક વિવિધ પ્રકારના એકમોથી બનેલું છે _______",
+    "options": [
+      {
+        "textEn": "society",
+        "textGu": "સમાજ"
+      },
+      {
+        "textEn": "diversity",
+        "textGu": "વિવિધતા"
+      },
+      {
+        "textEn": "equality",
+        "textGu": "સમાનતા"
+      },
+      {
+        "textEn": "unity",
+        "textGu": "એકતા"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::632",
+    "subject": "ES",
+    "qid": "632",
+    "questionEn": "The way money is saved, spent and invested ___________.",
+    "questionGu": "પૈસાની બચત, ખર્ચ અને રોકાણ કરવાની રીત _______",
+    "options": [
+      {
+        "textEn": "salary",
+        "textGu": "પગાર"
+      },
+      {
+        "textEn": "financial literacy",
+        "textGu": "નાણાકીય સાક્ષરતા"
+      },
+      {
+        "textEn": "banking",
+        "textGu": "બેંકિંગ"
+      },
+      {
+        "textEn": "income",
+        "textGu": "આવક"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::633",
+    "subject": "ES",
+    "qid": "633",
+    "questionEn": "Debit card will have how many digit numbers?",
+    "questionGu": "ડેબિટ કાર્ડમાં કેટલા આંકડાનો નંબર હશે _______",
+    "options": [
+      {
+        "textEn": "12",
+        "textGu": "12"
+      },
+      {
+        "textEn": "16",
+        "textGu": "16"
+      },
+      {
+        "textEn": "14",
+        "textGu": "14"
+      },
+      {
+        "textEn": "18",
+        "textGu": "18"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::634",
+    "subject": "ES",
+    "qid": "634",
+    "questionEn": "PIN is __________.",
+    "questionGu": "PIN છે _______",
+    "options": [
+      {
+        "textEn": "Personal Income Number",
+        "textGu": "Personal Income Number"
+      },
+      {
+        "textEn": "Professional Income Number",
+        "textGu": "Professional Income Number"
+      },
+      {
+        "textEn": "Professional Identification Number",
+        "textGu": "Professional Identification Number"
+      },
+      {
+        "textEn": "Personal Identification Number",
+        "textGu": "Personal Identification Number"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::635",
+    "subject": "ES",
+    "qid": "635",
+    "questionEn": "Which is the online payment App?",
+    "questionGu": "ઓનલાઈન પેમેન્ટ એપ કઈ છે?",
+    "options": [
+      {
+        "textEn": "India Pay",
+        "textGu": "India Pay"
+      },
+      {
+        "textEn": "Google Pay",
+        "textGu": "Google Pay"
+      },
+      {
+        "textEn": "We Pay",
+        "textGu": "We Pay"
+      },
+      {
+        "textEn": "You Pay",
+        "textGu": "You Pay"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::636",
+    "subject": "ES",
+    "qid": "636",
+    "questionEn": "RTI is ___________.",
+    "questionGu": "RTI છે _______",
+    "options": [
+      {
+        "textEn": "Ready To Information",
+        "textGu": "Ready To Information"
+      },
+      {
+        "textEn": "Read To Information",
+        "textGu": "Read To Information"
+      },
+      {
+        "textEn": "Right To Information",
+        "textGu": "Right To Information"
+      },
+      {
+        "textEn": "Right Tern Information",
+        "textGu": "Right Tern Information"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::637",
+    "subject": "ES",
+    "qid": "637",
+    "questionEn": "1 Byte = __________.",
+    "questionGu": "1 બાઇટ = ___________",
+    "options": [
+      {
+        "textEn": "4 bits",
+        "textGu": "4 બિટ્સ"
+      },
+      {
+        "textEn": "16 bits",
+        "textGu": "16 બિટ્સ"
+      },
+      {
+        "textEn": "2 bits",
+        "textGu": "2 બિટ્સ"
+      },
+      {
+        "textEn": "8 bits",
+        "textGu": "8 બિટ્સ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::638",
+    "subject": "ES",
+    "qid": "638",
+    "questionEn": "A program that infects other program by modifying them is called __________.",
+    "questionGu": "એક પ્રોગ્રાામ જે અન્ય પ્રોગ્રાામમાં ફેરફાર કરીને ચેપ લગાડે છે તેને __________ કહેવામાં આવે છે",
+    "options": [
+      {
+        "textEn": "web page",
+        "textGu": "વેબ પૃષ્ઠ"
+      },
+      {
+        "textEn": "virus",
+        "textGu": "વાઇરસ"
+      },
+      {
+        "textEn": "antivirus",
+        "textGu": "એન્ટીવાયરસ"
+      },
+      {
+        "textEn": "note pad",
+        "textGu": "નોંધ પેડ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::639",
+    "subject": "ES",
+    "qid": "639",
+    "questionEn": "A software application used to enable computer users to locate and access web page is called ___________.",
+    "questionGu": "કઈ કમ્પ્યુટર સોફ્ટવેર એપ્લિકેશનન, વપરાશકર્તાઓને વેબ પૃષ્ઠ શોધવા અને પ્રવેશ કરવા માટે સક્ષમ કરવા માટે ઉપયોગમાં આવતી\nહોય છે",
+    "options": [
+      {
+        "textEn": "web browser",
+        "textGu": "વેબ બ્રાાઉઝર"
+      },
+      {
+        "textEn": "web server",
+        "textGu": "વેબ સર્વર"
+      },
+      {
+        "textEn": "website",
+        "textGu": "વેબ સાઇટ"
+      },
+      {
+        "textEn": "email",
+        "textGu": "ઇમેઇલ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::640",
+    "subject": "ES",
+    "qid": "640",
+    "questionEn": "An illegal activity committed on the internet is called ___________.",
+    "questionGu": "ઇન્ટરનેટ પર થતી ગેરકાયદેસર પ્રવૃત્તિને _______ કહેવામાં આવે છે",
+    "options": [
+      {
+        "textEn": "cyber crime",
+        "textGu": "સાયબર ક્રાાઇમ"
+      },
+      {
+        "textEn": "virus",
+        "textGu": "વાયરસ"
+      },
+      {
+        "textEn": "social networking",
+        "textGu": "સોશિયલ નેટવર્કિંગ"
+      },
+      {
+        "textEn": "search engine",
+        "textGu": "સર્ચ એંજિન"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::641",
+    "subject": "ES",
+    "qid": "641",
+    "questionEn": "Computer network that spans a regional, national or global area is called __________.",
+    "questionGu": "પ્રાદેશિક, રાષ્ટ્રીીય અથવા વૈશ્વિક ક્ષેત્રમાં ફેલાયેલ કમ્પ્યુટર નેટવર્કને __________ કહેવામાં આવે છે",
+    "options": [
+      {
+        "textEn": "WAN",
+        "textGu": "WAN"
+      },
+      {
+        "textEn": "CAN",
+        "textGu": "CAN"
+      },
+      {
+        "textEn": "MAN",
+        "textGu": "MAN"
+      },
+      {
+        "textEn": "LAN",
+        "textGu": "LAN"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::642",
+    "subject": "ES",
+    "qid": "642",
+    "questionEn": "CPU consists of _________.",
+    "questionGu": "CPU માં _________ હોય છે",
+    "options": [
+      {
+        "textEn": "control unit and ALU",
+        "textGu": "કંટ્રોોલ યુનિટ અને ALU"
+      },
+      {
+        "textEn": "input device and control unit",
+        "textGu": "ઇનપુટ ડિવાઇસ અને કંટ્રોોલ યુનિટ"
+      },
+      {
+        "textEn": "storage device and ALU",
+        "textGu": "સ્ટોરેજ ડિવાઇસ અને ALU"
+      },
+      {
+        "textEn": "input and output devices",
+        "textGu": "ઇનપુટ અને આઉટપુટ ડિવાઇસ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::643",
+    "subject": "ES",
+    "qid": "643",
+    "questionEn": "CPU stands for __________.",
+    "questionGu": "CPU એટલે ________",
+    "options": [
+      {
+        "textEn": "Central Processing Unit",
+        "textGu": "Central Processing Unit"
+      },
+      {
+        "textEn": "Central Programming Unit",
+        "textGu": "Central Programming Unit"
+      },
+      {
+        "textEn": "Central Planning Unit",
+        "textGu": "Central Planning Unit"
+      },
+      {
+        "textEn": "Central Progress Unit",
+        "textGu": "Central Progress Unit"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::644",
+    "subject": "ES",
+    "qid": "644",
+    "questionEn": "For short distance, which network type should be used?",
+    "questionGu": "ટૂંકા અંતર માટે, કયા નેટવર્ક પ્રકારનો ઉપયોગ કરવો જોઈએ?",
+    "options": [
+      {
+        "textEn": "MAN",
+        "textGu": "MAN"
+      },
+      {
+        "textEn": "CAN",
+        "textGu": "CAN"
+      },
+      {
+        "textEn": "WAN",
+        "textGu": "WAN"
+      },
+      {
+        "textEn": "LAN",
+        "textGu": "LAN"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::645",
+    "subject": "ES",
+    "qid": "645",
+    "questionEn": "In an email, where will you add the recipient email address whom you want to send the copy of an email?",
+    "questionGu": "ઇમેઇલમાં, તમે પ્રાપ્તકર્તાનો ઇમેઇલ સરનામું ક્યાંાં ઉમેરશો, જેમને તમે ઇમેઇલની નકલ મોકલવા માંગો છો?",
+    "options": [
+      {
+        "textEn": "To",
+        "textGu": "To"
+      },
+      {
+        "textEn": "Subject",
+        "textGu": "Subject"
+      },
+      {
+        "textEn": "CC",
+        "textGu": "CC"
+      },
+      {
+        "textEn": "Bcc",
+        "textGu": "Bcc"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::646",
+    "subject": "ES",
+    "qid": "646",
+    "questionEn": "In Excel, the intersection of a row and column is called a _________.",
+    "questionGu": "એક્સેલમાં, એક પંક્તિ અને સ્તંભના આંતરછેદને _________ કહેવામાં આવે છે",
+    "options": [
+      {
+        "textEn": "cell",
+        "textGu": "સેલ"
+      },
+      {
+        "textEn": "label",
+        "textGu": "લેબલ"
+      },
+      {
+        "textEn": "square",
+        "textGu": "ચોરસ"
+      },
+      {
+        "textEn": "worksheet",
+        "textGu": "વર્કશીટ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::647",
+    "subject": "ES",
+    "qid": "647",
+    "questionEn": "In MS Excel, collection of work sheet is known as _________.",
+    "questionGu": "MS એક્સેલમાં, વર્કશીટનો સંગ્રહ ___________ તરીકે ઓળખાય છે",
+    "options": [
+      {
+        "textEn": "worksheet",
+        "textGu": "વર્કશીટ"
+      },
+      {
+        "textEn": "excel book",
+        "textGu": "એક્સેલ બુક"
+      },
+      {
+        "textEn": "workbook",
+        "textGu": "વર્કબુક"
+      },
+      {
+        "textEn": "sheet work",
+        "textGu": "શીટ વર્ક"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::648",
+    "subject": "ES",
+    "qid": "648",
+    "questionEn": "In MS Excel, to insert a formula in cell, we must begin the entry with an operator ___________.",
+    "questionGu": "MS એક્સેલમાં, કોષમાં કોઈ સૂત્ર દાખલ કરવા માટે, આપણે ___________ઓપરેટરથી એન્ટ્રીી શરૂ કરવી આવશ્યક છે",
+    "options": [
+      {
+        "textEn": "",
+        "textGu": ""
+      },
+      {
+        "textEn": "$",
+        "textGu": "$"
+      },
+      {
+        "textEn": "@",
+        "textGu": "@"
+      },
+      {
+        "textEn": "#",
+        "textGu": "#"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::649",
+    "subject": "ES",
+    "qid": "649",
+    "questionEn": "In MS Paint, which extension is not supported?",
+    "questionGu": "એમએસ પેઇન્ટ દ્વાારા કયું એક્સ્ટેંશન સપોર્ટેડ નથી?",
+    "options": [
+      {
+        "textEn": ".gif",
+        "textGu": ".gif"
+      },
+      {
+        "textEn": ".jpeg",
+        "textGu": ".jpeg"
+      },
+      {
+        "textEn": ".doc",
+        "textGu": ".doc"
+      },
+      {
+        "textEn": ".png",
+        "textGu": ".png"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::650",
+    "subject": "ES",
+    "qid": "650",
+    "questionEn": "In which orientation, the text is printed length wise?",
+    "questionGu": "કયા અભિગમમાં લખાણ લંબાઈ મુજબ છાપવામાં આવે છે?",
+    "options": [
+      {
+        "textEn": "Landscape",
+        "textGu": "લેન્ડસ્કેપ"
+      },
+      {
+        "textEn": "Margin",
+        "textGu": "માર્જિન"
+      },
+      {
+        "textEn": "Width",
+        "textGu": "પહોળાઈ"
+      },
+      {
+        "textEn": "Portrait",
+        "textGu": "પોટ્રેટ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::651",
+    "subject": "ES",
+    "qid": "651",
+    "questionEn": "In which orientation, the text is printed width wise?",
+    "questionGu": "કયા અભિગમમાં, લખાણ પહોળાઈ મુજબ છાપવામાં આવે છે?",
+    "options": [
+      {
+        "textEn": "Margin",
+        "textGu": "માર્જિન"
+      },
+      {
+        "textEn": "Width",
+        "textGu": "પહોળાઈ"
+      },
+      {
+        "textEn": "Landscape",
+        "textGu": "લેન્ડસ્કેપ"
+      },
+      {
+        "textEn": "Portrait",
+        "textGu": "પોટ્રેટ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::652",
+    "subject": "ES",
+    "qid": "652",
+    "questionEn": "Spread sheets are saved with extension ___________.",
+    "questionGu": "સ્પ્રેડ શીટ્સ કયા એક્સ્ટેંશન સાથે સાચવવામાં આવે છે _______",
+    "options": [
+      {
+        "textEn": ".mp3",
+        "textGu": ".mp3"
+      },
+      {
+        "textEn": ".doc",
+        "textGu": ".doc"
+      },
+      {
+        "textEn": ".pdf",
+        "textGu": ".pdf"
+      },
+      {
+        "textEn": ".xls",
+        "textGu": ".xls"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::653",
+    "subject": "ES",
+    "qid": "653",
+    "questionEn": "The expansion of LAN is __________.",
+    "questionGu": "LAN નું વિસ્તરણ ___________ છે",
+    "options": [
+      {
+        "textEn": "Legal Area Network",
+        "textGu": "Legal Area Network"
+      },
+      {
+        "textEn": "Local Area Network",
+        "textGu": "Local Area Network"
+      },
+      {
+        "textEn": "Local Area Name",
+        "textGu": "Local Area Name"
+      },
+      {
+        "textEn": "Logical Area Network",
+        "textGu": "Logical Area Network"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::654",
+    "subject": "ES",
+    "qid": "654",
+    "questionEn": "The expansion of RAM is __________.",
+    "questionGu": "RAM નું વિસ્તરણ ___________ છે",
+    "options": [
+      {
+        "textEn": "Random Access Memory",
+        "textGu": "Random Access Memory"
+      },
+      {
+        "textEn": "Read Access Memory",
+        "textGu": "Read Access Memory"
+      },
+      {
+        "textEn": "Read Octet Machine",
+        "textGu": "Read Octet Machine"
+      },
+      {
+        "textEn": "Random Access Machine",
+        "textGu": "Random Access Machine"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::655",
+    "subject": "ES",
+    "qid": "655",
+    "questionEn": "The expansion of ROM is ___________.",
+    "questionGu": "ROM નું વિસ્તરણ ___________ છે",
+    "options": [
+      {
+        "textEn": "Rewrite Octet Machine",
+        "textGu": "Rewrite Octet Machine"
+      },
+      {
+        "textEn": "Random Only Memory",
+        "textGu": "Random Only Memory"
+      },
+      {
+        "textEn": "Read Octet Machine",
+        "textGu": "Read Octet Machine"
+      },
+      {
+        "textEn": "Read Only Memory",
+        "textGu": "Read Only Memory"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::656",
+    "subject": "ES",
+    "qid": "656",
+    "questionEn": "The expansion of WAN is __________.",
+    "questionGu": "WAN નું વિસ્તરણ ___________ છે",
+    "options": [
+      {
+        "textEn": "Wide Area Network",
+        "textGu": "Wide Area Network"
+      },
+      {
+        "textEn": "Web Assigned Name",
+        "textGu": "Web Assigned Name"
+      },
+      {
+        "textEn": "Web Aided Network",
+        "textGu": "Web Aided Network"
+      },
+      {
+        "textEn": "Wide Area Name",
+        "textGu": "Wide Area Name"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::657",
+    "subject": "ES",
+    "qid": "657",
+    "questionEn": "What does ‘ASAP’ stand for, in SMS language?",
+    "questionGu": "SMS ભાષામાં, ‘ASAP’ એટલે શું?",
+    "options": [
+      {
+        "textEn": "As Soon As Probable",
+        "textGu": "As Soon As Probable"
+      },
+      {
+        "textEn": "As Silent As Probable",
+        "textGu": "As Silent As Probable"
+      },
+      {
+        "textEn": "As Simple As Possible",
+        "textGu": "As Simple As Possible"
+      },
+      {
+        "textEn": "As Soon As Possible",
+        "textGu": "As Soon As Possible"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::658",
+    "subject": "ES",
+    "qid": "658",
+    "questionEn": "What is a shortcut key for “Copy” command?",
+    "questionGu": "\"COPY\" આદેશ માટે શોર્ટકટ કી કઇ છે?",
+    "options": [
+      {
+        "textEn": "Ctrl + X",
+        "textGu": "Ctrl + X"
+      },
+      {
+        "textEn": "Ctrl + V",
+        "textGu": "Ctrl + V"
+      },
+      {
+        "textEn": "Ctrl + C",
+        "textGu": "Ctrl + C"
+      },
+      {
+        "textEn": "Ctrl + A",
+        "textGu": "Ctrl + A"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::659",
+    "subject": "ES",
+    "qid": "659",
+    "questionEn": "What is a shortcut key for “Cut’’ command?",
+    "questionGu": "\"CUT\" આદેશ માટે શોર્ટકટ કી કઇ છે?",
+    "options": [
+      {
+        "textEn": "Ctrl + C",
+        "textGu": "Ctrl + C"
+      },
+      {
+        "textEn": "Ctrl + X",
+        "textGu": "Ctrl + X"
+      },
+      {
+        "textEn": "Ctrl + A",
+        "textGu": "Ctrl + A"
+      },
+      {
+        "textEn": "Ctrl + V",
+        "textGu": "Ctrl + V"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::660",
+    "subject": "ES",
+    "qid": "660",
+    "questionEn": "What is a shortcut key for “Select all” command?",
+    "questionGu": "\"Select all\" આદેશ માટે શોર્ટકટ કી કઇ છે?",
+    "options": [
+      {
+        "textEn": "Ctrl + C",
+        "textGu": "Ctrl + C"
+      },
+      {
+        "textEn": "Ctrl + X",
+        "textGu": "Ctrl + X"
+      },
+      {
+        "textEn": "Ctrl + V",
+        "textGu": "Ctrl + V"
+      },
+      {
+        "textEn": "Ctrl + A",
+        "textGu": "Ctrl + A"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::661",
+    "subject": "ES",
+    "qid": "661",
+    "questionEn": "What is shortcut key for “Paste” command?",
+    "questionGu": "\"PASTE\" આદેશ માટે શોર્ટકટ કી કઇ છે?",
+    "options": [
+      {
+        "textEn": "Ctrl + V",
+        "textGu": "Ctrl + V"
+      },
+      {
+        "textEn": "Ctrl + C",
+        "textGu": "Ctrl + C"
+      },
+      {
+        "textEn": "Ctrl + X",
+        "textGu": "Ctrl + X"
+      },
+      {
+        "textEn": "Ctrl + A",
+        "textGu": "Ctrl + A"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::662",
+    "subject": "ES",
+    "qid": "662",
+    "questionEn": "What is the cell address of 4th row and 4th column?",
+    "questionGu": "ચોથી પંક્તિ અને ચોથા સ્તંભના કોષ સરનામું શું છે?",
+    "options": [
+      {
+        "textEn": "B4",
+        "textGu": "B4"
+      },
+      {
+        "textEn": "D4",
+        "textGu": "D4"
+      },
+      {
+        "textEn": "4D",
+        "textGu": "4D"
+      },
+      {
+        "textEn": "E4",
+        "textGu": "E4"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::663",
+    "subject": "ES",
+    "qid": "663",
+    "questionEn": "What is the default name of newly created folder in windows?",
+    "questionGu": "વિંડોઝમાં નવા બનાવેલ ફોલ્ડરનું મૂળભૂત નામ શું છે?",
+    "options": [
+      {
+        "textEn": "Folder",
+        "textGu": "Folder"
+      },
+      {
+        "textEn": "Blank",
+        "textGu": "Blank"
+      },
+      {
+        "textEn": "New",
+        "textGu": "New"
+      },
+      {
+        "textEn": "New folder",
+        "textGu": "New folder"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::664",
+    "subject": "ES",
+    "qid": "664",
+    "questionEn": "What is the expansion of “FYI” SMS?",
+    "questionGu": "\"FYI\" SMS નું વિસ્તરણ શું છે?",
+    "options": [
+      {
+        "textEn": "For Your Information",
+        "textGu": "For Your Information"
+      },
+      {
+        "textEn": "For Your Identification",
+        "textGu": "For Your Identification"
+      },
+      {
+        "textEn": "For Your Internet",
+        "textGu": "For Your Internet"
+      },
+      {
+        "textEn": "For Your Innocence",
+        "textGu": "For Your Innocence"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::665",
+    "subject": "ES",
+    "qid": "665",
+    "questionEn": "Where all deleted files will be stored?",
+    "questionGu": "બધી કા નાખેલી ફાઇલો ક્યાં સંગ્રહિત થશે?",
+    "options": [
+      {
+        "textEn": "Personal folder",
+        "textGu": "પર્સનલ ફોલ્ડર"
+      },
+      {
+        "textEn": "Recycle bin",
+        "textGu": "રિસાયકલ બિન"
+      },
+      {
+        "textEn": "Official folder",
+        "textGu": "ઓફિશિયલ ફોલ્ડર"
+      },
+      {
+        "textEn": "CD",
+        "textGu": "CD"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::666",
+    "subject": "ES",
+    "qid": "666",
+    "questionEn": "Which device is used to connect telephone line to a PC?",
+    "questionGu": "PC સાથે ટેલિફોન લાઇનને કનેક્ટ કરવા માટે કયા ઉપકરણનો ઉપયોગ થાય છે?",
+    "options": [
+      {
+        "textEn": "Modem",
+        "textGu": "મોડેમ"
+      },
+      {
+        "textEn": "Monitor",
+        "textGu": "મોનિટર"
+      },
+      {
+        "textEn": "Printer",
+        "textGu": "પ્રિન્ટર"
+      },
+      {
+        "textEn": "Hard disk",
+        "textGu": "હાર્ડ ડિસ્ક"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::667",
+    "subject": "ES",
+    "qid": "667",
+    "questionEn": "Which one is a cybercrime?",
+    "questionGu": "કયો સાયબર ક્રાાઇમ છે?",
+    "options": [
+      {
+        "textEn": "Sending email",
+        "textGu": "ઈ - મેલ મોકલો"
+      },
+      {
+        "textEn": "Online purchasing",
+        "textGu": "ઓનલાઇન ખરીદી"
+      },
+      {
+        "textEn": "Chatting with friends",
+        "textGu": "મિત્રો સાથે ગપસપ"
+      },
+      {
+        "textEn": "Online gambling",
+        "textGu": "ઓનલાઇન જુગાર"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::668",
+    "subject": "ES",
+    "qid": "668",
+    "questionEn": "Which one is a file management tool that comes with windows?",
+    "questionGu": "વિંડોઝ સાથે આવે છે તે ફાઇલ મેનેજમેન્ટ ટૂલ કયું છે?",
+    "options": [
+      {
+        "textEn": "Control panel",
+        "textGu": "કંટ્રોોલ પેનલ"
+      },
+      {
+        "textEn": "Window explorer",
+        "textGu": "વિંડો એક્સપ્લોરર"
+      },
+      {
+        "textEn": "Desktop",
+        "textGu": "ડેસ્કટોપ"
+      },
+      {
+        "textEn": "Notepad",
+        "textGu": "નોટપેડ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::669",
+    "subject": "ES",
+    "qid": "669",
+    "questionEn": "Which one is a search engine?",
+    "questionGu": "સર્ચ એન્જિન કયું છે?",
+    "options": [
+      {
+        "textEn": "Hotmail",
+        "textGu": "હોટમેલ"
+      },
+      {
+        "textEn": "Flicker",
+        "textGu": "ફ્લિકર"
+      },
+      {
+        "textEn": "Google",
+        "textGu": "ગૂગલ"
+      },
+      {
+        "textEn": "Face book",
+        "textGu": "ફેસબુક"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::670",
+    "subject": "ES",
+    "qid": "670",
+    "questionEn": "Which one is a social networking site?",
+    "questionGu": "સોશિયલ નેટવર્કિંગ સાઇટ કઈ છે?",
+    "options": [
+      {
+        "textEn": "Face book",
+        "textGu": "ફેસબુક"
+      },
+      {
+        "textEn": "Outlook express",
+        "textGu": "આઉટલુક એક્સપ્રેસ"
+      },
+      {
+        "textEn": "Lotus notes",
+        "textGu": "લોટસ નોટ્સ"
+      },
+      {
+        "textEn": "Mozilla",
+        "textGu": "મોઝિલા"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::671",
+    "subject": "ES",
+    "qid": "671",
+    "questionEn": "Which one is a web browser?",
+    "questionGu": "વેબ બ્રાઉઝર કયું છે?",
+    "options": [
+      {
+        "textEn": "Internet explorer",
+        "textGu": "ઇન્ટરનેટ એક્સપ્લોરર"
+      },
+      {
+        "textEn": "Face book",
+        "textGu": "ફેસબુક"
+      },
+      {
+        "textEn": "Outlook express",
+        "textGu": "આઉટલુક એક્સપ્રેસ"
+      },
+      {
+        "textEn": "Hot mail",
+        "textGu": "હોટમેલ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::672",
+    "subject": "ES",
+    "qid": "672",
+    "questionEn": "Which one is an input device?",
+    "questionGu": "ઇનપુટ ડિવાઇસ કયું છે?",
+    "options": [
+      {
+        "textEn": "Monitor",
+        "textGu": "મોનિટર"
+      },
+      {
+        "textEn": "Joystick",
+        "textGu": "જોયસ્ટિક"
+      },
+      {
+        "textEn": "Printer",
+        "textGu": "પ્રિંટર"
+      },
+      {
+        "textEn": "Speaker",
+        "textGu": "સ્પીકર"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::673",
+    "subject": "ES",
+    "qid": "673",
+    "questionEn": "Which one is an output device of the computer?",
+    "questionGu": "કમ્પ્યુટરનું આઉટપુટ ડિવાઇસ કયું છે?",
+    "options": [
+      {
+        "textEn": "Printer",
+        "textGu": "પ્રિન્ટર"
+      },
+      {
+        "textEn": "Mouse",
+        "textGu": "માઉસ"
+      },
+      {
+        "textEn": "MIC",
+        "textGu": "MIC"
+      },
+      {
+        "textEn": "Keyboard",
+        "textGu": "કીબોર્ડ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::674",
+    "subject": "ES",
+    "qid": "674",
+    "questionEn": "Which one is a storage device?",
+    "questionGu": "સ્ટોરેજ ડિવાઇસ કયું છે?",
+    "options": [
+      {
+        "textEn": "USB flash drive",
+        "textGu": "USB ફ્લૈશ ડ્રાાઇવ"
+      },
+      {
+        "textEn": "Projector screen",
+        "textGu": "પ્રોજેક્ટર સ્ક્રીીન"
+      },
+      {
+        "textEn": "Transistor",
+        "textGu": "ટ્રાાન્જિસ્ટર"
+      },
+      {
+        "textEn": "Printer",
+        "textGu": "પ્રિન્ટર"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::675",
+    "subject": "ES",
+    "qid": "675",
+    "questionEn": "Which one of the following options shows the synonyms for a word, we type in MS word?",
+    "questionGu": "નીચે આપેલામાંથી કયા વિકલ્પમાં આપણે MS word માં શબ્દ લખીએ છીએ તેના સમાનાર્થી બતાવે છે?",
+    "options": [
+      {
+        "textEn": "Style",
+        "textGu": "સ્ટાઈલ"
+      },
+      {
+        "textEn": "Hyperlink",
+        "textGu": "હાયપરલિંક"
+      },
+      {
+        "textEn": "Spell check",
+        "textGu": "સ્પેલ ચેક"
+      },
+      {
+        "textEn": "Thesaurus",
+        "textGu": "થિસૌરસ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::676",
+    "subject": "ES",
+    "qid": "676",
+    "questionEn": "You withdraw Rs.500/- from an ATM. The ATM machine gives out Rs.5000/-. Which of the following would\nbe ethically correct?",
+    "questionGu": "તમે એટીએમ_માંથી રૂપિયા 500/- ઉપાડો એટીએમ મશીન રૂ .5000/-આપે છે, નીચેનામાંથી કયું નૈતિક રીતે યોગ્ય હશે?",
+    "options": [
+      {
+        "textEn": "Make a complaint",
+        "textGu": "ફરિયાદ કરવું"
+      },
+      {
+        "textEn": "Drop the money near ATM",
+        "textGu": "એટીએમ પાસે પૈસા છોડો"
+      },
+      {
+        "textEn": "Give the money to the poor",
+        "textGu": "ગરીબોને પૈસા આપો"
+      },
+      {
+        "textEn": "Take the money",
+        "textGu": "પૈસા લઇ લો"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::677",
+    "subject": "ES",
+    "qid": "677",
+    "questionEn": "________ is the brain of the computer.",
+    "questionGu": "_________ એ કમ્પ્યુટરનું મગજ છે.",
+    "options": [
+      {
+        "textEn": "Central Processing unit (CPU)",
+        "textGu": "સેન્ટ્રલ પ્રોસેસિંગ યુનિટ (CPU)"
+      },
+      {
+        "textEn": "Desktop",
+        "textGu": "ડેસ્કટોપ"
+      },
+      {
+        "textEn": "Keyboard",
+        "textGu": "કીબોર્ડ"
+      },
+      {
+        "textEn": "Window",
+        "textGu": "વિન્ડો"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::678",
+    "subject": "ES",
+    "qid": "678",
+    "questionEn": "Which shortcut is used to save a word file in MS-Word?",
+    "questionGu": "MS-Word માં વર્ડ ફાઈલ સેવ કરવા માટે કયો શોર્ટકટ વપરાય છે?",
+    "options": [
+      {
+        "textEn": "Ctrl + S",
+        "textGu": "Ctrl + S"
+      },
+      {
+        "textEn": "Ctrl + B",
+        "textGu": "Ctrl + B"
+      },
+      {
+        "textEn": "Alt + S",
+        "textGu": "Alt + S"
+      },
+      {
+        "textEn": "Ctrl + N",
+        "textGu": "Ctrl + N"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::679",
+    "subject": "ES",
+    "qid": "679",
+    "questionEn": "Which shortcut key is used to underline the main headings of your resume?",
+    "questionGu": "તમારા રેઝ્યૂમેના મુખ્ય મથાળાને રેખાંકિત કરવા માટે કઈ શોર્ટકટ કીનો ઉપયોગ થાય છે?",
+    "options": [
+      {
+        "textEn": "Ctrl + X",
+        "textGu": "Ctrl + X"
+      },
+      {
+        "textEn": "Ctrl + B",
+        "textGu": "Ctrl + B"
+      },
+      {
+        "textEn": "Ctrl + U",
+        "textGu": "Ctrl + U"
+      },
+      {
+        "textEn": "Ctrl + L",
+        "textGu": "Ctrl + L"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::680",
+    "subject": "ES",
+    "qid": "680",
+    "questionEn": "A wireless technology that connects a laptop to the internet is called ___________.",
+    "questionGu": "લેપટોપને ઇન્ટરનેટ સાથે જોડતી વાયરલેસ ટેકનોલોજીને _________ કહેવાય છે.",
+    "options": [
+      {
+        "textEn": "Bluetooth",
+        "textGu": "બ્લુટુથ"
+      },
+      {
+        "textEn": "WiFi",
+        "textGu": "વાઇફાઇ"
+      },
+      {
+        "textEn": "Desktop",
+        "textGu": "ડેસ્કટોપ"
+      },
+      {
+        "textEn": "Source Network",
+        "textGu": "સ્ત્રોોત નેટવર્ક"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::681",
+    "subject": "ES",
+    "qid": "681",
+    "questionEn": "_________ tab is used to insert charts, graphs, images and page number into a word file.",
+    "questionGu": "_________ ટેબનો ઉપયોગ વર્ડ ફાઇલમાં ચાર્ટ, આલેખ, છબીઓ અને પૃષ્ઠ નંબર દાખલ કરવા માટે થાય છે.",
+    "options": [
+      {
+        "textEn": "Formatting tab",
+        "textGu": "ફોર્મેટિંગ ટૅબ"
+      },
+      {
+        "textEn": "Review pane",
+        "textGu": "સમીક્ષા ફલક"
+      },
+      {
+        "textEn": "Standard tab",
+        "textGu": "માનક ટેબ"
+      },
+      {
+        "textEn": "Insert tab",
+        "textGu": "ટેબ દાખલ કરો"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::682",
+    "subject": "ES",
+    "qid": "682",
+    "questionEn": "Which among the following is not an Online payment application?",
+    "questionGu": "નીચેનામાંથી કઈ ઓનલાઈન પેમેન્ટ એપ્લિકેશન નથી?",
+    "options": [
+      {
+        "textEn": "Banking applications",
+        "textGu": "બેંકિંગ એપ્લિકેશન્સ"
+      },
+      {
+        "textEn": "Instagram",
+        "textGu": "ઇન્સ્ટાગ્રાામ"
+      },
+      {
+        "textEn": "BHIM UPI",
+        "textGu": "BHIM UPI"
+      },
+      {
+        "textEn": "Google pay",
+        "textGu": "ગૂગલ પે"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::683",
+    "subject": "ES",
+    "qid": "683",
+    "questionEn": "_________ contains one or more worksheets.",
+    "questionGu": "___________ એક અથવા વધુ કાર્યપત્રકો ધરાવે છે.",
+    "options": [
+      {
+        "textEn": "Document",
+        "textGu": "દસ્તાવેજ"
+      },
+      {
+        "textEn": "Workfile",
+        "textGu": "વર્કફાઈલ"
+      },
+      {
+        "textEn": "Address bar",
+        "textGu": "એડ્રેસ બાર"
+      },
+      {
+        "textEn": "Workbook",
+        "textGu": "વર્કબુક"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::684",
+    "subject": "ES",
+    "qid": "684",
+    "questionEn": "A person who is associated with the starting of business is called __________.",
+    "questionGu": "જે વ્યક્તિ વ્યવસાયની શરૂઆત સાથે સંકળાયેલ હોય તેને _______ કહેવામાં આવે છે.",
+    "options": [
+      {
+        "textEn": "merchant",
+        "textGu": "વેપારી"
+      },
+      {
+        "textEn": "sales executive",
+        "textGu": "વેચાણ પ્રબંધક"
+      },
+      {
+        "textEn": "businessman",
+        "textGu": "ઉદ્યોોગપતિ"
+      },
+      {
+        "textEn": "entrepreneur",
+        "textGu": "ઉદ્યોોગસાહસિક"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::685",
+    "subject": "ES",
+    "qid": "685",
+    "questionEn": "As compared to small scale business, large scale business require _________.",
+    "questionGu": "સ્મૉલ સ્કેલ બિજનેસની તુલનામાં, લાર્જ સ્કેલ બિજનેસને __________ ની આવશ્યક છે।",
+    "options": [
+      {
+        "textEn": "more no. of workforce",
+        "textGu": "વર્કફોર્સની વધુ સંખ્યા"
+      },
+      {
+        "textEn": "small machines and tools",
+        "textGu": "નાના મશીનો અને સાધનો"
+      },
+      {
+        "textEn": "less no. of persons",
+        "textGu": "વ્યક્તિઓની સંખ્યા ઓછી"
+      },
+      {
+        "textEn": "less no. of capital",
+        "textGu": "કેપિટલની સંખ્યા ઓછી"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::686",
+    "subject": "ES",
+    "qid": "686",
+    "questionEn": "Entrepreneurship is also termed as _________.",
+    "questionGu": "ઉદ્યોોગસાહસિકતાને _______ તરીકે પણ ઓળખવામાં આવે છે.",
+    "options": [
+      {
+        "textEn": "self employment",
+        "textGu": "સ્વ રોજગાર"
+      },
+      {
+        "textEn": "employment seeker",
+        "textGu": "રોજગાર શોધનારા"
+      },
+      {
+        "textEn": "investor",
+        "textGu": "રોકાણકાર"
+      },
+      {
+        "textEn": "employer",
+        "textGu": "કામદાર"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::687",
+    "subject": "ES",
+    "qid": "687",
+    "questionEn": "In “SWOT” analysis, “S” stands for _________.",
+    "questionGu": "“SWOT” વિશ્લેષણમાં, “S” એટલે _______",
+    "options": [
+      {
+        "textEn": "Survey",
+        "textGu": "Survey"
+      },
+      {
+        "textEn": "Strength",
+        "textGu": "Strength"
+      },
+      {
+        "textEn": "Success",
+        "textGu": "Success"
+      },
+      {
+        "textEn": "Service",
+        "textGu": "Service"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::688",
+    "subject": "ES",
+    "qid": "688",
+    "questionEn": "In an economic growth, role of entrepreneur is to ________.",
+    "questionGu": "આર્થિક વિકાસમાં, ઉદ્યોોગસાહસિકની ભૂમિકા _______",
+    "options": [
+      {
+        "textEn": "generate unemployment",
+        "textGu": "બેરોજગારી પેદા કરવી"
+      },
+      {
+        "textEn": "stagnate standard of living",
+        "textGu": "સ્થિર જીવન ધોરણ"
+      },
+      {
+        "textEn": "unbalance the regional development",
+        "textGu": "પ્રાદેશિક વિકાસને અસંતુલિત કરવો"
+      },
+      {
+        "textEn": "improve per capita income",
+        "textGu": "માથાદીઠ આવકમાં સુધારો"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::689",
+    "subject": "ES",
+    "qid": "689",
+    "questionEn": "In SWOT analysis which pair is helpful?",
+    "questionGu": "SWOT વિશ્લેષણમાં કઈ જોડી મદદરૂપ છે?",
+    "options": [
+      {
+        "textEn": "Threats, Weakness",
+        "textGu": "Threats, Weakness"
+      },
+      {
+        "textEn": "Threats, Opportunities",
+        "textGu": "Threats, Opportunities"
+      },
+      {
+        "textEn": "Strengths, Weakness",
+        "textGu": "Strengths, Weakness"
+      },
+      {
+        "textEn": "Strengths, Opportunities",
+        "textGu": "Strengths, Opportunities"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::690",
+    "subject": "ES",
+    "qid": "690",
+    "questionEn": "Money invested in purchasing of raw materials, payment of wages and salaries, rental, electricity etc. comes under\n_________.",
+    "questionGu": "કાચા માલની ખરીદી, વેતન અને પગારની ચુકવણી, ભાડા, વીજળી વગેરેમાં જે નાણાંનું રોકાણ થાય છે તે _______ હેઠળ આવે છે.",
+    "options": [
+      {
+        "textEn": "fixed capital",
+        "textGu": "નિશ્ચિત મૂડી"
+      },
+      {
+        "textEn": "working capital",
+        "textGu": "કાર્યકારી મૂડી"
+      },
+      {
+        "textEn": "capital income",
+        "textGu": "મૂડી આવક"
+      },
+      {
+        "textEn": "long term capital",
+        "textGu": "લાંબા ગાળાની મૂડી"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::691",
+    "subject": "ES",
+    "qid": "691",
+    "questionEn": "MSME stands for ________.",
+    "questionGu": "MSME એટલે _______",
+    "options": [
+      {
+        "textEn": "Minor, Small and Medium Enterprises",
+        "textGu": "Minor, Small and Medium Enterprises"
+      },
+      {
+        "textEn": "Micro, Scale and Medium Enterprises",
+        "textGu": "Micro, Scale and Medium Enterprises"
+      },
+      {
+        "textEn": "Micro, Small and Medium Enterprises",
+        "textGu": "Micro, Small and Medium Enterprises"
+      },
+      {
+        "textEn": "Macro, Small and Medium Enterprises",
+        "textGu": "Macro, Small and Medium Enterprises"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::692",
+    "subject": "ES",
+    "qid": "692",
+    "questionEn": "Paid form of ideas, goods and services are called _________.",
+    "questionGu": "વિચારો, માલ અને સેવાઓના ચૂકવેલ સ્વરૂપને _______ કહેવામાં આવે છે",
+    "options": [
+      {
+        "textEn": "publicity",
+        "textGu": "પ્રચાર"
+      },
+      {
+        "textEn": "goodwill",
+        "textGu": "શુભેચ્છા"
+      },
+      {
+        "textEn": "advertisement",
+        "textGu": "જાહેરાત"
+      },
+      {
+        "textEn": "public relation",
+        "textGu": "જનસંપર્ક"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::693",
+    "subject": "ES",
+    "qid": "693",
+    "questionEn": "The enterprises engaged in the production of goods is known as _________.",
+    "questionGu": "માલના ઉત્પાદનમાં રોકાયેલા એન્ટરપ્રાઇઝને _______ તરીકે ઓળખવામાં આવે છે",
+    "options": [
+      {
+        "textEn": "manufacturing enterprise",
+        "textGu": "ઉત્પાદન એન્ટરપ્રાઇઝ"
+      },
+      {
+        "textEn": "service enterprises",
+        "textGu": "સર્વિસ એંટરપ્રાઇઝ્સ"
+      },
+      {
+        "textEn": "macro enterprises",
+        "textGu": "મેક્રોો એંટરપ્રાઇઝ"
+      },
+      {
+        "textEn": "micro enterprises",
+        "textGu": "માઇક્રોો એન્ટરપ્રાઇઝ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::694",
+    "subject": "ES",
+    "qid": "694",
+    "questionEn": "The expansion of GDP is __________.",
+    "questionGu": "GDP નું વિસ્તરણ ________",
+    "options": [
+      {
+        "textEn": "Godown Demand Product",
+        "textGu": "Godown Demand Product"
+      },
+      {
+        "textEn": "Grand Demand Product",
+        "textGu": "Grand Demand Product"
+      },
+      {
+        "textEn": "Gross Domestic Product",
+        "textGu": "Gross Domestic Product"
+      },
+      {
+        "textEn": "Giant Domestic Product",
+        "textGu": "Giant Domestic Product"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::695",
+    "subject": "ES",
+    "qid": "695",
+    "questionEn": "The expansion of SIDO is __________.",
+    "questionGu": "SIDO નું વિસ્તરણ _______",
+    "options": [
+      {
+        "textEn": "Small Income Development Organization",
+        "textGu": "Small Income Development Organization"
+      },
+      {
+        "textEn": "Small Investment Development Organization",
+        "textGu": "Small Investment Development Organization"
+      },
+      {
+        "textEn": "Small Industries Development Organization",
+        "textGu": "Small Industries Development Organization"
+      },
+      {
+        "textEn": "Standard Industry Development Organization",
+        "textGu": "Standard Industry Development Organization"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::696",
+    "subject": "ES",
+    "qid": "696",
+    "questionEn": "What approach is used to gain access to foreign markets and quickly promote an organizations interest?",
+    "questionGu": "વિદેશી બજારોમાં પ્રવેશ મેળવવા અને સંસ્થાઓના હિતને ઝડપથી પ્રોત્સાહન આપવા માટે કયા અભિગમનો ઉપયોગ\nકરવામાં આવે છે?",
+    "options": [
+      {
+        "textEn": "Licensing",
+        "textGu": "લાઇસન્સ લેવું"
+      },
+      {
+        "textEn": "Joint venture",
+        "textGu": "સંયુક્ત સાહસ"
+      },
+      {
+        "textEn": "Technology transfer",
+        "textGu": "ટેકનોલોજી સ્થાનાંતરણ"
+      },
+      {
+        "textEn": "Collaboration",
+        "textGu": "સહયોગ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::697",
+    "subject": "ES",
+    "qid": "697",
+    "questionEn": "Which investment is considered for deciding the status of manufacturing enterprises?",
+    "questionGu": "ઉત્પાદન ઉદ્યોોગોની સ્થિતિ નક્કી કરવા માટે કયા રોકાણને ધ્યાનમાં લેવામાં આવે છે?",
+    "options": [
+      {
+        "textEn": "Plant and machinery",
+        "textGu": "પ્લાન્ટ અને મશીનરી"
+      },
+      {
+        "textEn": "Building and land",
+        "textGu": "મકાન અને જમીન"
+      },
+      {
+        "textEn": "Working capital",
+        "textGu": "કાર્યકારી મૂડી"
+      },
+      {
+        "textEn": "Salary of employees",
+        "textGu": "કર્મચારીઓનો પગાર"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::698",
+    "subject": "ES",
+    "qid": "698",
+    "questionEn": "Which one is a correct channel through which marketers can reach customers?",
+    "questionGu": "કઇ એક સાચી ચેનલ છે કે જેના દ્વાારા નિર્માતાઓ ગ્રાહકો સુધી પહોંચી શકે?",
+    "options": [
+      {
+        "textEn": "Manufacture→ Retailer → Wholesaler → Customer",
+        "textGu": "Manufacture→ Retailer → Wholesaler → Customer"
+      },
+      {
+        "textEn": "Manufacturer → Retailer → Customer",
+        "textGu": "Manufacturer → Retailer → Customer"
+      },
+      {
+        "textEn": "Manufacturer → Customer → Retailer",
+        "textGu": "Manufacturer → Customer → Retailer"
+      },
+      {
+        "textEn": "Manufacturer → Retailer → Customer → Wholesaler",
+        "textGu": "Manufacturer → Retailer → Customer → Wholesaler"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::699",
+    "subject": "ES",
+    "qid": "699",
+    "questionEn": "A __________ person is someone who works for a person/organization and gets paid for that work.",
+    "questionGu": "_________ વ્યક્તિ એવી વ્યક્તિ છે જે વ્યક્તિ/સંસ્થા માટે કામ કરે છે અને તે કામ માટે ચૂકવણી કરે છે.",
+    "options": [
+      {
+        "textEn": "Self employed",
+        "textGu": "સ્વ રોજગારી"
+      },
+      {
+        "textEn": "Wage employed",
+        "textGu": "મજૂરી કામ કરે છે"
+      },
+      {
+        "textEn": "Entrepreneur",
+        "textGu": "ઉદ્યોોગસાહસિક"
+      },
+      {
+        "textEn": "None of the above",
+        "textGu": "ઉપર્યુક્તમાંથી કોઈ નહિ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::700",
+    "subject": "ES",
+    "qid": "700",
+    "questionEn": "Best way to identify customers needs is __________.",
+    "questionGu": "ગ્રાાહકોની જરૂરિયાતોને ઓળખવાની શ્રેષ્ઠ રીત __________ છે",
+    "options": [
+      {
+        "textEn": "by talking to them and survey",
+        "textGu": "તેમની સાથે વાત કરીને સર્વે કર્યો હતો"
+      },
+      {
+        "textEn": "by advertising on newspaper",
+        "textGu": "અખબાર પર જાહેરાત દ્વાારા"
+      },
+      {
+        "textEn": "by observation and message",
+        "textGu": "અવલોકન અને સંદેશ દ્વાારા"
+      },
+      {
+        "textEn": "through 3rd person",
+        "textGu": "3જી વ્યક્તિ દ્વાારા"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::701",
+    "subject": "ES",
+    "qid": "701",
+    "questionEn": "What is the full form of GST?",
+    "questionGu": "GST નું પૂર્ણ સ્વરૂપ શું છે?",
+    "options": [
+      {
+        "textEn": "Goods and Service Tax",
+        "textGu": "Goods and Service Tax"
+      },
+      {
+        "textEn": "Good and Sales Tax",
+        "textGu": "Good and Sales Tax"
+      },
+      {
+        "textEn": "Great Sales Tax",
+        "textGu": "Great Sales Tax"
+      },
+      {
+        "textEn": "Great Service Tax",
+        "textGu": "Great Service Tax"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::702",
+    "subject": "ES",
+    "qid": "702",
+    "questionEn": "What does 'A' in SMART stand for?",
+    "questionGu": "SMART માં 'A' નો અર્થ શું છે?",
+    "options": [
+      {
+        "textEn": "Ambitious",
+        "textGu": "Ambitious"
+      },
+      {
+        "textEn": "Awareness",
+        "textGu": "Awareness"
+      },
+      {
+        "textEn": "Action",
+        "textGu": "Action"
+      },
+      {
+        "textEn": "Achievable",
+        "textGu": "Achievable"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::703",
+    "subject": "ES",
+    "qid": "703",
+    "questionEn": "Probing questions helps you ________.",
+    "questionGu": "પ્રશ્નોોની તપાસ તમને મદદ કરે છે _______",
+    "options": [
+      {
+        "textEn": "to learn customer's pain point",
+        "textGu": "ગ્રાહકના પીડા બિંદુ જાણવા માટે"
+      },
+      {
+        "textEn": "to introduce yourself well to the customer",
+        "textGu": "ગ્રાહકને તમારો સારી રીતે પરિચય કરાવવા માટે."
+      },
+      {
+        "textEn": "to identify customer's specific needs",
+        "textGu": "ગ્રાાહકની ચોક્કસ જરૂરિયાતોને ઓળખવા માટે"
+      },
+      {
+        "textEn": "building trust so you can receive honest feedback",
+        "textGu": "વિશ્વાાસ બનાવો જેથી તમે પ્રમાણિક પ્રતિસાદ મેળવી શકો."
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::704",
+    "subject": "ES",
+    "qid": "704",
+    "questionEn": "It is best to ask __________ questions when asking questions.",
+    "questionGu": "પ્રશ્નોો પૂછતી વખતે __________ પ્રશ્નોો પૂછવા શ્રેષ્ઠ છે.",
+    "options": [
+      {
+        "textEn": "sensitive",
+        "textGu": "સંવેદનશીલ"
+      },
+      {
+        "textEn": "personal",
+        "textGu": "અંગત"
+      },
+      {
+        "textEn": "rude",
+        "textGu": "અસંસ્કારી"
+      },
+      {
+        "textEn": "open and close ended",
+        "textGu": "ખોલો અને બંધ સમાપ્ત"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::705",
+    "subject": "ES",
+    "qid": "705",
+    "questionEn": "Based on the information that you get through probing, you will be in a better position to make _________.",
+    "questionGu": "તમે ચકાસણી દ્વાારા મેળવેલ માહિતીના આધારે, તમે _______ બનાવવા માટે વધુ સારી સ્થિતિમાં હશો.",
+    "options": [
+      {
+        "textEn": "proper product suggestions",
+        "textGu": "યોગ્ય ઉત્પાદન સૂચનો"
+      },
+      {
+        "textEn": "build friendship",
+        "textGu": "મિત્રતા કેળવો"
+      },
+      {
+        "textEn": "no progress",
+        "textGu": "કોઈ પ્રગતિ નથી"
+      },
+      {
+        "textEn": "effective problem solving",
+        "textGu": "અસરકારક સમસ્યાનું નિરાકરણ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::706",
+    "subject": "ES",
+    "qid": "706",
+    "questionEn": "Which of the following should be avoided during probing?",
+    "questionGu": "તપાસ દરમિયાન નીચેનામાંથી કયું ટાળવું જોઈએ?",
+    "options": [
+      {
+        "textEn": "Listening carefully",
+        "textGu": "ધ્યાનથી સાંભળવું"
+      },
+      {
+        "textEn": "Repeating",
+        "textGu": "પુનરાવર્તન"
+      },
+      {
+        "textEn": "Summarizing",
+        "textGu": "સારાંશ"
+      },
+      {
+        "textEn": "Interrupting the customer",
+        "textGu": "ગ્રાાહકને ખલેલ પહોંચાડવી"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::707",
+    "subject": "ES",
+    "qid": "707",
+    "questionEn": "Feedback helps to __________.",
+    "questionGu": "ફીડબેક ____________ માં મદદ કરે છે।",
+    "options": [
+      {
+        "textEn": "exchange",
+        "textGu": "વિનિમય કરવી"
+      },
+      {
+        "textEn": "criticize",
+        "textGu": "નિંદા કરવી"
+      },
+      {
+        "textEn": "improve the service and meet customer satisfaction better",
+        "textGu": "સર્વિસમાં સુધારો કરો અને ગ્રાહક સંતોષને વધુ સારી રીતે પૂર્ણ કરવી"
+      },
+      {
+        "textEn": "identify mistakes",
+        "textGu": "ગલતી ઓળખો"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::708",
+    "subject": "ES",
+    "qid": "708",
+    "questionEn": "What actions should be taken after getting to know customer suggestions/problems?",
+    "questionGu": "ગ્રાાહકના સૂચનો/સમસ્યાઓ જાણ્યાા પછી શું પગલાં લેવા જોઈએ?",
+    "options": [
+      {
+        "textEn": "Ask, Categorize, Act, Followup",
+        "textGu": "પૂછો, વર્ગીકૃત કરો, કાર્ય કરો, અનુસરો"
+      },
+      {
+        "textEn": "Ask, Act, Categorize",
+        "textGu": "પૂછો, કાર્ય કરો, વર્ગીકૃત કરો"
+      },
+      {
+        "textEn": "Ask, Solve",
+        "textGu": "પૂછો, ઉકેલો"
+      },
+      {
+        "textEn": "Ask, Followup",
+        "textGu": "પૂછો, ફોલોઅપ કરો"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::709",
+    "subject": "ES",
+    "qid": "709",
+    "questionEn": "What is the meaning of an entry level job?",
+    "questionGu": "એન્ટ્રીી લેવલની નોકરીનો અર્થ શું છે?",
+    "options": [
+      {
+        "textEn": "It is a starting or junior level job",
+        "textGu": "તે પ્રારંભિક અથવા જુનિયર સ્તરની નોકરી છે"
+      },
+      {
+        "textEn": "Security guard",
+        "textGu": "પહેરેદાર"
+      },
+      {
+        "textEn": "It helps to enter the office",
+        "textGu": "તે ઓફિસમાં પ્રવેશવામાં મદદ કરે છે"
+      },
+      {
+        "textEn": "Junior interior designer",
+        "textGu": "જુનિયર ઇન્ટિરિયર ડિઝાઇનર"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::710",
+    "subject": "ES",
+    "qid": "710",
+    "questionEn": "Which of the following websites is a popular for finding jobs?",
+    "questionGu": "નોકરી શોધવા માટે આમાંથી કઈ વેબસાઇટ લોકપ્રિય છે?",
+    "options": [
+      {
+        "textEn": "WhatsApp",
+        "textGu": "WhatsApp"
+      },
+      {
+        "textEn": "Naukri.com",
+        "textGu": "Naukri.com"
+      },
+      {
+        "textEn": "Instagram",
+        "textGu": "Instagram"
+      },
+      {
+        "textEn": "Twitter.com",
+        "textGu": "Twitter.com"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::711",
+    "subject": "ES",
+    "qid": "711",
+    "questionEn": "What does 'M' stand for in SMART goal?",
+    "questionGu": "SMART ધ્યેયમાં 'M' નો અર્થ શું છે?",
+    "options": [
+      {
+        "textEn": "Memorable",
+        "textGu": "Memorable"
+      },
+      {
+        "textEn": "Manageable",
+        "textGu": "Manageable"
+      },
+      {
+        "textEn": "Measurable",
+        "textGu": "Measurable"
+      },
+      {
+        "textEn": "Meaningful",
+        "textGu": "Meaningful"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::712",
+    "subject": "ES",
+    "qid": "712",
+    "questionEn": "Information like date of birth, permanent address form a part of one’s __________ in the resume.",
+    "questionGu": "જન્મતારીખ, કાયમી સરનામું જેવી માહિતી બાયોડેટામાં વ્યક્તિના ________ નો એક ભાગ બનાવે છે.",
+    "options": [
+      {
+        "textEn": "Achievements",
+        "textGu": "સિદ્ધિઓ"
+      },
+      {
+        "textEn": "Career objectives",
+        "textGu": "કારકિર્દી હેતુઓ"
+      },
+      {
+        "textEn": "Personal details",
+        "textGu": "અંગત વિગતો"
+      },
+      {
+        "textEn": "Qualifications",
+        "textGu": "લાયકાત"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::713",
+    "subject": "ES",
+    "qid": "713",
+    "questionEn": "NAPS Stands for __________.",
+    "questionGu": "NAPS નો અર્થ છે ________",
+    "options": [
+      {
+        "textEn": "National Apprenticeship Promotion Scheme",
+        "textGu": "National Apprenticeship Promotion Scheme"
+      },
+      {
+        "textEn": "National Advertising Promotion Scheme",
+        "textGu": "National Advertising Promotion Scheme"
+      },
+      {
+        "textEn": "Non Apprenticeship Promotion Scheme",
+        "textGu": "Non Apprenticeship Promotion Scheme"
+      },
+      {
+        "textEn": "National Appointment Promoting Scheme",
+        "textGu": "National Appointment Promoting Scheme"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::715",
+    "subject": "ES",
+    "qid": "715",
+    "questionEn": "Which platform uses AI to suggest videos?",
+    "questionGu": "કયું પ્લેટફોર્મ વિડિઓઝ સૂચવવા માટે AI નો ઉપયોગ કરે છે?",
+    "options": [
+      {
+        "textEn": "Paint",
+        "textGu": "પેઇન્ટ"
+      },
+      {
+        "textEn": "YouTube",
+        "textGu": "યુટ્યુબ"
+      },
+      {
+        "textEn": "Calculator",
+        "textGu": "કેલ્ક્યુલેટર"
+      },
+      {
+        "textEn": "Notepad",
+        "textGu": "નોટપેડ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::716",
+    "subject": "ES",
+    "qid": "716",
+    "questionEn": "Which of these uses AI to show ads?",
+    "questionGu": "આમાંથી કયું જાહેરાતો બતાવવા માટે AI નો ઉપયોગ કરે છે?",
+    "options": [
+      {
+        "textEn": "Paint tool",
+        "textGu": "પેઇન્ટ ટૂલ"
+      },
+      {
+        "textEn": "MS Word",
+        "textGu": "એમએસ વર્ડ"
+      },
+      {
+        "textEn": "Facebook",
+        "textGu": "ફેસબુક"
+      },
+      {
+        "textEn": "Calendar",
+        "textGu": "કેલેન્ડર"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::717",
+    "subject": "ES",
+    "qid": "717",
+    "questionEn": "ML helps computers to learn from _________.",
+    "questionGu": "ML કમ્પ્યુટર્સને _________ પાસેથી શીખવામાં મદદ કરે છે.",
+    "options": [
+      {
+        "textEn": "Paints",
+        "textGu": "રંગો"
+      },
+      {
+        "textEn": "Wires",
+        "textGu": "વાયરો"
+      },
+      {
+        "textEn": "Data",
+        "textGu": "ડેટા"
+      },
+      {
+        "textEn": "Water",
+        "textGu": "પાણી"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::718",
+    "subject": "ES",
+    "qid": "718",
+    "questionEn": "What is a follow-up prompt?",
+    "questionGu": "ફોલો-અપ પ્રોમ્પ્ટ શું છે?",
+    "options": [
+      {
+        "textEn": "An extra instruction",
+        "textGu": "એક વધારાની સૂચના"
+      },
+      {
+        "textEn": "An image",
+        "textGu": "એક છબી"
+      },
+      {
+        "textEn": "A bookmark",
+        "textGu": "બુકમાર્ક"
+      },
+      {
+        "textEn": "A game code",
+        "textGu": "એક રમત કોડ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::719",
+    "subject": "ES",
+    "qid": "719",
+    "questionEn": "Which is a use of Generative AI?",
+    "questionGu": "જનરેટિવ AI નો ઉપયોગ કયો છે?",
+    "options": [
+      {
+        "textEn": "Boil water",
+        "textGu": "પાણી ઉકાળવા માટે"
+      },
+      {
+        "textEn": "Play cricket",
+        "textGu": "ક્રિકેટ રમવા માટે"
+      },
+      {
+        "textEn": "Create content",
+        "textGu": "સામગ્રીી બનાવવા માટે"
+      },
+      {
+        "textEn": "Draw on paper",
+        "textGu": "કાગળ પર દોરવા માટે"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::720",
+    "subject": "ES",
+    "qid": "720",
+    "questionEn": "What does ethical AI aim for?",
+    "questionGu": "નૈતિક AI નો હેતુ શું છે?",
+    "options": [
+      {
+        "textEn": "More likes",
+        "textGu": "વધુ પસંદો"
+      },
+      {
+        "textEn": "Louder audio",
+        "textGu": "મોટેથી ઓડિયો"
+      },
+      {
+        "textEn": "Fair use",
+        "textGu": "વાજબી ઉપયોગ"
+      },
+      {
+        "textEn": "Better drawing",
+        "textGu": "વધુ સારુંં ચિત્રકામ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::721",
+    "subject": "ES",
+    "qid": "721",
+    "questionEn": "Why should we use follow-up prompts?",
+    "questionGu": "આપણે ફોલો-અપ પ્રોમ્પ્ટનો ઉપયોગ શા માટે કરવો જોઈએ?",
+    "options": [
+      {
+        "textEn": "To stop AI",
+        "textGu": "AI ને રોકવા માટે"
+      },
+      {
+        "textEn": "To confuse AI",
+        "textGu": "AI ને મૂંઝવણમાં મૂકવા માટે"
+      },
+      {
+        "textEn": "To slow AI",
+        "textGu": "AI ને ધીમું કરવા માટે"
+      },
+      {
+        "textEn": "To improve response",
+        "textGu": "પ્રતિભાવ સુધારવા માટે"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::722",
+    "subject": "ES",
+    "qid": "722",
+    "questionEn": "What is Narrow AI?",
+    "questionGu": "નેરો એઆઈ શું છે?",
+    "options": [
+      {
+        "textEn": "Can sleep",
+        "textGu": "ઊંઘી શકે છે"
+      },
+      {
+        "textEn": "Talks like human",
+        "textGu": "માણસની જેમ વાતો કરે છે"
+      },
+      {
+        "textEn": "Does one task well",
+        "textGu": "એક કાર્ય સારી રીતે કરે છે"
+      },
+      {
+        "textEn": "Can do anything",
+        "textGu": "કંઈપણ કરી શકે છે"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::723",
+    "subject": "ES",
+    "qid": "723",
+    "questionEn": "What makes General AI different from other types of AI?",
+    "questionGu": "જનરલ એઆઈ અન્ય પ્રકારના એઆઈ કરતા શું અલગ બનાવે છે?",
+    "options": [
+      {
+        "textEn": "It does many tasks",
+        "textGu": "તે ઘણા કાર્યો કરે છે"
+      },
+      {
+        "textEn": "It is slow",
+        "textGu": "તે ધીમું છે."
+      },
+      {
+        "textEn": "It sleeps",
+        "textGu": "તે ઊંઘે છે"
+      },
+      {
+        "textEn": "It plays",
+        "textGu": "તે રમે છે"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::724",
+    "subject": "ES",
+    "qid": "724",
+    "questionEn": "Why is data important for AI?",
+    "questionGu": "AI માટે ડેટા શા માટે મહત્વપૂર્ણ છે?",
+    "options": [
+      {
+        "textEn": "AI uses data to learn",
+        "textGu": "AI શીખવા માટે ડેટાનો ઉપયોગ કરે છે"
+      },
+      {
+        "textEn": "To clean tools",
+        "textGu": "સાધનો સાફ કરવા માટે"
+      },
+      {
+        "textEn": "It helps in drawing",
+        "textGu": "તે ચિત્રકામમાં મદદ કરે છે"
+      },
+      {
+        "textEn": "To sleep well",
+        "textGu": "સારી ઊંઘ લેવા માટે"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::729",
+    "subject": "ES",
+    "qid": "729",
+    "questionEn": "Which is created by Generative AI?",
+    "questionGu": "જનરેટિવ AI દ્વાારા કયું બનાવવામાં આવ્યું છે?",
+    "options": [
+      {
+        "textEn": "Fan cover",
+        "textGu": "પંખાના કવર"
+      },
+      {
+        "textEn": "Paint brush",
+        "textGu": "પેઇન્ટ બ્રશ"
+      },
+      {
+        "textEn": "Poem",
+        "textGu": "કવિતા"
+      },
+      {
+        "textEn": "Nail cutter",
+        "textGu": "નેલ કટર"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::730",
+    "subject": "ES",
+    "qid": "730",
+    "questionEn": "Which AI tool can explain grammar?",
+    "questionGu": "કયું AI ટૂલ વ્યાકરણ સમજાવી શકે છે?",
+    "options": [
+      {
+        "textEn": "Notepad",
+        "textGu": "નોટપેડ"
+      },
+      {
+        "textEn": "Recorder",
+        "textGu": "રેકોર્ડર"
+      },
+      {
+        "textEn": "ChatGPT",
+        "textGu": "ચેટજીપીટી"
+      },
+      {
+        "textEn": "MS Paint",
+        "textGu": "MS પેઇન્ટ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::731",
+    "subject": "ES",
+    "qid": "731",
+    "questionEn": "What is a base prompt?",
+    "questionGu": "બેઝ પ્રોમ્પ્ટ શું છે?",
+    "options": [
+      {
+        "textEn": "A drawing",
+        "textGu": "એક ચિત્ર"
+      },
+      {
+        "textEn": "A note",
+        "textGu": "એક નોંધ"
+      },
+      {
+        "textEn": "A box",
+        "textGu": "એક બોક્સ"
+      },
+      {
+        "textEn": "First instruction to AI",
+        "textGu": "AI ને પ્રથમ સૂચના"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::733",
+    "subject": "ES",
+    "qid": "733",
+    "questionEn": "Where can AI spread fake news?",
+    "questionGu": "AI ખોટા સમાચાર ક્યાંાં ફેલાવી શકે છે?",
+    "options": [
+      {
+        "textEn": "Social media",
+        "textGu": "સોશિયલ મીડિયા"
+      },
+      {
+        "textEn": "Offline books",
+        "textGu": "ઓફલાઇન પુસ્તકો"
+      },
+      {
+        "textEn": "Pencil box",
+        "textGu": "પેન્સિલ બોક્સ"
+      },
+      {
+        "textEn": "TV screen",
+        "textGu": "ટીવી સ્ક્રીન"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::734",
+    "subject": "ES",
+    "qid": "734",
+    "questionEn": "Deep learning finds _______ in data.",
+    "questionGu": "ડીપ લર્નિંગ ડેટામાં _______ શોધે છે.",
+    "options": [
+      {
+        "textEn": "Errors",
+        "textGu": "ભૂલો"
+      },
+      {
+        "textEn": "Colors",
+        "textGu": "રંગો"
+      },
+      {
+        "textEn": "Files",
+        "textGu": "ફાઇલો"
+      },
+      {
+        "textEn": "Patterns",
+        "textGu": "પેટર્ન"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::735",
+    "subject": "ES",
+    "qid": "735",
+    "questionEn": "Where has AI replaced cashiers?",
+    "questionGu": "કેશિયર્સની જગ્યા AI એ ક્યાંાં લીધી છે?",
+    "options": [
+      {
+        "textEn": "Amazon Go",
+        "textGu": "એમેઝોન ગો"
+      },
+      {
+        "textEn": "TV show",
+        "textGu": "ટીવી શો"
+      },
+      {
+        "textEn": "Cooking class",
+        "textGu": "રસોઈનો વર્ગ"
+      },
+      {
+        "textEn": "Bus stop",
+        "textGu": "બસ સ્ટોપ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::736",
+    "subject": "ES",
+    "qid": "736",
+    "questionEn": "How can AI suggest jobs?",
+    "questionGu": "AI નોકરીઓ કેવી રીતે સૂચવી શકે છે?",
+    "options": [
+      {
+        "textEn": "By printing bills",
+        "textGu": "બિલ છાપીને"
+      },
+      {
+        "textEn": "By scanning faces",
+        "textGu": "ચહેરા સ્કેન કરીને"
+      },
+      {
+        "textEn": "From shopping list",
+        "textGu": "શોપિંગ સૂચિમાંથી"
+      },
+      {
+        "textEn": "By using the details you share",
+        "textGu": "તમે શેર કરો છો તે વિગતોનો ઉપયોગ કરીને"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::737",
+    "subject": "ES",
+    "qid": "737",
+    "questionEn": "Why does AI need training data?",
+    "questionGu": "AI ને તાલીમ ડેટાની શા માટે જરૂર છે?",
+    "options": [
+      {
+        "textEn": "To walk faster",
+        "textGu": "ઝડપથી ચાલવા માટે"
+      },
+      {
+        "textEn": "To jump faster",
+        "textGu": "ઝડપથી કૂદકો મારવા માટે"
+      },
+      {
+        "textEn": "To learn better",
+        "textGu": "વધુ સારી રીતે શીખવા માટે"
+      },
+      {
+        "textEn": "To play better",
+        "textGu": "વધુ સારી રીતે રમવા માટે"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::738",
+    "subject": "ES",
+    "qid": "738",
+    "questionEn": "How does ML improve performance?",
+    "questionGu": "ML કેવી રીતે કામગીરી સુધારે છે?",
+    "options": [
+      {
+        "textEn": "By sleeping",
+        "textGu": "ઊંઘ દ્વાારા"
+      },
+      {
+        "textEn": "By learning from data",
+        "textGu": "ડેટામાંથી શીખીને"
+      },
+      {
+        "textEn": "By guessing",
+        "textGu": "અનુમાન લગાવીને"
+      },
+      {
+        "textEn": "By turning off",
+        "textGu": "બંધ કરીને"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::740",
+    "subject": "ES",
+    "qid": "740",
+    "questionEn": "Why must AI use be fair?",
+    "questionGu": "AI નો ઉપયોગ શા માટે વાજબી હોવો જોઈએ?",
+    "options": [
+      {
+        "textEn": "To avoid harm",
+        "textGu": "નુકસાન ટાળવા માટે"
+      },
+      {
+        "textEn": "To print bills",
+        "textGu": "બિલ છાપવા માટે"
+      },
+      {
+        "textEn": "To eat snacks",
+        "textGu": "નાસ્તો ખાવા માટે"
+      },
+      {
+        "textEn": "To stop talking",
+        "textGu": "વાત કરવાનું બંધ કરવા માટે"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::741",
+    "subject": "ES",
+    "qid": "741",
+    "questionEn": "What caused hiring bias in AI?",
+    "questionGu": "AI માં ભરતી પૂર્વગ્રહનું કારણ શું હતું?",
+    "options": [
+      {
+        "textEn": "Old data used",
+        "textGu": "વપરાયેલ જૂનો ડેટા"
+      },
+      {
+        "textEn": "New photos",
+        "textGu": "નવા ફોટા"
+      },
+      {
+        "textEn": "Different food",
+        "textGu": "વિવિધ ખોરાક"
+      },
+      {
+        "textEn": "Hard questions",
+        "textGu": "મુશ્કેલ પ્રશ્નોો"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::742",
+    "subject": "ES",
+    "qid": "742",
+    "questionEn": "How can AI affect trust on the internet?",
+    "questionGu": "AI ઇન્ટરનેટ પરના વિશ્વાાસને કેવી રીતે અસર કરી શકે છે?",
+    "options": [
+      {
+        "textEn": "By blocking users",
+        "textGu": "વપરાશકર્તાઓને અવરોધિત કરીને"
+      },
+      {
+        "textEn": "By uploading notes",
+        "textGu": "નોંધો અપલોડ કરીને"
+      },
+      {
+        "textEn": "By sharing wrong news",
+        "textGu": "ખોટા સમાચાર શેર કરીને"
+      },
+      {
+        "textEn": "By creating noise",
+        "textGu": "અવાજ પેદા કરીને"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::743",
+    "subject": "ES",
+    "qid": "743",
+    "questionEn": "How does Gemini help users?",
+    "questionGu": "જેમિની વપરાશકર્તાઓને કેવી રીતે મદદ કરે છે?",
+    "options": [
+      {
+        "textEn": "By generating content",
+        "textGu": "સામગ્રીી ઉત્પન્ન કરીને"
+      },
+      {
+        "textEn": "By storing food",
+        "textGu": "ખોરાક સંગ્રહ કરીને"
+      },
+      {
+        "textEn": "By boiling water",
+        "textGu": "પાણી ઉકાળીને"
+      },
+      {
+        "textEn": "By building shelves",
+        "textGu": "છાજલીઓ બનાવીને"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::744",
+    "subject": "ES",
+    "qid": "744",
+    "questionEn": "How can teachers use AI tools?",
+    "questionGu": "શિક્ષકો AI ટૂલ્સનો ઉપયોગ કેવી રીતે કરી શકે?",
+    "options": [
+      {
+        "textEn": "To lock doors",
+        "textGu": "દરવાજા બંધ કરવા"
+      },
+      {
+        "textEn": "To close shops",
+        "textGu": "દુકાનો બંધ કરવા"
+      },
+      {
+        "textEn": "To give feedback",
+        "textGu": "પ્રતિસાદ આપવા"
+      },
+      {
+        "textEn": "To ring bells",
+        "textGu": "ઘંટ વગાડવા"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Welder_ES_Blooket_2026.csv",
+    "importedAt": 1764633600000
+  }
+]
