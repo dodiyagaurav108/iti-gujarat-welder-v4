@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0F294A"/>
+  <rect x="32" y="32" width="448" height="448" rx="76" fill="none" stroke="#1E4B85" stroke-width="8"/>
+  <!-- Welding Helmet / Shield Outline -->
+  <path d="M156 128h200c22 0 40 18 40 40v118c0 68-54 128-140 156-86-28-140-88-140-156V168c0-22 18-40 40-40z" fill="#173B6B" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Visor Window -->
+  <rect x="166" y="182" width="180" height="72" rx="14" fill="#09182E" stroke="#F97316" stroke-width="10"/>
+  <!-- Welding Arc Sparks -->
+  <path d="M256 286l-18 44h32l-14 48 44-62h-32l16-30z" fill="#F97316"/>
+  <circle cx="198" cy="316" r="8" fill="#FDBA74"/>
+  <circle cx="318" cy="308" r="7" fill="#FDBA74"/>
+  <circle cx="302" cy="356" r="6" fill="#FB923C"/>
+</svg>

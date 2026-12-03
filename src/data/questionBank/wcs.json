@@ -1,1 +1,566 @@
-[]
+[
+  {
+    "uid": "WCS::501",
+    "subject": "WCS",
+    "qid": "501",
+    "questionEn": "What are the two classifications of system of units?",
+    "questionGu": "એકમોની સિસ્ટમના બે વર્ગીકરણ કયા છે?",
+    "options": [
+      {
+        "textEn": "Fundamental and derived",
+        "textGu": "મૂળભૂત અને તારવેલી"
+      },
+      {
+        "textEn": "Gravitational and non-gravitational",
+        "textGu": "ગુરુત્વાકર્ષણ અને ગુરુત્વાકર્ષણ"
+      },
+      {
+        "textEn": "Metric and International",
+        "textGu": "મેટ્રિક અને આંતરરાષ્ટ્રીીય"
+      },
+      {
+        "textEn": "British and Metric",
+        "textGu": "બ્રિટિશ અને મેટ્રિક"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::502",
+    "subject": "WCS",
+    "qid": "502",
+    "questionEn": "What are fundamental units?",
+    "questionGu": "મૂળભૂત એકમો શું છે?",
+    "options": [
+      {
+        "textEn": "Length, Pressure, Volume",
+        "textGu": "લંબાઈ, દબાણ, વોલ્યુમ"
+      },
+      {
+        "textEn": "Length, Mass, Area",
+        "textGu": "લંબાઈ, માસ, ક્ષેત્ર"
+      },
+      {
+        "textEn": "Length, Mass, Volume",
+        "textGu": "લંબાઈ, માસ, વોલ્યુમ"
+      },
+      {
+        "textEn": "Length, Mass, Time",
+        "textGu": "લંબાઈ, માસ, સમય"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::503",
+    "subject": "WCS",
+    "qid": "503",
+    "questionEn": "What denotes letter 'M' in MKS system?",
+    "questionGu": "MKS સિસ્ટમમાં 'M' અક્ષરને શું સૂચવે છે?",
+    "options": [
+      {
+        "textEn": "Mile",
+        "textGu": "માઇલ"
+      },
+      {
+        "textEn": "Millimeter",
+        "textGu": "મિલીમીટર"
+      },
+      {
+        "textEn": "Meter",
+        "textGu": "મીટર"
+      },
+      {
+        "textEn": "Micron",
+        "textGu": "માઇક્રોોન"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::504",
+    "subject": "WCS",
+    "qid": "504",
+    "questionEn": "How many millimetres are there in 1 inch?",
+    "questionGu": "1 ઇંચમાં કેટલા મિલીમીટર છે?",
+    "options": [
+      {
+        "textEn": "24.5 mm",
+        "textGu": "24.5 mm"
+      },
+      {
+        "textEn": "25.4 mm",
+        "textGu": "25.4 mm"
+      },
+      {
+        "textEn": "2.45 mm",
+        "textGu": "2.45 mm"
+      },
+      {
+        "textEn": "2.54 mm",
+        "textGu": "2.54 mm"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::505",
+    "subject": "WCS",
+    "qid": "505",
+    "questionEn": "What is the square root of 529?",
+    "questionGu": "529 નો વર્ગમૂળ શું છે?",
+    "options": [
+      {
+        "textEn": "33",
+        "textGu": "33"
+      },
+      {
+        "textEn": "23",
+        "textGu": "23"
+      },
+      {
+        "textEn": "43",
+        "textGu": "43"
+      },
+      {
+        "textEn": "13",
+        "textGu": "13"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::506",
+    "subject": "WCS",
+    "qid": "506",
+    "questionEn": "Convert 0.456 decimal fraction into percentage?",
+    "questionGu": "0.456 દશાંશ અપૂર્ણાંકને ટકાવારીમાં ફેરવો?",
+    "options": [
+      {
+        "textEn": "4.56%",
+        "textGu": "4.56%"
+      },
+      {
+        "textEn": "0.0456%",
+        "textGu": "0.0456%"
+      },
+      {
+        "textEn": "0.456%",
+        "textGu": "0.456%"
+      },
+      {
+        "textEn": "45.6%",
+        "textGu": "45.6%"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::507",
+    "subject": "WCS",
+    "qid": "507",
+    "questionEn": "Which metal contains iron as a major content?",
+    "questionGu": "કઈ સામગ્રીમાં મુખ્ય સામગ્રી તરીકે આયર્ન હોય છે?",
+    "options": [
+      {
+        "textEn": "Zinc",
+        "textGu": "ઝીંક"
+      },
+      {
+        "textEn": "Brass metal",
+        "textGu": "પિત્તળ ધાતુ"
+      },
+      {
+        "textEn": "Bronze metal",
+        "textGu": "કાંસ્ય ધાતુ"
+      },
+      {
+        "textEn": "Ferrous metal",
+        "textGu": "ફેરસ મેટલ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::508",
+    "subject": "WCS",
+    "qid": "508",
+    "questionEn": "Which property of metal has its power of returning to its original shape after the applied force is released?",
+    "questionGu": "ધાતુની કઈ સંપત્તિમાં તેની લાગુ આકાર છૂટા થયા પછી તેના મૂળ આકારમાં પાછા આવવાની શક્તિ છે?",
+    "options": [
+      {
+        "textEn": "Malleability",
+        "textGu": "ક્ષીણતા"
+      },
+      {
+        "textEn": "Plasticity",
+        "textGu": "પ્લાસ્ટીસીટી"
+      },
+      {
+        "textEn": "Elasticity",
+        "textGu": "સ્થિતિસ્થાપકતા"
+      },
+      {
+        "textEn": "Tenacity",
+        "textGu": "સખ્તાઇ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::509",
+    "subject": "WCS",
+    "qid": "509",
+    "questionEn": "Which property of a metal possessed by it melts when heat is applied?",
+    "questionGu": "જ્યાારે ગરમી લાગુ પડે છે ત્યારે ધાતુની કઇ સંપત્તિ ઓગળે છે?",
+    "options": [
+      {
+        "textEn": "Malleability",
+        "textGu": "ક્ષીણતા"
+      },
+      {
+        "textEn": "Tenacity",
+        "textGu": "સખ્તાઇ"
+      },
+      {
+        "textEn": "Fusibility",
+        "textGu": "ફ્યુઝિબિલિટી"
+      },
+      {
+        "textEn": "Conductivity",
+        "textGu": "વાહકતા"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::510",
+    "subject": "WCS",
+    "qid": "510",
+    "questionEn": "Which cast iron cannot be welded?",
+    "questionGu": "કયા કાસ્ટ આયર્નને વેલ્ડ કરી શકાતા નથી?",
+    "options": [
+      {
+        "textEn": "Nodular cast iron",
+        "textGu": "નોડ્યુલર કાસ્ટ આયર્ન"
+      },
+      {
+        "textEn": "White cast iron",
+        "textGu": "સફેદ કાસ્ટ આયર્ન"
+      },
+      {
+        "textEn": "Grey cast iron",
+        "textGu": "ગ્રે કાસ્ટ આયર્ન"
+      },
+      {
+        "textEn": "Malleable cast iron",
+        "textGu": "નબળી કાસ્ટ આયર્ન"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::511",
+    "subject": "WCS",
+    "qid": "511",
+    "questionEn": "What is termed as the quantity of matter contained in a body?",
+    "questionGu": "શરીરમાં રહેલા પદાર્થના માત્રાને શું કહે છે?",
+    "options": [
+      {
+        "textEn": "Specific gravity",
+        "textGu": "ચોક્કસ ગુરુત્વાકર્ષણ"
+      },
+      {
+        "textEn": "Volume",
+        "textGu": "વોલ્યુમ"
+      },
+      {
+        "textEn": "Density",
+        "textGu": "ઘનતા"
+      },
+      {
+        "textEn": "Mass",
+        "textGu": "માસ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::512",
+    "subject": "WCS",
+    "qid": "512",
+    "questionEn": "What is called mass per unit volume of a substances?",
+    "questionGu": "પદાર્થના એકમ વોલ્યુમ માસ શું કહેવાય છે?",
+    "options": [
+      {
+        "textEn": "Density",
+        "textGu": "ઘનતા"
+      },
+      {
+        "textEn": "Weight",
+        "textGu": "વજન"
+      },
+      {
+        "textEn": "Mass",
+        "textGu": "માસ"
+      },
+      {
+        "textEn": "Volume",
+        "textGu": "વોલ્યુમ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::513",
+    "subject": "WCS",
+    "qid": "513",
+    "questionEn": "What is the S.I unit of heat?",
+    "questionGu": "ગરમીનું એસઆઈ યુનિટ શું છે?",
+    "options": [
+      {
+        "textEn": "British thermal unit",
+        "textGu": "બ્રિટીશ થર્મલ યુનિટ"
+      },
+      {
+        "textEn": "Calorie",
+        "textGu": "કેલરી"
+      },
+      {
+        "textEn": "Joule",
+        "textGu": "જૂલ"
+      },
+      {
+        "textEn": "Centigrade heat unit",
+        "textGu": "સેન્ટીગ્રેડ હીટ યુનિટ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::514",
+    "subject": "WCS",
+    "qid": "514",
+    "questionEn": "What is the value for specific heat of water?",
+    "questionGu": "પાણીની ચોક્કસ ગરમી માટેનું મૂલ્ય શું છે?",
+    "options": [
+      {
+        "textEn": "2",
+        "textGu": "2"
+      },
+      {
+        "textEn": "1",
+        "textGu": "1"
+      },
+      {
+        "textEn": "4",
+        "textGu": "4"
+      },
+      {
+        "textEn": "3",
+        "textGu": "3"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::515",
+    "subject": "WCS",
+    "qid": "515",
+    "questionEn": "What is the boiling point of water?",
+    "questionGu": "પાણીનો ઉકળતા બિંદુ શું છે?",
+    "options": [
+      {
+        "textEn": "212oC",
+        "textGu": "212oC"
+      },
+      {
+        "textEn": "0oC",
+        "textGu": "0oC"
+      },
+      {
+        "textEn": "32oC",
+        "textGu": "32oC"
+      },
+      {
+        "textEn": "100oC",
+        "textGu": "100oC"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::516",
+    "subject": "WCS",
+    "qid": "516",
+    "questionEn": "Which is the unit of current?",
+    "questionGu": "વર્તમાનનું એકમ કયું છે?",
+    "options": [
+      {
+        "textEn": "Ohm",
+        "textGu": "ઓમ"
+      },
+      {
+        "textEn": "Ampere",
+        "textGu": "એમ્પીયર"
+      },
+      {
+        "textEn": "Volt",
+        "textGu": "વોલ્ટ"
+      },
+      {
+        "textEn": "Watt",
+        "textGu": "વattટ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::517",
+    "subject": "WCS",
+    "qid": "517",
+    "questionEn": "What is the flow of electrons in any conductor?",
+    "questionGu": "કોઈપણ કંડક્ટરમાં ઇલેક્ટ્રોોનનો પ્રવાહ શું છે?",
+    "options": [
+      {
+        "textEn": "Current",
+        "textGu": "વર્તમાન"
+      },
+      {
+        "textEn": "Power",
+        "textGu": "પાવર"
+      },
+      {
+        "textEn": "Resistance",
+        "textGu": "પ્રતિકાર"
+      },
+      {
+        "textEn": "Voltage",
+        "textGu": "વિદ્યુત્સ્થીતિમાન"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::518",
+    "subject": "WCS",
+    "qid": "518",
+    "questionEn": "What is the side of a square whose area is 625mm2?",
+    "questionGu": "ચોરસની બાજુ શું છે જેનું ક્ષેત્રફળ 625 મીમી2 છે?",
+    "options": [
+      {
+        "textEn": "25 mm",
+        "textGu": "25 mm"
+      },
+      {
+        "textEn": "20 mm",
+        "textGu": "20 mm"
+      },
+      {
+        "textEn": "15 mm",
+        "textGu": "15 mm"
+      },
+      {
+        "textEn": "30 mm",
+        "textGu": "30 mm"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::519",
+    "subject": "WCS",
+    "qid": "519",
+    "questionEn": "What is the area of a rectangle, whose length and breadth are 10cm and 8cm respectively?",
+    "questionGu": "લંબચોરસનું ક્ષેત્રફળ, જેની લંબાઈ અને પહોળાઈ અનુક્રમે 10 સેમી અને 8 સેમી છે?",
+    "options": [
+      {
+        "textEn": "85 cm2",
+        "textGu": "85 cm2"
+      },
+      {
+        "textEn": "75 cm2",
+        "textGu": "75 cm2"
+      },
+      {
+        "textEn": "80 cm2",
+        "textGu": "80 cm2"
+      },
+      {
+        "textEn": "90 cm2",
+        "textGu": "90 cm2"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "WCS::520",
+    "subject": "WCS",
+    "qid": "520",
+    "questionEn": "What is the value of tan 45o if sin 45o = 1/√2?",
+    "questionGu": "જો Sin θ =1/√2 હોય તો tan 45o ની કિમત શું થાય ?",
+    "options": [
+      {
+        "textEn": "A",
+        "textGu": "A",
+        "imageKey": "/figures/wcs-ed/20_A.png"
+      },
+      {
+        "textEn": "B",
+        "textGu": "B",
+        "imageKey": "/figures/wcs-ed/20_B.png"
+      },
+      {
+        "textEn": "1",
+        "textGu": "1",
+        "imageKey": "/figures/wcs-ed/20_C.png"
+      },
+      {
+        "textEn": "D",
+        "textGu": "D",
+        "imageKey": "/figures/wcs-ed/20_D.png"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  }
+]

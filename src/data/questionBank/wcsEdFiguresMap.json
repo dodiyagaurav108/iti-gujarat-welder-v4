@@ -1,0 +1,144 @@
+{
+  "subjects": [
+    "WCS",
+    "ED"
+  ],
+  "basePath": "/figures/wcs-ed/",
+  "totalImageFiles": 55,
+  "matchedQidCount": 23,
+  "expectedFigureQids": [
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "526",
+    "527",
+    "528",
+    "529",
+    "531",
+    "532",
+    "533",
+    "534",
+    "535",
+    "536",
+    "537",
+    "538",
+    "539",
+    "540",
+    "541",
+    "542",
+    "543",
+    "544"
+  ],
+  "missingFigureQids": [],
+  "matchedByQid": {
+    "521": [
+      "/figures/wcs-ed/21.png"
+    ],
+    "522": [
+      "/figures/wcs-ed/22.png"
+    ],
+    "523": [
+      "/figures/wcs-ed/23.png"
+    ],
+    "524": [
+      "/figures/wcs-ed/24.png"
+    ],
+    "527": [
+      "/figures/wcs-ed/27.png"
+    ],
+    "528": [
+      "/figures/wcs-ed/28.png"
+    ],
+    "529": [
+      "/figures/wcs-ed/29.png"
+    ],
+    "532": [
+      "/figures/wcs-ed/32.png"
+    ],
+    "533": [
+      "/figures/wcs-ed/33.png"
+    ],
+    "534": [
+      "/figures/wcs-ed/34.png"
+    ],
+    "535": [
+      "/figures/wcs-ed/35.png"
+    ],
+    "536": [
+      "/figures/wcs-ed/36.png"
+    ],
+    "537": [
+      "/figures/wcs-ed/37.png"
+    ],
+    "541": [
+      "/figures/wcs-ed/41.png"
+    ],
+    "543": [
+      "/figures/wcs-ed/43.png"
+    ]
+  },
+  "optionMatchedByQid": {
+    "520": {
+      "0": "/figures/wcs-ed/20_A.png",
+      "1": "/figures/wcs-ed/20_B.png",
+      "2": "/figures/wcs-ed/20_C.png",
+      "3": "/figures/wcs-ed/20_D.png"
+    },
+    "526": {
+      "0": "/figures/wcs-ed/26_A.png",
+      "1": "/figures/wcs-ed/26_B.png",
+      "2": "/figures/wcs-ed/26_C.png",
+      "3": "/figures/wcs-ed/26_D.png"
+    },
+    "531": {
+      "0": "/figures/wcs-ed/31_A.png",
+      "1": "/figures/wcs-ed/31_B.png",
+      "2": "/figures/wcs-ed/31_C.png",
+      "3": "/figures/wcs-ed/31_D.png"
+    },
+    "538": {
+      "0": "/figures/wcs-ed/38_A.png",
+      "1": "/figures/wcs-ed/38_B.png",
+      "2": "/figures/wcs-ed/38_C.png",
+      "3": "/figures/wcs-ed/38_D.png"
+    },
+    "539": {
+      "0": "/figures/wcs-ed/39_A.png",
+      "1": "/figures/wcs-ed/39_B.png",
+      "2": "/figures/wcs-ed/39_C.png",
+      "3": "/figures/wcs-ed/39_D.png"
+    },
+    "540": {
+      "0": "/figures/wcs-ed/40_A.png",
+      "1": "/figures/wcs-ed/40_B.png",
+      "2": "/figures/wcs-ed/40_C.png",
+      "3": "/figures/wcs-ed/40_D.png"
+    },
+    "542": {
+      "0": "/figures/wcs-ed/42_A.png",
+      "1": "/figures/wcs-ed/42_B.png",
+      "2": "/figures/wcs-ed/42_C.png",
+      "3": "/figures/wcs-ed/42_D.png"
+    },
+    "544": {
+      "0": "/figures/wcs-ed/44_A.png",
+      "1": "/figures/wcs-ed/44_B.png",
+      "2": "/figures/wcs-ed/44_C.png",
+      "3": "/figures/wcs-ed/44_D.png"
+    }
+  },
+  "compositeByQid": {
+    "520": "/figures/wcs-ed/20_ABCD.png",
+    "526": "/figures/wcs-ed/26_ABCD.png",
+    "531": "/figures/wcs-ed/31_ABCD.png",
+    "538": "/figures/wcs-ed/38_ABCD.png",
+    "539": "/figures/wcs-ed/39_ABCD.png",
+    "540": "/figures/wcs-ed/40_ABCD.png",
+    "542": "/figures/wcs-ed/42_ABCD.png",
+    "544": "/figures/wcs-ed/44_ABCD.png"
+  },
+  "unresolvedFiles": [],
+  "invalidFiles": []
+}

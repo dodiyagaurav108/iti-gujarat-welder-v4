@@ -447,7 +447,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           100% FREE | 100% OFFLINE | NO ADS
         </p>
         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
-          App Developer: <span className="font-semibold text-slate-900 dark:text-white">Gaurav Dodiya (ITI PORBANDAR)</span>
+          App Developer: <span className="font-semibold text-slate-900 dark:text-white">Gaurav Dodiya, ITI Porbandar</span>
         </p>
       </footer>
     </div>

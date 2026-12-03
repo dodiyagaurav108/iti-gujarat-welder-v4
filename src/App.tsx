@@ -23,6 +23,7 @@ import {
   deleteExamSession,
   getActiveExamSession,
   getBookmarkedQuestions,
+  getEligibleSubjectCounts,
   getExamResultById,
   getExamResults,
   getExamSession,
@@ -64,9 +65,17 @@ import { DEFAULT_SETTINGS } from '@/src/types/cbt';
 
 export default function App() {
   const [ready, setReady] = useState(false);
+  const [splashDone, setSplashDone] = useState(false);
   const [screen, setScreen] = useState<AppScreen>({ name: 'home' });
   const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
   const [counts, setCounts] = useState<Record<SubjectCode | 'total', number>>({
+    TT: 0,
+    ES: 0,
+    WCS: 0,
+    ED: 0,
+    total: 0,
+  });
+  const [eligibleCounts, setEligibleCounts] = useState<Record<SubjectCode | 'total', number>>({
     TT: 0,
     ES: 0,
     WCS: 0,
@@ -108,6 +117,7 @@ export default function App() {
     const [
       loadedSettings,
       loadedCounts,
+      loadedEligibleCounts,
       loadedFiguresCount,
       loadedPapers,
       loadedWrong,
@@ -118,6 +128,7 @@ export default function App() {
     ] = await Promise.all([
       getSettings(),
       getSubjectCounts(),
+      getEligibleSubjectCounts(),
       getFiguresCount(),
       getPreviousPapers(),
       getWrongQuestions(),
@@ -129,6 +140,7 @@ export default function App() {
 
     setSettings(loadedSettings);
     setCounts(loadedCounts);
+    setEligibleCounts(loadedEligibleCounts);
     setFiguresCount(loadedFiguresCount);
     setPapers(loadedPapers);
     setWrongRecords(loadedWrong);
@@ -136,6 +148,13 @@ export default function App() {
     setBookmarks(loadedBookmarks);
     setResults(loadedResults);
     setActiveSession(loadedSession || null);
+  }, []);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      setSplashDone(true);
+    }, 650);
+    return () => window.clearTimeout(timer);
   }, []);
 
   useEffect(() => {
@@ -389,15 +408,14 @@ export default function App() {
     }
   };
 
-  if (!ready) {
+  if (!ready || !splashDone) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-slate-50 dark:bg-[#09111E] text-slate-900 dark:text-white p-6">
-        <div className="text-center space-y-2">
-          <div className="text-base font-bold">GUJARAT ITI WELDER</div>
-          <div className="text-xs text-slate-500 dark:text-slate-400">
-            Loading offline CBT database...
-          </div>
-        </div>
+      <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F294A] overflow-hidden select-none">
+        <img
+          src="/branding/splash.png"
+          alt="GUJARAT ITI WELDER – OFFLINE CBT EXAM"
+          className="max-h-full max-w-full w-auto h-auto object-contain"
+        />
       </div>
     );
   }
@@ -440,8 +458,10 @@ export default function App() {
 
       {screen.name === 'subject' && (
         <SubjectQuickStartView
+          key={screen.subject}
           subject={screen.subject}
-          availableCount={counts[screen.subject]}
+          availableCount={eligibleCounts[screen.subject]}
+          totalCount={counts[screen.subject]}
           settings={settings}
           onStartExam={handleStartExam}
           onNavigate={handleNavigate}
@@ -450,7 +470,7 @@ export default function App() {
 
       {screen.name === 'mock' && (
         <MockTestIntroView
-          counts={counts}
+          counts={eligibleCounts}
           settings={settings}
           onStartExam={handleStartExam}
           onNavigate={handleNavigate}
@@ -459,7 +479,7 @@ export default function App() {
 
       {screen.name === 'daily' && (
         <DailyPracticeView
-          counts={counts}
+          counts={eligibleCounts}
           results={results}
           settings={settings}
           onStartExam={handleStartExam}
@@ -469,7 +489,7 @@ export default function App() {
 
       {screen.name === 'custom' && (
         <CustomExamView
-          counts={counts}
+          counts={eligibleCounts}
           settings={settings}
           onStartExam={handleStartExam}
           onNavigate={handleNavigate}

@@ -249,7 +249,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   gujaratiFontSize: 'large',
   englishFontSize: 'normal',
   mockPattern: DEFAULT_MOCK_PATTERN,
-  bankVersion: '2026.3.0-tt-figures',
+  bankVersion: '2026.4.0-wcs-ed',
 };
 
 export type AppScreen =

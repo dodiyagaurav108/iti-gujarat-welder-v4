@@ -16,6 +16,7 @@ import { computeAutoTimerSeconds } from '@/src/services/examEngine';
 interface SubjectQuickStartViewProps {
   subject: SubjectCode;
   availableCount: number;
+  totalCount?: number;
   settings: AppSettings;
   onStartExam: (config: ExamConfig) => void;
   onNavigate: (screen: AppScreen) => void;
@@ -24,6 +25,7 @@ interface SubjectQuickStartViewProps {
 export const SubjectQuickStartView: React.FC<SubjectQuickStartViewProps> = ({
   subject,
   availableCount,
+  totalCount,
   settings,
   onStartExam,
   onNavigate,
@@ -75,7 +77,12 @@ export const SubjectQuickStartView: React.FC<SubjectQuickStartViewProps> = ({
           {meta.nameGu}
         </p>
         <p className="text-sm text-slate-500 dark:text-slate-400 font-mono-nums pt-1">
-          Available Question Bank: <strong className="text-slate-900 dark:text-white">{availableCount}</strong> Questions
+          Exam-Ready Question Bank: <strong className="text-slate-900 dark:text-white">{availableCount}</strong> Questions
+          {typeof totalCount === 'number' && totalCount > availableCount && (
+            <span className="ml-2 text-xs text-orange-600 dark:text-orange-400">
+              ({totalCount} in Master Bank · {totalCount - availableCount} pending figures)
+            </span>
+          )}
         </p>
       </div>
 

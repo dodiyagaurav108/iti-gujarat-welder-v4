@@ -648,7 +648,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           100% FREE | 100% OFFLINE | NO ADS
         </p>
         <p className="text-sm font-semibold text-slate-900 dark:text-white">
-          App Developer: Gaurav Dodiya (ITI PORBANDAR)
+          App Developer: Gaurav Dodiya, ITI Porbandar
         </p>
         <p className="text-xs font-mono-nums text-slate-500 dark:text-slate-400">
           App v{APP_INFO.versionName} (Code {APP_INFO.versionCode}) · Bank v{settings.bankVersion}

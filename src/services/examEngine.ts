@@ -1,4 +1,4 @@
-import { getQuestionFigureKeys } from '@/src/data/questionBank';
+import { getQuestionFigureKeys, WCS_ED_FIGURE_REQUIRED_SET } from '@/src/data/questionBank';
 import type {
   ExamConfig,
   ExamQuestionItem,
@@ -12,9 +12,20 @@ import type {
 import { SUBJECT_CODES } from '@/src/types/cbt';
 
 export function isQuestionEligibleForExam(q: Question): boolean {
-  // Keep QID 489 in the master bank, but exclude it from exams until its original figure is available
+  // TT QID 489 requires its figure (/figures/tt/489.png); re-enabled once verified figure is present
   if (q.subject === 'TT' && q.qid === '489' && getQuestionFigureKeys(q).length === 0) {
     return false;
+  }
+  // Figure-dependent WCS/ED questions stay in the master bank and become exam-eligible once figures are present
+  if (
+    (q.subject === 'WCS' || q.subject === 'ED') &&
+    WCS_ED_FIGURE_REQUIRED_SET.has(String(q.qid))
+  ) {
+    const hasQuestionFig = getQuestionFigureKeys(q).length > 0;
+    const hasAllOptionFigs = q.options.every((o) => Boolean(o.imageKey));
+    if (!hasQuestionFig && !hasAllOptionFigs) {
+      return false;
+    }
   }
   return true;
 }

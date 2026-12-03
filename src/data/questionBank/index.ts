@@ -6,6 +6,7 @@ import edQuestions from './ed.json';
 import previousPapers from './previousPapers.json';
 import bundledFigures from './figures.json';
 import ttFiguresMap from './ttFiguresMap.json';
+import wcsEdFiguresMap from './wcsEdFiguresMap.json';
 import type {
   FigureAsset,
   PreviousPaperMeta,
@@ -26,7 +27,25 @@ interface TTFiguresMapData {
   unmatchedByQid: Record<string, string[]>;
 }
 
+interface WcsEdFiguresMapData {
+  subjects: SubjectCode[];
+  basePath: string;
+  totalImageFiles: number;
+  matchedQidCount: number;
+  expectedFigureQids: string[];
+  missingFigureQids: string[];
+  matchedByQid: Record<string, string[]>;
+  optionMatchedByQid: Record<string, Partial<Record<'0' | '1' | '2' | '3', string>>>;
+  unresolvedFiles: string[];
+  invalidFiles: string[];
+}
+
 const typedTTFiguresMap = ttFiguresMap as TTFiguresMapData;
+const typedWcsEdFiguresMap = wcsEdFiguresMap as WcsEdFiguresMapData;
+
+export const WCS_ED_FIGURE_REQUIRED_SET: ReadonlySet<string> = new Set(
+  typedWcsEdFiguresMap.expectedFigureQids || []
+);
 
 // Automatically discover locally bundled image files inside src/data/questionBank/figures/
 const bundledFigureUrls =
@@ -66,6 +85,26 @@ export function getTTFiguresForQid(subject: SubjectCode, qid: string): string[] 
   return Array.isArray(list) ? list : [];
 }
 
+export function getWcsEdFiguresForQid(subject: SubjectCode, qid: string): string[] {
+  if (subject !== 'WCS' && subject !== 'ED') return [];
+  const list = typedWcsEdFiguresMap.matchedByQid[String(qid)];
+  return Array.isArray(list) ? list : [];
+}
+
+export function getWcsEdOptionFiguresForQid(
+  subject: SubjectCode,
+  qid: string
+): Partial<Record<'0' | '1' | '2' | '3', string>> {
+  if (subject !== 'WCS' && subject !== 'ED') return {};
+  return typedWcsEdFiguresMap.optionMatchedByQid[String(qid)] || {};
+}
+
+export function getFiguresForQid(subject: SubjectCode, qid: string): string[] {
+  if (subject === 'TT') return getTTFiguresForQid(subject, qid);
+  if (subject === 'WCS' || subject === 'ED') return getWcsEdFiguresForQid(subject, qid);
+  return [];
+}
+
 export function getQuestionFigureKeys(
   question: Pick<Question, 'subject' | 'qid' | 'questionImageKey' | 'questionImageKeys'>
 ): string[] {
@@ -83,37 +122,54 @@ export function getQuestionFigureKeys(
   }
   add(question.questionImageKey);
 
-  // Always include bundled QID-mapped local figures for TT (non-destructive fallback)
-  for (const k of getTTFiguresForQid(question.subject, question.qid)) {
+  // Always include bundled QID-mapped local figures (TT and WCS/ED)
+  for (const k of getFiguresForQid(question.subject, question.qid)) {
     add(k);
   }
 
   return result;
 }
 
-export function getBundledQuestions(): Question[] {
-  const enrichedTT = (ttQuestions as Question[]).map((q) => {
-    const mapped = getTTFiguresForQid('TT', q.qid);
-    if (mapped.length === 0) return q;
-    const mergedKeys = Array.from(
-      new Set([
-        ...(Array.isArray(q.questionImageKeys) ? q.questionImageKeys : []),
-        ...(q.questionImageKey ? [q.questionImageKey] : []),
-        ...mapped,
-      ])
-    );
-    return {
-      ...q,
-      questionImageKey: mergedKeys[0],
-      questionImageKeys: mergedKeys,
-    };
-  });
+function enrichQuestionWithBundledFigures(q: Question): Question {
+  const mappedQFigs = getFiguresForQid(q.subject, q.qid);
+  const optMap = getWcsEdOptionFiguresForQid(q.subject, q.qid);
+  const hasOptMap = Object.keys(optMap).length > 0;
 
+  if (mappedQFigs.length === 0 && !hasOptMap) return q;
+
+  const mergedKeys = Array.from(
+    new Set([
+      ...(Array.isArray(q.questionImageKeys) ? q.questionImageKeys : []),
+      ...(q.questionImageKey ? [q.questionImageKey] : []),
+      ...mappedQFigs,
+    ])
+  );
+
+  const enrichedOptions = hasOptMap
+    ? (q.options.map((opt, idx) => {
+        const mappedOptKey = optMap[String(idx) as '0' | '1' | '2' | '3'];
+        return mappedOptKey && !opt.imageKey ? { ...opt, imageKey: mappedOptKey } : opt;
+      }) as Question['options'])
+    : q.options;
+
+  return {
+    ...q,
+    ...(mergedKeys.length > 0
+      ? {
+          questionImageKey: mergedKeys[0],
+          questionImageKeys: mergedKeys,
+        }
+      : {}),
+    options: enrichedOptions,
+  };
+}
+
+export function getBundledQuestions(): Question[] {
   return [
-    ...enrichedTT,
+    ...(ttQuestions as Question[]).map(enrichQuestionWithBundledFigures),
     ...(esQuestions as Question[]),
-    ...(wcsQuestions as Question[]),
-    ...(edQuestions as Question[]),
+    ...(wcsQuestions as Question[]).map(enrichQuestionWithBundledFigures),
+    ...(edQuestions as Question[]).map(enrichQuestionWithBundledFigures),
   ];
 }
 
@@ -160,15 +216,16 @@ export function getBundledFigures(): FigureAsset[] {
   });
 
   const now = Date.now();
-  const fromTTPublicMap: FigureAsset[] = [];
-  const allPublicGroups = [
+  const fromPublicMaps: FigureAsset[] = [];
+
+  const ttPublicGroups = [
     ...Object.values(typedTTFiguresMap.matchedByQid || {}),
     ...Object.values(typedTTFiguresMap.unmatchedByQid || {}),
   ];
-  for (const paths of allPublicGroups) {
+  for (const paths of ttPublicGroups) {
     for (const localPath of paths) {
       const filename = localPath.split('/').pop() || localPath;
-      fromTTPublicMap.push({
+      fromPublicMaps.push({
         key: localPath,
         subject: 'TT',
         filename,
@@ -179,7 +236,34 @@ export function getBundledFigures(): FigureAsset[] {
     }
   }
 
-  return [...fromJson, ...fromFolder, ...fromTTPublicMap];
+  for (const paths of Object.values(typedWcsEdFiguresMap.matchedByQid || {})) {
+    for (const localPath of paths) {
+      const filename = localPath.split('/').pop() || localPath;
+      fromPublicMaps.push({
+        key: localPath,
+        filename,
+        mimeType: getMimeFromName(filename),
+        dataUrl: localPath,
+        updatedAt: now,
+      });
+    }
+  }
+
+  for (const optObj of Object.values(typedWcsEdFiguresMap.optionMatchedByQid || {})) {
+    for (const localPath of Object.values(optObj || {})) {
+      if (!localPath) continue;
+      const filename = localPath.split('/').pop() || localPath;
+      fromPublicMaps.push({
+        key: localPath,
+        filename,
+        mimeType: getMimeFromName(filename),
+        dataUrl: localPath,
+        updatedAt: now,
+      });
+    }
+  }
+
+  return [...fromJson, ...fromFolder, ...fromPublicMaps];
 }
 
 export function getBundledFingerprint(): string {
@@ -190,11 +274,14 @@ export function getBundledFingerprint(): string {
   const figs =
     Object.keys(bundledFigureUrls).length +
     Object.keys(bundledFigures).length +
-    (typedTTFiguresMap.totalImageFiles || 0);
+    (typedTTFiguresMap.totalImageFiles || 0) +
+    (typedWcsEdFiguresMap.totalImageFiles || 0);
   const qCount =
     (ttQuestions as unknown[]).length +
     (esQuestions as unknown[]).length +
     (wcsQuestions as unknown[]).length +
     (edQuestions as unknown[]).length;
-  return `${BUNDLED_BANK_MANIFEST.version}|q:${qCount}|f:${figs}|m:${typedTTFiguresMap.matchedQidCount}|s:${sources}`;
+  const matchedCount =
+    (typedTTFiguresMap.matchedQidCount || 0) + (typedWcsEdFiguresMap.matchedQidCount || 0);
+  return `${BUNDLED_BANK_MANIFEST.version}|q:${qCount}|f:${figs}|m:${matchedCount}|s:${sources}`;
 }

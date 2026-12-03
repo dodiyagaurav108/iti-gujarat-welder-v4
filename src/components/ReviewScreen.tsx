@@ -243,14 +243,20 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({
                           {OPTION_LETTERS[dispIdx]}
                         </span>
                         <div className="flex-1 min-w-0 space-y-2">
-                          <BilingualBlock
-                            textEn={opt.textEn}
-                            textGu={opt.textGu}
-                            languageMode={languageMode}
-                            gujaratiSize={settings.gujaratiFontSize}
-                            englishSize={settings.englishFontSize}
-                            variant="option"
-                          />
+                          {!(
+                            opt.imageKey &&
+                            /^[A-D]$/.test(opt.textEn.trim()) &&
+                            /^[A-D]$/.test(opt.textGu.trim())
+                          ) && (
+                            <BilingualBlock
+                              textEn={opt.textEn}
+                              textGu={opt.textGu}
+                              languageMode={languageMode}
+                              gujaratiSize={settings.gujaratiFontSize}
+                              englishSize={settings.englishFontSize}
+                              variant="option"
+                            />
+                          )}
                           {opt.imageKey && (
                             <FigureImage
                               figureKey={opt.imageKey}

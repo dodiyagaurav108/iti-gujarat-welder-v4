@@ -1,8 +1,8 @@
 {
   "subject": "TT",
   "basePath": "/figures/tt/",
-  "totalImageFiles": 100,
-  "matchedQidCount": 100,
+  "totalImageFiles": 101,
+  "matchedQidCount": 101,
   "unmatchedQidCount": 0,
   "matchedByQid": {
     "7": [
@@ -304,7 +304,11 @@
     ],
     "486": [
       "/figures/tt/486.png"
+    ],
+    "489": [
+      "/figures/tt/489.png"
     ]
   },
-  "unmatchedByQid": {}
+  "unmatchedByQid": {},
+  "invalidFiles": []
 }

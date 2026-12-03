@@ -1,4 +1,5 @@
 import { BUNDLED_BANK_MANIFEST } from '@/src/data/questionBank';
+import { isQuestionEligibleForExam } from '@/src/services/examEngine';
 import {
   DEFAULT_SETTINGS,
   type AppSettings,
@@ -170,6 +171,23 @@ export async function getSubjectCounts(): Promise<Record<SubjectCode | 'total', 
     ED: ed,
     total: tt + es + wcs + ed,
   };
+}
+
+export async function getEligibleSubjectCounts(): Promise<Record<SubjectCode | 'total', number>> {
+  const all = await getAllQuestions();
+  const counts: Record<SubjectCode | 'total', number> = {
+    TT: 0,
+    ES: 0,
+    WCS: 0,
+    ED: 0,
+    total: 0,
+  };
+  for (const q of all) {
+    if (!isQuestionEligibleForExam(q)) continue;
+    counts[q.subject] = (counts[q.subject] || 0) + 1;
+    counts.total += 1;
+  }
+  return counts;
 }
 
 export async function getAllQuestions(): Promise<Question[]> {

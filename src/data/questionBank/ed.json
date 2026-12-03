@@ -1,1 +1,762 @@
-[]
+[
+  {
+    "uid": "ED::521",
+    "subject": "ED",
+    "qid": "521",
+    "questionEn": "Identify the conventional symbol of material?",
+    "questionGu": "સામગ્રીીના પરંપરાગત પ્રતીકને ઓળખો?",
+    "options": [
+      {
+        "textEn": "Asbestos",
+        "textGu": "એસ્બેસ્ટોસ"
+      },
+      {
+        "textEn": "Water",
+        "textGu": "પાણી"
+      },
+      {
+        "textEn": "Concrete",
+        "textGu": "કોંક્રિટ"
+      },
+      {
+        "textEn": "Glass",
+        "textGu": "કાચ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/21.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/21.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::522",
+    "subject": "ED",
+    "qid": "522",
+    "questionEn": "Identify the conventional symbol of material?",
+    "questionGu": "સામગ્રીીના પરંપરાગત પ્રતીકને ઓળખો?",
+    "options": [
+      {
+        "textEn": "Glass",
+        "textGu": "કાચ"
+      },
+      {
+        "textEn": "Lead",
+        "textGu": "લીડ"
+      },
+      {
+        "textEn": "Paper",
+        "textGu": "કાગળ"
+      },
+      {
+        "textEn": "Wood",
+        "textGu": "લાકડું"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "questionImageKey": "/figures/wcs-ed/22.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/22.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::523",
+    "subject": "ED",
+    "qid": "523",
+    "questionEn": "Identify the name of instrument?",
+    "questionGu": "સાધનનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "Set square",
+        "textGu": "સેટ ચોરસ"
+      },
+      {
+        "textEn": "' T ' square",
+        "textGu": "'ટી' ચોરસ"
+      },
+      {
+        "textEn": "Protractor",
+        "textGu": "પ્રોટ્રેક્ટર"
+      },
+      {
+        "textEn": "French curve",
+        "textGu": "ફ્રેેન્ચ વળાંક"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "questionImageKey": "/figures/wcs-ed/23.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/23.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::524",
+    "subject": "ED",
+    "qid": "524",
+    "questionEn": "Identify the name of set square?",
+    "questionGu": "સમૂહ ચોરસનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "30o set square",
+        "textGu": "30o સેટ ચોરસ"
+      },
+      {
+        "textEn": "60o set square",
+        "textGu": "60o સેટ ચોરસ"
+      },
+      {
+        "textEn": "15o set square",
+        "textGu": "15o સેટ ચોરસ"
+      },
+      {
+        "textEn": "45o set square",
+        "textGu": "45o સેટ ચોરસ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "questionImageKey": "/figures/wcs-ed/24.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/24.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::525",
+    "subject": "ED",
+    "qid": "525",
+    "questionEn": "Compass used to draw for___.",
+    "questionGu": "હોકાયંત્રનો ઉપયોગ___ માટે દોરવા માટે થાય છે.",
+    "options": [
+      {
+        "textEn": "circle",
+        "textGu": "વર્તુળ"
+      },
+      {
+        "textEn": "rectangle",
+        "textGu": "લંબચોરસ"
+      },
+      {
+        "textEn": "triangle",
+        "textGu": "ત્રિકોણ"
+      },
+      {
+        "textEn": "square",
+        "textGu": "ચોરસ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::526",
+    "subject": "ED",
+    "qid": "526",
+    "questionEn": "Which title block position is correct as standard practice?",
+    "questionGu": "સ્ટાન્ડર્ડ પ્રેક્ટિસ તરીકે કઈ ટાઇટલ બ્લોક પોઝિશન સાચી છે?",
+    "options": [
+      {
+        "textEn": "A",
+        "textGu": "A",
+        "imageKey": "/figures/wcs-ed/26_A.png"
+      },
+      {
+        "textEn": "B",
+        "textGu": "B",
+        "imageKey": "/figures/wcs-ed/26_B.png"
+      },
+      {
+        "textEn": "C",
+        "textGu": "C",
+        "imageKey": "/figures/wcs-ed/26_C.png"
+      },
+      {
+        "textEn": "D",
+        "textGu": "D",
+        "imageKey": "/figures/wcs-ed/26_D.png"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::527",
+    "subject": "ED",
+    "qid": "527",
+    "questionEn": "Identify the conventional symbol of material?",
+    "questionGu": "સામગ્રીીના પરંપરાગત પ્રતીકને ઓળખો?",
+    "options": [
+      {
+        "textEn": "Lead",
+        "textGu": "લીડ"
+      },
+      {
+        "textEn": "Steel",
+        "textGu": "સ્ટીલ"
+      },
+      {
+        "textEn": "Porcelain",
+        "textGu": "પોર્સેલિન"
+      },
+      {
+        "textEn": "Glass",
+        "textGu": "કાચ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/27.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/27.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::528",
+    "subject": "ED",
+    "qid": "528",
+    "questionEn": "Identify the conventional symbol of material?",
+    "questionGu": "સામગ્રીના પરંપરાગત પ્રતીકને ઓળખો?",
+    "options": [
+      {
+        "textEn": "Steel",
+        "textGu": "સ્ટીલ"
+      },
+      {
+        "textEn": "Glass",
+        "textGu": "કાચ"
+      },
+      {
+        "textEn": "Wood",
+        "textGu": "લાકડું"
+      },
+      {
+        "textEn": "Concrete",
+        "textGu": "કોંક્રિટ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/28.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/28.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::529",
+    "subject": "ED",
+    "qid": "529",
+    "questionEn": "Identify the conventional symbol of material?",
+    "questionGu": "સામગ્રીના પરંપરાગત પ્રતીકને ઓળખો?",
+    "options": [
+      {
+        "textEn": "Wood",
+        "textGu": "લાકડું"
+      },
+      {
+        "textEn": "Glass",
+        "textGu": "કાચ"
+      },
+      {
+        "textEn": "Concrete",
+        "textGu": "કોંક્રિટ"
+      },
+      {
+        "textEn": "Steel",
+        "textGu": "સ્ટીલ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "questionImageKey": "/figures/wcs-ed/29.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/29.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::530",
+    "subject": "ED",
+    "qid": "530",
+    "questionEn": "What is the trimmed size of A4 sheet?",
+    "questionGu": "A4 શીટનું સુવ્યવસ્થિત કદ શું છે?",
+    "options": [
+      {
+        "textEn": "210 x 297",
+        "textGu": "210 x 297"
+      },
+      {
+        "textEn": "841 x 1189",
+        "textGu": "841 x 1189"
+      },
+      {
+        "textEn": "594 x 841",
+        "textGu": "594 x 841"
+      },
+      {
+        "textEn": "148 x 210",
+        "textGu": "148 x 210"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::531",
+    "subject": "ED",
+    "qid": "531",
+    "questionEn": "Which drawing dimension is correct as per IS standard?",
+    "questionGu": "IS સ્ટાન્ડર્ડ મુજબ કયું ડ્રોોઇંગ પરિમાણ સાચું છે?",
+    "options": [
+      {
+        "textEn": "A",
+        "textGu": "A",
+        "imageKey": "/figures/wcs-ed/31_A.png"
+      },
+      {
+        "textEn": "B",
+        "textGu": "B",
+        "imageKey": "/figures/wcs-ed/31_B.png"
+      },
+      {
+        "textEn": "C",
+        "textGu": "C",
+        "imageKey": "/figures/wcs-ed/31_C.png"
+      },
+      {
+        "textEn": "D",
+        "textGu": "D",
+        "imageKey": "/figures/wcs-ed/31_D.png"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::532",
+    "subject": "ED",
+    "qid": "532",
+    "questionEn": "Identify the name of prism?",
+    "questionGu": "પ્રિઝમનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "Square prism",
+        "textGu": "ચોરસ પ્રિઝમ"
+      },
+      {
+        "textEn": "Triangular prism",
+        "textGu": "ત્રિકોણાકાર પ્રિઝમ"
+      },
+      {
+        "textEn": "Pentagonal prism",
+        "textGu": "પેન્ટાગોનલ પ્રિઝમ"
+      },
+      {
+        "textEn": "Hexagonal prism",
+        "textGu": "ષટ્કોણ પ્રિઝમ"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "questionImageKey": "/figures/wcs-ed/32.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/32.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::533",
+    "subject": "ED",
+    "qid": "533",
+    "questionEn": "Identify the name of tool?",
+    "questionGu": "સાધનનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "Feeler gauge",
+        "textGu": "ફીલર ગેજ"
+      },
+      {
+        "textEn": "Try square",
+        "textGu": "ટ્રૈ સ્કવેયર"
+      },
+      {
+        "textEn": "Surface gauge",
+        "textGu": "સરફેસ ગેજ"
+      },
+      {
+        "textEn": "Steel rule",
+        "textGu": "સ્ટીલ રૂલ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/33.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/33.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::534",
+    "subject": "ED",
+    "qid": "534",
+    "questionEn": "Identify the name of tool?",
+    "questionGu": "સાધનનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "Cross pein hammer",
+        "textGu": "ક્રોોસ પેઈન હેમર"
+      },
+      {
+        "textEn": "Ball pein hammer",
+        "textGu": "બોલ પેઈન હેમર"
+      },
+      {
+        "textEn": "Sledge hammer",
+        "textGu": "સ્લેજ હેમર"
+      },
+      {
+        "textEn": "Straight pein hammer",
+        "textGu": "સ્ટ્રેટ પેઈન હેમર"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/34.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/34.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::535",
+    "subject": "ED",
+    "qid": "535",
+    "questionEn": "Identify the name of tool?",
+    "questionGu": "સાધનનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "Cutting plier",
+        "textGu": "કટીંગ પેઇર"
+      },
+      {
+        "textEn": "Aviation shear",
+        "textGu": "એવિએશન શીયર"
+      },
+      {
+        "textEn": "Hawk-billed shear",
+        "textGu": "હોક-બિલ્ડ શીયર"
+      },
+      {
+        "textEn": "Double cutting shear",
+        "textGu": "ડબલ કટીંગ શીયર"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "questionImageKey": "/figures/wcs-ed/35.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/35.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::536",
+    "subject": "ED",
+    "qid": "536",
+    "questionEn": "Identify the name of tool?",
+    "questionGu": "સાધનનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "Staright pein hammer",
+        "textGu": "સ્ટ્રેટ પેઈન હેમર"
+      },
+      {
+        "textEn": "Mallet",
+        "textGu": "મેલેટ"
+      },
+      {
+        "textEn": "Cross pein hammer",
+        "textGu": "ક્રોોસ પેઈન હેમર"
+      },
+      {
+        "textEn": "Ball pein hammer",
+        "textGu": "બોલ પેઈન હેમર"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/36.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/36.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::537",
+    "subject": "ED",
+    "qid": "537",
+    "questionEn": "Identify the name of tool?",
+    "questionGu": "સાધનનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "Combination spanner",
+        "textGu": "કોમ્બિનેશન સ્પેનર"
+      },
+      {
+        "textEn": "Open end spanner",
+        "textGu": "ઓપન એન્ડ સ્પેનર"
+      },
+      {
+        "textEn": "Adjustable spanner",
+        "textGu": "એડજસ્ટેબલ સ્પેનર"
+      },
+      {
+        "textEn": "Ring spanner",
+        "textGu": "રીંગ સ્પેનર"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/37.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/37.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::538",
+    "subject": "ED",
+    "qid": "538",
+    "questionEn": "Which dimension correctly marked in the circle as per standard?",
+    "questionGu": "ધોરણ મુજબ વર્તુળમાં કયું પરિમાણ યોગ્ય રીતે ચિહ્નિત થયેલ છે?",
+    "options": [
+      {
+        "textEn": "A",
+        "textGu": "A",
+        "imageKey": "/figures/wcs-ed/38_A.png"
+      },
+      {
+        "textEn": "B",
+        "textGu": "B",
+        "imageKey": "/figures/wcs-ed/38_B.png"
+      },
+      {
+        "textEn": "C",
+        "textGu": "C",
+        "imageKey": "/figures/wcs-ed/38_C.png"
+      },
+      {
+        "textEn": "D",
+        "textGu": "D",
+        "imageKey": "/figures/wcs-ed/38_D.png"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::539",
+    "subject": "ED",
+    "qid": "539",
+    "questionEn": "Which drawing dimension is correct as per standard drawing practice?",
+    "questionGu": "સ્ટાન્ડર્ડ ડ્રોોઈંગ પ્રેક્ટિસ મુજબ કયું ડ્રોોઈંગ પરિમાણ સાચું છે?",
+    "options": [
+      {
+        "textEn": "A",
+        "textGu": "A",
+        "imageKey": "/figures/wcs-ed/39_A.png"
+      },
+      {
+        "textEn": "B",
+        "textGu": "B",
+        "imageKey": "/figures/wcs-ed/39_B.png"
+      },
+      {
+        "textEn": "C",
+        "textGu": "C",
+        "imageKey": "/figures/wcs-ed/39_C.png"
+      },
+      {
+        "textEn": "D",
+        "textGu": "D",
+        "imageKey": "/figures/wcs-ed/39_D.png"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::540",
+    "subject": "ED",
+    "qid": "540",
+    "questionEn": "Which single stroke inclined letter 'A' is correct as per IS standard?",
+    "questionGu": "કયો સિંગલ સ્ટ્રોોક વાળો અક્ષર 'A' IS ધોરણ મુજબ સાચો છે?",
+    "options": [
+      {
+        "textEn": "A",
+        "textGu": "A",
+        "imageKey": "/figures/wcs-ed/40_A.png"
+      },
+      {
+        "textEn": "B",
+        "textGu": "B",
+        "imageKey": "/figures/wcs-ed/40_B.png"
+      },
+      {
+        "textEn": "C",
+        "textGu": "C",
+        "imageKey": "/figures/wcs-ed/40_C.png"
+      },
+      {
+        "textEn": "D",
+        "textGu": "D",
+        "imageKey": "/figures/wcs-ed/40_D.png"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::541",
+    "subject": "ED",
+    "qid": "541",
+    "questionEn": "Identify the name of the triangle?",
+    "questionGu": "ત્રિકોણનું નામ ઓળખો?",
+    "options": [
+      {
+        "textEn": "Equilateral triangle",
+        "textGu": "સમભુજ ત્રિકોણ"
+      },
+      {
+        "textEn": "Right angle triangle",
+        "textGu": "જમણો ખૂણો ત્રિકોણ"
+      },
+      {
+        "textEn": "Isosceles triangle",
+        "textGu": "સમદ્વિબાજુ ત્રિકોણ"
+      },
+      {
+        "textEn": "Scalene triangle",
+        "textGu": "સ્કેલિન ત્રિકોણ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/41.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/41.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::542",
+    "subject": "ED",
+    "qid": "542",
+    "questionEn": "Which arrow head is correct as per standard?",
+    "questionGu": "ધોરણ મુજબ કયું એરો હેડ સાચુ છે?",
+    "options": [
+      {
+        "textEn": "A",
+        "textGu": "A",
+        "imageKey": "/figures/wcs-ed/42_A.png"
+      },
+      {
+        "textEn": "B",
+        "textGu": "B",
+        "imageKey": "/figures/wcs-ed/42_B.png"
+      },
+      {
+        "textEn": "C",
+        "textGu": "C",
+        "imageKey": "/figures/wcs-ed/42_C.png"
+      },
+      {
+        "textEn": "D",
+        "textGu": "D",
+        "imageKey": "/figures/wcs-ed/42_D.png"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::543",
+    "subject": "ED",
+    "qid": "543",
+    "questionEn": "Identify the line 'b'?",
+    "questionGu": "રેખા 'b' ઓળખો?",
+    "options": [
+      {
+        "textEn": "Termination of dimension line",
+        "textGu": "પરિમાણ રેખા સમાપ્ત"
+      },
+      {
+        "textEn": "Dimension line",
+        "textGu": "પરિમાણ રેખા"
+      },
+      {
+        "textEn": "Extension line",
+        "textGu": "એક્સ્ટેંશન રેખા"
+      },
+      {
+        "textEn": "Leader line",
+        "textGu": "લીડર રેખા"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "questionImageKey": "/figures/wcs-ed/43.png",
+    "questionImageKeys": [
+      "/figures/wcs-ed/43.png"
+    ],
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  },
+  {
+    "uid": "ED::544",
+    "subject": "ED",
+    "qid": "544",
+    "questionEn": "Identify the correct aligned system dimension?",
+    "questionGu": "સાચા સંરેખિત સિસ્ટમ પરિમાણને ઓળખો?",
+    "options": [
+      {
+        "textEn": "A",
+        "textGu": "A",
+        "imageKey": "/figures/wcs-ed/44_A.png"
+      },
+      {
+        "textEn": "B",
+        "textGu": "B",
+        "imageKey": "/figures/wcs-ed/44_B.png"
+      },
+      {
+        "textEn": "C",
+        "textGu": "C",
+        "imageKey": "/figures/wcs-ed/44_C.png"
+      },
+      {
+        "textEn": "D",
+        "textGu": "D",
+        "imageKey": "/figures/wcs-ed/44_D.png"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "wcs-ed-source.json",
+    "importedAt": 1764710400000
+  }
+]

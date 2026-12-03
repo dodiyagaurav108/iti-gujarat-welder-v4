@@ -14,12 +14,20 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
+        includeAssets: [
+          'favicon.png',
+          'branding/icon.png',
+          'branding/splash.png',
+          'apple-touch-icon.png',
+          'pwa-192x192.png',
+          'pwa-512x512.png',
+          'pwa-maskable-512x512.png',
+        ],
         manifest: {
           id: '/',
           name: 'GUJARAT ITI WELDER – OFFLINE CBT EXAM',
-          short_name: 'ITI Welder',
-          description: '100% Free & Offline Gujarati + English CBT Exam Application for Gujarat ITI Welder Trade by Gaurav Dodiya (ITI Porbandar).',
+          short_name: 'Welder CBT',
+          description: '100% Free & Offline Gujarati + English CBT Exam Application for Gujarat ITI Welder Trade by Gaurav Dodiya, ITI Porbandar.',
           theme_color: '#0F294A',
           background_color: '#0F294A',
           display: 'standalone',

@@ -1,4 +1,5 @@
 import React from 'react';
+import { formatDegreeSymbols } from '@/src/services/displayFormat';
 import type { LanguageMode } from '@/src/types/cbt';
 
 interface BilingualBlockProps {
@@ -18,8 +19,10 @@ export const BilingualBlock: React.FC<BilingualBlockProps> = ({
   englishSize = 'normal',
   variant = 'question',
 }) => {
-  const hasEn = textEn.length > 0;
-  const hasGu = textGu.length > 0;
+  const displayEn = formatDegreeSymbols(textEn);
+  const displayGu = formatDegreeSymbols(textGu);
+  const hasEn = displayEn.length > 0;
+  const hasGu = displayGu.length > 0;
 
   if (!hasEn && !hasGu) return null;
 
@@ -49,7 +52,7 @@ export const BilingualBlock: React.FC<BilingualBlockProps> = ({
       ? 'text-base sm:text-lg'
       : 'text-sm sm:text-base';
 
-  const isSameText = hasEn && hasGu && textEn.trim() === textGu.trim();
+  const isSameText = hasEn && hasGu && displayEn.trim() === displayGu.trim();
   const showGu = (languageMode === 'both' || languageMode === 'gu') && hasGu;
   const showEn =
     (languageMode === 'both' && hasEn && !isSameText) ||
@@ -67,7 +70,7 @@ export const BilingualBlock: React.FC<BilingualBlockProps> = ({
             variant === 'question' ? 'font-semibold' : 'font-medium'
           } ${guSizeClass}`}
         >
-          {textGu}
+          {displayGu}
         </div>
       )}
       {(showEn || fallbackToEn) && (
@@ -78,7 +81,7 @@ export const BilingualBlock: React.FC<BilingualBlockProps> = ({
               : 'text-slate-900 dark:text-slate-100'
           }`}
         >
-          {textEn}
+          {displayEn}
         </div>
       )}
     </div>

@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Image as ImageIcon, Play, RotateCcw, Star, Trash2 } from 'lucide-react';
 import { getQuestionFigureKeys } from '@/src/data/questionBank';
 import { getQuestionsByUids } from '@/src/services/db';
+import { formatDegreeSymbols } from '@/src/services/displayFormat';
 import { computeAutoTimerSeconds } from '@/src/services/examEngine';
 import type {
   AppSettings,
@@ -425,12 +426,12 @@ export const BookmarksView: React.FC<BookmarksViewProps> = ({
                       <>
                         {q.questionGu && (
                           <p className="text-sm font-gujarati font-medium text-slate-900 dark:text-slate-100 break-words">
-                            {q.questionGu}
+                            {formatDegreeSymbols(q.questionGu)}
                           </p>
                         )}
                         {q.questionEn && q.questionEn !== q.questionGu && (
                           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 break-words">
-                            {q.questionEn}
+                            {formatDegreeSymbols(q.questionEn)}
                           </p>
                         )}
                       </>
