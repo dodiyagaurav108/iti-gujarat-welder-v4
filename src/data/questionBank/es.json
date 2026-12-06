@@ -4732,6 +4732,34 @@
     "importedAt": 1764633600000
   },
   {
+    "uid": "ES::714",
+    "subject": "ES",
+    "qid": "714",
+    "questionEn": "Which of the following is AI?",
+    "questionGu": "નીચેનામાંથી કયું AI છે?",
+    "options": [
+      {
+        "textEn": "A smart assistant",
+        "textGu": "એક સ્માર્ટ સહાયક"
+      },
+      {
+        "textEn": "A fan",
+        "textGu": "એક પંખો"
+      },
+      {
+        "textEn": "A stapler",
+        "textGu": "એક સ્ટેપલર"
+      },
+      {
+        "textEn": "A wall clock",
+        "textGu": "દિવાલ ઘડિયાળ"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "jayeshbhai.s.solanki.pdf",
+    "importedAt": 1764979200000
+  },
+  {
     "uid": "ES::715",
     "subject": "ES",
     "qid": "715",
@@ -5012,6 +5040,34 @@
     "importedAt": 1764633600000
   },
   {
+    "uid": "ES::728",
+    "subject": "ES",
+    "qid": "728",
+    "questionEn": "What helps AI make better decisions?",
+    "questionGu": "AI ને વધુ સારા નિર્ણયો લેવામાં શું મદદ કરે છે?",
+    "options": [
+      {
+        "textEn": "Paints",
+        "textGu": "ચિત્રો"
+      },
+      {
+        "textEn": "More data",
+        "textGu": "વધુ ડેટા"
+      },
+      {
+        "textEn": "Colors",
+        "textGu": "રંગો"
+      },
+      {
+        "textEn": "More wires",
+        "textGu": "વધુ વાયર"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "ronakkumar.h.thakor.pdf",
+    "importedAt": 1764979200000
+  },
+  {
     "uid": "ES::729",
     "subject": "ES",
     "qid": "729",
@@ -5094,6 +5150,34 @@
     "correctOptionIndex": 3,
     "sourceFile": "Welder_ES_Blooket_2026.csv",
     "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::732",
+    "subject": "ES",
+    "qid": "732",
+    "questionEn": "What helps YouTube suggest videos?",
+    "questionGu": "YouTube ને વિડિઓઝ સૂચવવામાં શું મદદ કરે છે?",
+    "options": [
+      {
+        "textEn": "Bookmarks",
+        "textGu": "બુકમાર્ક્સ"
+      },
+      {
+        "textEn": "Watch history",
+        "textGu": "વિડિઓઝ જોવાનો ઇતિહાસ"
+      },
+      {
+        "textEn": "Mouse clicks",
+        "textGu": "માઉસ ક્લિક્સ"
+      },
+      {
+        "textEn": "Paper size",
+        "textGu": "કાગળનું કદ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "prashantkumar.c.padiyar.pdf",
+    "importedAt": 1764979200000
   },
   {
     "uid": "ES::733",
@@ -5262,6 +5346,34 @@
     "correctOptionIndex": 1,
     "sourceFile": "Welder_ES_Blooket_2026.csv",
     "importedAt": 1764633600000
+  },
+  {
+    "uid": "ES::739",
+    "subject": "ES",
+    "qid": "739",
+    "questionEn": "Why is Generative AI special?",
+    "questionGu": "જનરેટિવ AI શા માટે ખાસ છે?",
+    "options": [
+      {
+        "textEn": "It draws lines only",
+        "textGu": "તે ફક્ત રેખાઓ દોરે છે"
+      },
+      {
+        "textEn": "It creates new things",
+        "textGu": "તે નવી વસ્તુઓ બનાવે છે"
+      },
+      {
+        "textEn": "It breaks items",
+        "textGu": "તે વસ્તુઓ તોડે છે"
+      },
+      {
+        "textEn": "It cleans tools",
+        "textGu": "તે સાધનો સાફ કરે છે"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "ankitkumar.m.thakor.pdf",
+    "importedAt": 1764979200000
   },
   {
     "uid": "ES::740",

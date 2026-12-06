@@ -185,6 +185,7 @@ export interface ExamResult {
   totalMarks: number;
   percentage: number;
   qidRange?: QidRangeSpec;
+  traineeProfile?: StudentProfile;
   subjectPerformance: SubjectPerformance[];
   items: ExamQuestionItem[];
 }
@@ -243,7 +244,9 @@ export interface DailyStudyState {
 export interface StudentProfile {
   studentName: string;
   instituteName: string;
+  enrollmentNumber?: string;
   batch: string;
+  trade?: string;
 }
 
 export type QuestionErrorCategory =
@@ -303,7 +306,9 @@ export interface AppSettings {
 export const DEFAULT_STUDENT_PROFILE: StudentProfile = {
   studentName: '',
   instituteName: '',
+  enrollmentNumber: '',
   batch: '',
+  trade: 'Welder',
 };
 
 export const DEFAULT_SETTINGS: AppSettings = {
@@ -312,7 +317,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   gujaratiFontSize: 'large',
   englishFontSize: 'normal',
   mockPattern: DEFAULT_MOCK_PATTERN,
-  bankVersion: '2026.4.0-wcs-ed',
+  bankVersion: '2026.4.1',
   studentProfile: DEFAULT_STUDENT_PROFILE,
   dailyTargetCount: 20,
 };

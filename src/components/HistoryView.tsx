@@ -5,7 +5,9 @@ import {
   Check,
   Download,
   Eye,
+  FileText,
   Filter,
+  Loader2,
   Printer,
   RotateCcw,
   Share2,
@@ -14,8 +16,11 @@ import {
   Trophy,
   User,
 } from 'lucide-react';
+import { PdfPreviewModal } from '@/src/components/PdfPreviewModal';
 import { APP_INFO } from '@/src/config/appInfo';
 import { formatTimeHMS } from '@/src/services/examEngine';
+import { downloadPdfReport, sharePdfReport } from '@/src/services/pdfGenerator';
+import { resolveEffectiveProfile } from '@/src/services/pdfReportData';
 import {
   downloadPerformancePdf,
   formatAllResultsShareText,
@@ -65,6 +70,8 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
     settings.studentProfile || DEFAULT_STUDENT_PROFILE
   );
   const [profileSaved, setProfileSaved] = useState(false);
+  const [previewResult, setPreviewResult] = useState<ExamResult | null>(null);
+  const [busyCardPdf, setBusyCardPdf] = useState<string | null>(null);
 
   const filteredResults = useMemo(() => {
     const now = new Date();
@@ -179,14 +186,43 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
     await onUpdateProfile({
       studentName: profileDraft.studentName.trim(),
       instituteName: profileDraft.instituteName.trim(),
+      enrollmentNumber: (profileDraft.enrollmentNumber || '').trim(),
       batch: profileDraft.batch.trim(),
+      trade: (profileDraft.trade || 'Welder').trim() || 'Welder',
     });
     setProfileSaved(true);
     window.setTimeout(() => setProfileSaved(false), 2000);
   };
 
-  const handleShareSingle = async (res: ExamResult) => {
-    const text = formatSingleResultShareText(res, settings.studentProfile);
+  const handleShareSinglePdf = async (res: ExamResult) => {
+    setBusyCardPdf(`${res.id}:share`);
+    try {
+      const effProfile = resolveEffectiveProfile(res, res.traineeProfile || settings.studentProfile);
+      const outcome = await sharePdfReport(res, effProfile);
+      onNotify?.(outcome.message);
+    } catch (err) {
+      onNotify?.(err instanceof Error ? err.message : 'Unable to generate PDF.');
+    } finally {
+      setBusyCardPdf(null);
+    }
+  };
+
+  const handleDownloadSinglePdf = async (res: ExamResult) => {
+    setBusyCardPdf(`${res.id}:download`);
+    try {
+      const effProfile = resolveEffectiveProfile(res, res.traineeProfile || settings.studentProfile);
+      const outcome = await downloadPdfReport(res, effProfile);
+      onNotify?.(outcome.message);
+    } catch (err) {
+      onNotify?.(err instanceof Error ? err.message : 'Unable to download PDF.');
+    } finally {
+      setBusyCardPdf(null);
+    }
+  };
+
+  const handleShareSingleText = async (res: ExamResult) => {
+    const effProfile = resolveEffectiveProfile(res, res.traineeProfile || settings.studentProfile);
+    const text = formatSingleResultShareText(res, effProfile);
     const outcome = await shareResultOrReport({
       title: `${APP_INFO.appName} - ${res.title}`,
       text,
@@ -230,25 +266,28 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
   return (
     <div className="max-w-4xl mx-auto px-4 pt-6 pb-24 md:pb-12 space-y-6">
       {/* Print-Only Report Header */}
-      <div className="print-only hidden mb-4 pb-3 border-b-2 border-[#0F294A]">
-        <h1 className="text-lg font-bold text-[#0F294A]">
-          GUJARAT ITI WELDER – PERFORMANCE REPORT (v{APP_INFO.versionName})
-        </h1>
-        {hasProfile && (
-          <p className="text-xs text-slate-700 mt-1">
-            {[
-              profile?.studentName ? `Student: ${profile.studentName}` : '',
-              profile?.instituteName ? `Institute: ${profile.instituteName}` : '',
-              profile?.batch ? `Batch: ${profile.batch}` : '',
-            ]
-              .filter(Boolean)
-              .join('  |  ')}
+      {!previewResult && (
+        <div className="print-only hidden mb-4 pb-3 border-b-2 border-[#0F294A]">
+          <h1 className="text-lg font-bold text-[#0F294A]">
+            GUJARAT ITI WELDER – PERFORMANCE REPORT (v{APP_INFO.versionName})
+          </h1>
+          {hasProfile && (
+            <p className="text-xs text-slate-700 mt-1">
+              {[
+                profile?.studentName ? `Trainee: ${profile.studentName}` : '',
+                profile?.instituteName ? `Institute: ${profile.instituteName}` : '',
+                profile?.enrollmentNumber ? `Enroll: ${profile.enrollmentNumber}` : '',
+                profile?.batch ? `Batch: ${profile.batch}` : '',
+              ]
+                .filter(Boolean)
+                .join('  |  ')}
+            </p>
+          )}
+          <p className="text-xs text-slate-500 mt-0.5">
+            Scope: {filterLabel} · Generated: {new Date().toLocaleString()} · Developer: Gaurav Dodiya, ITI Porbandar
           </p>
-        )}
-        <p className="text-xs text-slate-500 mt-0.5">
-          Scope: {filterLabel} · Generated: {new Date().toLocaleString()} · Developer: Gaurav Dodiya, ITI Porbandar
-        </p>
-      </div>
+        </div>
+      )}
 
       {/* Header Card */}
       <div className="no-print rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -299,34 +338,48 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
         </div>
       </div>
 
-      {/* Collapsible Optional Student Profile */}
+      {/* Collapsible Optional Trainee Profile */}
       {showProfileEdit && (
         <section className="no-print rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-5 space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-sm font-bold text-slate-900 dark:text-white">
-              Optional Student Details (Included in WhatsApp & PDF Reports)
+              Optional Trainee Profile (Included in PDF Reports &amp; Result Sharing)
             </h2>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             <input
               type="text"
               value={profileDraft.studentName}
               onChange={(e) => setProfileDraft((p) => ({ ...p, studentName: e.target.value }))}
-              placeholder="Student Name (optional)"
+              placeholder="Trainee Full Name (optional)"
               className="min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
             />
             <input
               type="text"
               value={profileDraft.instituteName}
               onChange={(e) => setProfileDraft((p) => ({ ...p, instituteName: e.target.value }))}
-              placeholder="ITI Institute Name (optional)"
+              placeholder="ITI / Institute Name (optional)"
               className="min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
+            />
+            <input
+              type="text"
+              value={profileDraft.enrollmentNumber || ''}
+              onChange={(e) => setProfileDraft((p) => ({ ...p, enrollmentNumber: e.target.value }))}
+              placeholder="Enrollment Number (optional)"
+              className="min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm font-mono-nums text-slate-900 dark:text-white"
             />
             <input
               type="text"
               value={profileDraft.batch}
               onChange={(e) => setProfileDraft((p) => ({ ...p, batch: e.target.value }))}
-              placeholder="Batch / Year (optional)"
+              placeholder="Batch (optional)"
+              className="min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
+            />
+            <input
+              type="text"
+              value={profileDraft.trade ?? 'Welder'}
+              onChange={(e) => setProfileDraft((p) => ({ ...p, trade: e.target.value }))}
+              placeholder="Trade (Welder)"
               className="min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
             />
           </div>
@@ -337,7 +390,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
               className="min-h-[40px] px-4 rounded-xl bg-[#0F294A] hover:bg-blue-900 dark:bg-orange-600 dark:hover:bg-orange-500 text-white text-xs font-semibold inline-flex items-center gap-1.5"
             >
               {profileSaved && <Check className="w-4 h-4" />}
-              <span>{profileSaved ? 'Profile Saved' : 'Save Student Details'}</span>
+              <span>{profileSaved ? 'Profile Saved' : 'Save Trainee Details'}</span>
             </button>
           </div>
         </section>
@@ -719,11 +772,48 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
 
                       <button
                         type="button"
-                        onClick={() => handleShareSingle(res)}
-                        className="min-h-[40px] px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold inline-flex items-center gap-1.5"
+                        disabled={busyCardPdf !== null}
+                        onClick={() => handleShareSinglePdf(res)}
+                        className="min-h-[40px] px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 text-white text-xs font-semibold inline-flex items-center gap-1.5"
+                      >
+                        {busyCardPdf === `${res.id}:share` ? (
+                          <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                        ) : (
+                          <Share2 className="w-3.5 h-3.5" />
+                        )}
+                        <span>Share PDF</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => setPreviewResult(res)}
+                        className="min-h-[40px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold inline-flex items-center gap-1.5 hover:bg-slate-50 dark:hover:bg-slate-800"
+                      >
+                        <FileText className="w-3.5 h-3.5" />
+                        <span>Preview PDF</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        disabled={busyCardPdf !== null}
+                        onClick={() => handleDownloadSinglePdf(res)}
+                        className="min-h-[40px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold inline-flex items-center gap-1.5 hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-50"
+                      >
+                        {busyCardPdf === `${res.id}:download` ? (
+                          <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                        ) : (
+                          <Download className="w-3.5 h-3.5" />
+                        )}
+                        <span>PDF</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => handleShareSingleText(res)}
+                        className="min-h-[40px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold inline-flex items-center gap-1.5 hover:bg-slate-50 dark:hover:bg-slate-800"
                       >
                         <Share2 className="w-3.5 h-3.5" />
-                        <span>Share</span>
+                        <span>Share Text</span>
                       </button>
 
                       {res.wrong > 0 && (
@@ -752,6 +842,15 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
             </>
           )}
         </>
+      )}
+
+      {previewResult && (
+        <PdfPreviewModal
+          result={previewResult}
+          settingsProfile={settings.studentProfile}
+          onClose={() => setPreviewResult(null)}
+          onNotify={onNotify}
+        />
       )}
     </div>
   );

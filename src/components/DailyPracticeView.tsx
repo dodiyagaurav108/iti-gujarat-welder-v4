@@ -114,7 +114,7 @@ export const DailyPracticeView: React.FC<DailyPracticeViewProps> = ({
   const countInvalid = requestedCount <= 0 || countExceedsBank || availablePoolCount === 0;
 
   const handleSaveTarget = async (val: number) => {
-    const clean = Math.max(1, Math.min(counts.total || 687, Math.round(val)));
+    const clean = Math.max(1, Math.min(counts.total || 699, Math.round(val)));
     await onUpdateDailyTarget(clean);
     setCustomTargetInput(String(clean));
     setTargetSavedMsg(true);
@@ -260,7 +260,7 @@ export const DailyPracticeView: React.FC<DailyPracticeViewProps> = ({
               <input
                 type="number"
                 min={1}
-                max={counts.total || 687}
+                max={counts.total || 699}
                 value={customTargetInput}
                 onChange={(e) => setCustomTargetInput(e.target.value)}
                 className="w-28 min-h-[40px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm font-mono-nums text-slate-900 dark:text-white"

@@ -410,8 +410,8 @@ function main() {
   fs.writeFileSync(path.join(QB_DIR, 'ed.json'), JSON.stringify(edOut, null, 2) + '\n', 'utf8');
 
   const manifest = {
-    version: '2026.4.0-wcs-ed',
-    updatedAt: '2026-12-03',
+    version: '2026.4.1',
+    updatedAt: '2026-12-06',
     notes: `Gujarat ITI Welder 2026 local question bank: ${ttRaw.length} Trade Theory (TT) + ${wcsOut.length} WCS + ${edOut.length} ED + ${esRaw.length} Employability Skills (ES) = ${ttRaw.length + wcsOut.length + edOut.length + esRaw.length} questions preserved verbatim + ${ttMap.totalImageFiles} TT figures (including QID 489) + ${wcsEdMap.totalImageFiles} WCS/ED figures.`,
     expectedSourceFiles: [
       'Welder_TT_2026_Blooket_Fixed.csv',

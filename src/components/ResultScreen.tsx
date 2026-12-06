@@ -1,21 +1,26 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   CheckCircle2,
   Copy,
   Download,
   Eye,
+  FileText,
   Home,
+  Loader2,
   Play,
   Printer,
   RotateCcw,
   Share2,
   XCircle,
 } from 'lucide-react';
+import { ExamReportDocument } from '@/src/components/ExamReportDocument';
+import { PdfPreviewModal } from '@/src/components/PdfPreviewModal';
 import { APP_INFO } from '@/src/config/appInfo';
 import { formatTimeHMS } from '@/src/services/examEngine';
+import { downloadPdfReport, sharePdfReport } from '@/src/services/pdfGenerator';
+import { resolveEffectiveProfile } from '@/src/services/pdfReportData';
 import {
   copyTextToClipboard,
-  downloadPerformancePdf,
   formatSingleResultShareText,
   shareResultOrReport,
 } from '@/src/services/shareAndPdf';
@@ -39,13 +44,46 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
   onStartNewExam,
   onNotify,
 }) => {
+  const [previewOpen, setPreviewOpen] = useState(false);
+  const [pdfBusy, setPdfBusy] = useState<'share' | 'download' | null>(null);
+
   const passed = result.percentage >= 33;
-  const profile = settings.studentProfile;
+  const profile = resolveEffectiveProfile(
+    result,
+    result.traineeProfile || settings.studentProfile
+  );
   const hasProfile = Boolean(
-    profile?.studentName?.trim() || profile?.instituteName?.trim() || profile?.batch?.trim()
+    profile.studentName ||
+      profile.instituteName ||
+      profile.enrollmentNumber ||
+      profile.batch
   );
 
-  const handleWhatsAppShare = async () => {
+  const handleSharePdf = async () => {
+    setPdfBusy('share');
+    try {
+      const outcome = await sharePdfReport(result, profile);
+      onNotify?.(outcome.message);
+    } catch (err) {
+      onNotify?.(err instanceof Error ? err.message : 'Unable to generate PDF for sharing.');
+    } finally {
+      setPdfBusy(null);
+    }
+  };
+
+  const handleDownloadPdf = async () => {
+    setPdfBusy('download');
+    try {
+      const outcome = await downloadPdfReport(result, profile);
+      onNotify?.(outcome.message);
+    } catch (err) {
+      onNotify?.(err instanceof Error ? err.message : 'Unable to download PDF.');
+    } finally {
+      setPdfBusy(null);
+    }
+  };
+
+  const handleShareText = async () => {
     const text = formatSingleResultShareText(result, profile);
     const outcome = await shareResultOrReport({
       title: `${APP_INFO.appName} - ${result.title}`,
@@ -60,11 +98,6 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
     onNotify?.(ok ? 'Result summary copied to clipboard.' : 'Clipboard access unavailable.');
   };
 
-  const handleDownloadPdf = () => {
-    const fileName = downloadPerformancePdf([result], profile, result.title);
-    onNotify?.(`Downloaded ${fileName}`);
-  };
-
   const handlePrint = () => {
     if (typeof window !== 'undefined' && typeof window.print === 'function') {
       window.print();
@@ -72,28 +105,15 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 pt-6 pb-24 md:pb-12 space-y-6">
-      {/* Print-Only Header */}
-      <div className="print-only hidden pb-3 border-b-2 border-[#0F294A]">
-        <div className="text-base font-bold text-[#0F294A]">
-          GUJARAT ITI WELDER – OFFLINE CBT EXAM (v{APP_INFO.versionName})
+    <>
+      {/* Print-Only Government-Institute Style A4 Report */}
+      {!previewOpen && (
+        <div className="print-only hidden">
+          <ExamReportDocument result={result} profileOverride={profile} />
         </div>
-        {hasProfile && (
-          <div className="text-xs text-slate-700 mt-0.5">
-            {[
-              profile?.studentName ? `Student: ${profile.studentName}` : '',
-              profile?.instituteName ? `Institute: ${profile.instituteName}` : '',
-              profile?.batch ? `Batch: ${profile.batch}` : '',
-            ]
-              .filter(Boolean)
-              .join('  |  ')}
-          </div>
-        )}
-        <div className="text-xs text-slate-500 mt-0.5">
-          Developer: Gaurav Dodiya, ITI Porbandar
-        </div>
-      </div>
+      )}
 
+      <div className="no-print max-w-4xl mx-auto px-4 pt-6 pb-24 md:pb-12 space-y-6">
       {/* Score Overview */}
       <section className="rounded-2xl bg-[#0F294A] dark:bg-[#101F36] text-white p-5 sm:p-7 border border-blue-900/50 dark:border-slate-800">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -110,9 +130,10 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
             {hasProfile && (
               <p className="text-xs text-blue-200 pt-0.5">
                 {[
-                  profile?.studentName?.trim(),
-                  profile?.instituteName?.trim(),
-                  profile?.batch?.trim() ? `Batch: ${profile.batch.trim()}` : '',
+                  profile.studentName,
+                  profile.instituteName,
+                  profile.enrollmentNumber ? `Enroll: ${profile.enrollmentNumber}` : '',
+                  profile.batch ? `Batch: ${profile.batch}` : '',
                 ]
                   .filter(Boolean)
                   .join(' · ')}
@@ -137,14 +158,60 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
       </section>
 
       {/* Share & PDF Export Bar */}
-      <section className="no-print rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-4 flex flex-wrap items-center gap-2.5">
+      <section className="rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-4 flex flex-wrap items-center gap-2.5">
         <button
           type="button"
-          onClick={handleWhatsAppShare}
-          className="min-h-[42px] px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold inline-flex items-center gap-1.5"
+          disabled={pdfBusy !== null}
+          onClick={handleSharePdf}
+          className="min-h-[42px] px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 text-white text-xs sm:text-sm font-bold inline-flex items-center gap-1.5"
+        >
+          {pdfBusy === 'share' ? (
+            <Loader2 className="w-4 h-4 animate-spin" />
+          ) : (
+            <Share2 className="w-4 h-4" />
+          )}
+          <span>{pdfBusy === 'share' ? 'Preparing PDF...' : 'Share PDF'}</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => setPreviewOpen(true)}
+          className="min-h-[42px] px-3.5 rounded-xl bg-[#0F294A] hover:bg-blue-900 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5"
+        >
+          <FileText className="w-4 h-4" />
+          <span>Preview PDF</span>
+        </button>
+
+        <button
+          type="button"
+          disabled={pdfBusy !== null}
+          onClick={handleDownloadPdf}
+          className="min-h-[42px] px-3.5 rounded-xl bg-orange-600 hover:bg-orange-500 disabled:opacity-50 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5"
+        >
+          {pdfBusy === 'download' ? (
+            <Loader2 className="w-4 h-4 animate-spin" />
+          ) : (
+            <Download className="w-4 h-4" />
+          )}
+          <span>{pdfBusy === 'download' ? 'Generating...' : 'Download PDF'}</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={handlePrint}
+          className="min-h-[42px] px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 hover:bg-slate-50 dark:hover:bg-slate-800"
+        >
+          <Printer className="w-4 h-4" />
+          <span>Print Result</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={handleShareText}
+          className="min-h-[42px] px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 hover:bg-slate-50 dark:hover:bg-slate-800"
         >
           <Share2 className="w-4 h-4" />
-          <span>Share on WhatsApp</span>
+          <span>Share Text</span>
         </button>
 
         <button
@@ -154,24 +221,6 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
         >
           <Copy className="w-4 h-4" />
           <span>Copy Summary</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={handleDownloadPdf}
-          className="min-h-[42px] px-3.5 rounded-xl bg-[#0F294A] hover:bg-blue-900 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5"
-        >
-          <Download className="w-4 h-4" />
-          <span>Download PDF</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={handlePrint}
-          className="min-h-[42px] px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 hover:bg-slate-50 dark:hover:bg-slate-800"
-        >
-          <Printer className="w-4 h-4" />
-          <span>Print / Save PDF</span>
         </button>
       </section>
 
@@ -310,6 +359,16 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
           <span>Return to Home</span>
         </button>
       </section>
-    </div>
+      </div>
+
+      {previewOpen && (
+        <PdfPreviewModal
+          result={result}
+          settingsProfile={settings.studentProfile}
+          onClose={() => setPreviewOpen(false)}
+          onNotify={onNotify}
+        />
+      )}
+    </>
   );
 };

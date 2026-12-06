@@ -396,7 +396,18 @@ export default function App() {
         questionsMap
       );
 
-      const savedResult = await commitSubmittedExamSession(finalSession.id, result);
+      const profileSnap: StudentProfile = {
+        studentName: (settings.studentProfile?.studentName || '').trim(),
+        instituteName: (settings.studentProfile?.instituteName || '').trim(),
+        enrollmentNumber: (settings.studentProfile?.enrollmentNumber || '').trim(),
+        batch: (settings.studentProfile?.batch || '').trim(),
+        trade: (settings.studentProfile?.trade || 'Welder').trim() || 'Welder',
+      };
+
+      const savedResult = await commitSubmittedExamSession(finalSession.id, {
+        ...result,
+        traineeProfile: profileSnap,
+      });
 
       if (wrongItems.length > 0) {
         await recordWrongQuestions(wrongItems);

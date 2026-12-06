@@ -56,6 +56,34 @@
     "importedAt": 1764624000000
   },
   {
+    "uid": "TT::3",
+    "subject": "TT",
+    "qid": "3",
+    "questionEn": "Why should a welder uniform be free of oil or grease while welding?",
+    "questionGu": "વેલ્ડિંગ કરતી વખતે વેલ્ડર યુનિફોર્મ તેલ અથવા ગ્રીસથી મુક્ત કેમ હોવો જોઈએ?",
+    "options": [
+      {
+        "textEn": "To avoid catching of fire",
+        "textGu": "આગ ભભૂક ટાળવા માટે"
+      },
+      {
+        "textEn": "To reflect the arc rays",
+        "textGu": "ચાપ કિરણો પ્રતિબિંબિત"
+      },
+      {
+        "textEn": "To protect the welding machine",
+        "textGu": "વેલ્ડીંગ મશીન રક્ષણ કરવા માટે"
+      },
+      {
+        "textEn": "To protect the job",
+        "textGu": "નોકરી સુરક્ષિત કરવા માટે"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "dipeshkumar.m.thakor.pdf",
+    "importedAt": 1764979200000
+  },
+  {
     "uid": "TT::4",
     "subject": "TT",
     "qid": "4",
@@ -4900,6 +4928,34 @@
     "importedAt": 1764624000000
   },
   {
+    "uid": "TT::182",
+    "subject": "TT",
+    "qid": "182",
+    "questionEn": "What do you call the non - coated electrodes?",
+    "questionGu": "તમે બિન-કોટેડ ઇલેક્ટ્રોડ્સને શું કહેશો?",
+    "options": [
+      {
+        "textEn": "Base electrode",
+        "textGu": "બેઝ ઇલેક્ટ્રોડ"
+      },
+      {
+        "textEn": "Deep penetration electrode",
+        "textGu": "ડીપ પેનીટ્રેશન"
+      },
+      {
+        "textEn": "Bare electrode",
+        "textGu": "બેરઇલેક્ટ્રોડ"
+      },
+      {
+        "textEn": "Raw electrode",
+        "textGu": "કાચો ઇલેક્ટ્રોડ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Dasharath Parmar.pdf",
+    "importedAt": 1764979200000
+  },
+  {
     "uid": "TT::183",
     "subject": "TT",
     "qid": "183",
@@ -6214,6 +6270,34 @@
     "correctOptionIndex": 3,
     "sourceFile": "Welder_TT_2026_Blooket_Fixed.csv",
     "importedAt": 1764624000000
+  },
+  {
+    "uid": "TT::232",
+    "subject": "TT",
+    "qid": "232",
+    "questionEn": "What flux is used for gas welding stainless steel plates?",
+    "questionGu": "ગેસ વેલ્ડીંગ સ્ટેનલેસ સ્ટીલ પ્લેટ માટે કયા પ્રવાહનો ઉપયોગ થાય છે?",
+    "options": [
+      {
+        "textEn": "Cryolite and barium chloride",
+        "textGu": "ક્રાયોલાઇટ અને બેરિયમ ક્લોરાઇડ"
+      },
+      {
+        "textEn": "Anti - Borax",
+        "textGu": "એન્ટી બોરેક્સ"
+      },
+      {
+        "textEn": "Zinc chloride and potassium dichromate paste",
+        "textGu": "ઝિંક ક્લોરાઇડ અને પોટેશિયમ ડાઇક્રોમેટ"
+      },
+      {
+        "textEn": "Borax flux",
+        "textGu": "બોરેક્સ ફ્લક્સ"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "dilipkumar.g.parmar.pdf",
+    "importedAt": 1764979200000
   },
   {
     "uid": "TT::233",
@@ -8932,6 +9016,34 @@
     "importedAt": 1764624000000
   },
   {
+    "uid": "TT::348",
+    "subject": "TT",
+    "qid": "348",
+    "questionEn": "Which term refers to the width of parent metal affected by thermal cycle?",
+    "questionGu": "કયો શબ્દ થર્મલ ચક્ર દ્વારા પ્રભાવિત પિતૃ ધાતુની પહોળાઈનો સંદર્ભ આપે છે?",
+    "options": [
+      {
+        "textEn": "Crater",
+        "textGu": "ક્રેટર"
+      },
+      {
+        "textEn": "Heat affected zone",
+        "textGu": "ગરમીથી પ્રભાવિત ઝોન"
+      },
+      {
+        "textEn": "Under cut",
+        "textGu": "કટ હેઠળ"
+      },
+      {
+        "textEn": "Over lapping",
+        "textGu": "ઓવર લેપીંગ"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "jaypalkumar.a.jadav.pdf",
+    "importedAt": 1764979200000
+  },
+  {
     "uid": "TT::349",
     "subject": "TT",
     "qid": "349",
@@ -9938,6 +10050,34 @@
     "correctOptionIndex": 3,
     "sourceFile": "Welder_TT_2026_Blooket_Fixed.csv",
     "importedAt": 1764624000000
+  },
+  {
+    "uid": "TT::392",
+    "subject": "TT",
+    "qid": "392",
+    "questionEn": "What happens if the amount of carbon gets increased in steel?",
+    "questionGu": "જો સ્ટીલમાં કાર્બનનું પ્રમાણ વધી જાય તો શું થશે?",
+    "options": [
+      {
+        "textEn": "Increase in ductility",
+        "textGu": "નમ્રતામાં વધારો"
+      },
+      {
+        "textEn": "Increase in toughness",
+        "textGu": "કઠિનતામાં વધારો"
+      },
+      {
+        "textEn": "Increase in brittleness",
+        "textGu": "બરડપણું વધારો"
+      },
+      {
+        "textEn": "Increase in hardness",
+        "textGu": "સખ્તાઈમાં વધારો"
+      }
+    ],
+    "correctOptionIndex": 3,
+    "sourceFile": "karanbhai.p.solanki.pdf",
+    "importedAt": 1764979200000
   },
   {
     "uid": "TT::393",
@@ -11480,6 +11620,34 @@
     "importedAt": 1764624000000
   },
   {
+    "uid": "TT::454",
+    "subject": "TT",
+    "qid": "454",
+    "questionEn": "What is the advantage of laser beam welding?",
+    "questionGu": "લેસર બીમ વેલ્ડીંગનો ફાયદો શું છે?",
+    "options": [
+      {
+        "textEn": "High capital",
+        "textGu": "હાઇ કેપિટલ"
+      },
+      {
+        "textEn": "Higher operating cost",
+        "textGu": "ઉચ્ચ ઓપરેટિંગ ખર્ચ"
+      },
+      {
+        "textEn": "Deep narrow weld",
+        "textGu": "ઊંડા સાંકડી વેલ્ડ"
+      },
+      {
+        "textEn": "Skilled operation",
+        "textGu": "કુશળ કામગીરી"
+      }
+    ],
+    "correctOptionIndex": 2,
+    "sourceFile": "Ajay Jadav.pdf",
+    "importedAt": 1764979200000
+  },
+  {
     "uid": "TT::455",
     "subject": "TT",
     "qid": "455",
@@ -12096,6 +12264,34 @@
     "importedAt": 1764624000000
   },
   {
+    "uid": "TT::481",
+    "subject": "TT",
+    "qid": "481",
+    "questionEn": "Which material is used in orthopaedics?",
+    "questionGu": "ઓર્થોપેડિક્સમાં કઈ સામગ્રીનો ઉપયોગ થાય છે?",
+    "options": [
+      {
+        "textEn": "Polypropylene",
+        "textGu": "પોલીપ્રોપીલીન"
+      },
+      {
+        "textEn": "Polyvinyl chloride",
+        "textGu": "પોલિવિનાઇલ ક્લોરાઇડ"
+      },
+      {
+        "textEn": "Polyethylene",
+        "textGu": "પોલિઇથિલિન"
+      },
+      {
+        "textEn": "Plastic",
+        "textGu": "પ્લાસ્ટિક"
+      }
+    ],
+    "correctOptionIndex": 0,
+    "sourceFile": "Kartik Makwana.pdf",
+    "importedAt": 1764979200000
+  },
+  {
     "uid": "TT::482",
     "subject": "TT",
     "qid": "482",
@@ -12122,6 +12318,34 @@
     "correctOptionIndex": 0,
     "sourceFile": "Welder_TT_2026_Blooket_Fixed.csv",
     "importedAt": 1764624000000
+  },
+  {
+    "uid": "TT::483",
+    "subject": "TT",
+    "qid": "483",
+    "questionEn": "Which format is used to record the results of welding qualification?",
+    "questionGu": "વેલ્ડીંગ લાયકાતના પરિણામો રેકોર્ડ કરવા માટે કયા ફોર્મેટનો ઉપયોગ થાય છે?",
+    "options": [
+      {
+        "textEn": "Welding Procedure Qualification (WPQ)",
+        "textGu": "Welding Procedure Qualification (WPQ)"
+      },
+      {
+        "textEn": "Procedure Qualification Record (PQR)",
+        "textGu": "Procedure Qualification Record (PQR)"
+      },
+      {
+        "textEn": "Welder Procedure Specification (WPS)",
+        "textGu": "Welder Procedure Specification (WPS)"
+      },
+      {
+        "textEn": "Welder Performance Qualification (WPQ)",
+        "textGu": "Welder Performance Qualification (WPQ)"
+      }
+    ],
+    "correctOptionIndex": 1,
+    "sourceFile": "karanbhai.p.solanki.pdf",
+    "importedAt": 1764979200000
   },
   {
     "uid": "TT::484",

@@ -180,7 +180,9 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       studentProfile: {
         studentName: profileDraft.studentName.trim(),
         instituteName: profileDraft.instituteName.trim(),
+        enrollmentNumber: (profileDraft.enrollmentNumber || '').trim(),
         batch: profileDraft.batch.trim(),
+        trade: (profileDraft.trade || 'Welder').trim() || 'Welder',
       },
     });
     setProfileSavedMsg(true);
@@ -522,26 +524,26 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         </div>
       </section>
 
-      {/* 3B. Optional Student Profile for Reports & WhatsApp Sharing */}
+      {/* 3B. Optional Trainee Profile for PDF Reports & Result Sharing */}
       <section className="rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-5 sm:p-6 space-y-4">
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <User className="w-4 h-4 text-[#0F294A] dark:text-blue-300" />
             <div>
               <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-                Student Profile (Optional)
+                Trainee Profile (Optional)
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Displayed on WhatsApp result shares and downloadable/printable PDF reports
+                Supports Gujarati &amp; English names · Saved locally and included in PDF examination reports
               </p>
             </div>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           <div className="space-y-1">
             <label className="block text-xs font-semibold text-slate-600 dark:text-slate-400">
-              Student Name
+              Trainee Full Name
             </label>
             <input
               type="text"
@@ -549,13 +551,13 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               onChange={(e) =>
                 setProfileDraft((p) => ({ ...p, studentName: e.target.value }))
               }
-              placeholder="e.g., Patel Rahul"
+              placeholder="e.g., પટેલ રાહુલ / Patel Rahul"
               className="w-full min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
             />
           </div>
           <div className="space-y-1">
             <label className="block text-xs font-semibold text-slate-600 dark:text-slate-400">
-              ITI Institute
+              ITI / Institute Name
             </label>
             <input
               type="text"
@@ -569,7 +571,21 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           </div>
           <div className="space-y-1">
             <label className="block text-xs font-semibold text-slate-600 dark:text-slate-400">
-              Batch / Year
+              Enrollment Number
+            </label>
+            <input
+              type="text"
+              value={profileDraft.enrollmentNumber || ''}
+              onChange={(e) =>
+                setProfileDraft((p) => ({ ...p, enrollmentNumber: e.target.value }))
+              }
+              placeholder="e.g., GR250123456"
+              className="w-full min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm font-mono-nums text-slate-900 dark:text-white"
+            />
+          </div>
+          <div className="space-y-1">
+            <label className="block text-xs font-semibold text-slate-600 dark:text-slate-400">
+              Batch
             </label>
             <input
               type="text"
@@ -578,6 +594,20 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 setProfileDraft((p) => ({ ...p, batch: e.target.value }))
               }
               placeholder="e.g., 2025-26"
+              className="w-full min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
+            />
+          </div>
+          <div className="space-y-1">
+            <label className="block text-xs font-semibold text-slate-600 dark:text-slate-400">
+              Trade
+            </label>
+            <input
+              type="text"
+              value={profileDraft.trade ?? 'Welder'}
+              onChange={(e) =>
+                setProfileDraft((p) => ({ ...p, trade: e.target.value }))
+              }
+              placeholder="Welder"
               className="w-full min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
             />
           </div>
@@ -590,7 +620,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             className="min-h-[42px] px-5 rounded-xl bg-[#0F294A] hover:bg-blue-900 dark:bg-orange-600 dark:hover:bg-orange-500 text-white text-sm font-semibold inline-flex items-center gap-1.5"
           >
             {profileSavedMsg && <CheckCircle2 className="w-4 h-4" />}
-            <span>{profileSavedMsg ? 'Profile Saved' : 'Save Student Profile'}</span>
+            <span>{profileSavedMsg ? 'Profile Saved' : 'Save Trainee Profile'}</span>
           </button>
         </div>
       </section>

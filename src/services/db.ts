@@ -737,13 +737,16 @@ export async function getDailyStudyState(): Promise<DailyStudyState> {
 }
 
 export async function saveDailyStudyTarget(targetCount: number): Promise<DailyStudyState> {
-  const cleanTarget = Math.max(1, Math.min(687, Math.round(targetCount)));
   const db = await openDB();
-  const tx = db.transaction([STORES.META], 'readwrite');
+  const tx = db.transaction([STORES.META, STORES.QUESTIONS], 'readwrite');
   const store = tx.objectStore(STORES.META);
-  const rec = await reqToPromise<{ key: string; value: DailyStudyState } | undefined>(
-    store.get('dailyStudyState')
-  );
+  const qStore = tx.objectStore(STORES.QUESTIONS);
+  const [rec, totalQuestions] = await Promise.all([
+    reqToPromise<{ key: string; value: DailyStudyState } | undefined>(store.get('dailyStudyState')),
+    reqToPromise<number>(qStore.count()),
+  ]);
+  const maxTarget = totalQuestions > 0 ? totalQuestions : 699;
+  const cleanTarget = Math.max(1, Math.min(maxTarget, Math.round(targetCount)));
   const prev = rec?.value || DEFAULT_DAILY_STUDY_STATE;
   const next: DailyStudyState = {
     ...prev,

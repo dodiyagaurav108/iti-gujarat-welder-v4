@@ -14,9 +14,11 @@ const OPTION_LETTERS = ['A', 'B', 'C', 'D'] as const;
 function formatProfileBlock(profile?: StudentProfile): string[] {
   if (!profile) return [];
   const lines: string[] = [];
-  if (profile.studentName?.trim()) lines.push(`Student: ${profile.studentName.trim()}`);
+  if (profile.studentName?.trim()) lines.push(`Trainee: ${profile.studentName.trim()}`);
   if (profile.instituteName?.trim()) lines.push(`Institute: ${profile.instituteName.trim()}`);
+  if (profile.enrollmentNumber?.trim()) lines.push(`Enrollment No: ${profile.enrollmentNumber.trim()}`);
   if (profile.batch?.trim()) lines.push(`Batch: ${profile.batch.trim()}`);
+  if (profile.trade?.trim()) lines.push(`Trade: ${profile.trade.trim()}`);
   return lines;
 }
 

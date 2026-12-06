@@ -87,7 +87,7 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "revision": "19ca1c0abb6c7b6d788ee9faf7fde653"
   }, {
     "url": "index.html",
-    "revision": "06af9b6ff9154351c313e6773c186fac"
+    "revision": "abc6134d74bc203ac4e6c13b83c7cef8"
   }, {
     "url": "icon.svg",
     "revision": "309403419c133ef588c0c8b4fc7ec893"
@@ -575,6 +575,15 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/workbox-window.prod.es5-Bd17z0YL.js",
     "revision": null
   }, {
+    "url": "assets/web-BbZYeXQx.js",
+    "revision": null
+  }, {
+    "url": "assets/web-7Hu2iOdO.js",
+    "revision": null
+  }, {
+    "url": "assets/purify.es-B_dfWLHp.js",
+    "revision": null
+  }, {
     "url": "assets/plus-jakarta-sans-vietnamese-700-normal-CV6qDkkj.woff2",
     "revision": null
   }, {
@@ -848,10 +857,16 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/jetbrains-mono-cyrillic-400-normal-BEIGL1Tu.woff2",
     "revision": null
   }, {
-    "url": "assets/index-C6efD8f3.js",
+    "url": "assets/index.es-DIcH-jz0.js",
     "revision": null
   }, {
-    "url": "assets/index-ByCiPOtW.css",
+    "url": "assets/index-DNENVa51.css",
+    "revision": null
+  }, {
+    "url": "assets/index-BZSQglaR.js",
+    "revision": null
+  }, {
+    "url": "assets/html2canvas-5P3Apy8E.js",
     "revision": null
   }, {
     "url": "assets/aistudio/Welder_TT_Figures_487c1f85.json",
