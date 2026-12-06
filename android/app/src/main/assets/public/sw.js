@@ -87,7 +87,7 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "revision": "19ca1c0abb6c7b6d788ee9faf7fde653"
   }, {
     "url": "index.html",
-    "revision": "abc6134d74bc203ac4e6c13b83c7cef8"
+    "revision": "38b95023ed4ad463c82cf97bc4b5d45a"
   }, {
     "url": "icon.svg",
     "revision": "309403419c133ef588c0c8b4fc7ec893"
@@ -575,10 +575,10 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/workbox-window.prod.es5-Bd17z0YL.js",
     "revision": null
   }, {
-    "url": "assets/web-BbZYeXQx.js",
+    "url": "assets/web-BbeUmS0K.js",
     "revision": null
   }, {
-    "url": "assets/web-7Hu2iOdO.js",
+    "url": "assets/web-BNL4al1w.js",
     "revision": null
   }, {
     "url": "assets/purify.es-B_dfWLHp.js",
@@ -857,16 +857,16 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/jetbrains-mono-cyrillic-400-normal-BEIGL1Tu.woff2",
     "revision": null
   }, {
-    "url": "assets/index.es-DIcH-jz0.js",
+    "url": "assets/index.es-B9q02dPd.js",
+    "revision": null
+  }, {
+    "url": "assets/index-LByvRIos.js",
     "revision": null
   }, {
     "url": "assets/index-DNENVa51.css",
     "revision": null
   }, {
-    "url": "assets/index-BZSQglaR.js",
-    "revision": null
-  }, {
-    "url": "assets/html2canvas-5P3Apy8E.js",
+    "url": "assets/html2canvas-1qRf-wum.js",
     "revision": null
   }, {
     "url": "assets/aistudio/Welder_TT_Figures_487c1f85.json",

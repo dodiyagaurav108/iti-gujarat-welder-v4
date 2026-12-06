@@ -57,7 +57,11 @@ import {
   saveSettings,
   toggleBookmarkQuestion,
 } from '@/src/services/db';
-import { createExamSession, evaluateExamSession } from '@/src/services/examEngine';
+import {
+  createExamSession,
+  evaluateExamSession,
+  evaluateSelectedOption,
+} from '@/src/services/examEngine';
 import { computePreparationAnalytics } from '@/src/services/progressAnalytics';
 import type {
   AppScreen,
@@ -476,11 +480,8 @@ export default function App() {
     const wrongPool: Question[] = [];
     for (const item of result.items) {
       const q = qMap.get(item.uid);
-      if (
-        q &&
-        item.selectedOriginalIndex !== null &&
-        item.selectedOriginalIndex !== q.correctOptionIndex
-      ) {
+      const { isAttempted, isCorrect } = evaluateSelectedOption(q, item.selectedOriginalIndex);
+      if (q && isAttempted && !isCorrect) {
         wrongPool.push(q);
       }
     }

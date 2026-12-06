@@ -19,6 +19,7 @@ import { getQuestionFigureKeys } from '@/src/data/questionBank';
 import {
   filterQuestionsByQidRange,
   parseNumericQid,
+  resolveOrderedOptions,
   sortQuestionsByNumericQid,
 } from '@/src/services/examEngine';
 import type {
@@ -563,11 +564,11 @@ export const ReadModeView: React.FC<ReadModeViewProps> = ({
 
           {/* All 4 Options with Correct Answer Highlighted in Green */}
           <div className="space-y-3 pt-1">
-            {currentQuestion.options.map((opt, idx) => {
-              const isCorrect = idx === currentQuestion.correctOptionIndex;
+            {resolveOrderedOptions(currentQuestion).map((entry, idx) => {
+              const isCorrect = entry.isCorrect;
               return (
                 <div
-                  key={`${currentQuestion.uid}_read_opt_${idx}`}
+                  key={`${currentQuestion.uid}_read_opt_${entry.optionId}`}
                   className={`p-3.5 sm:p-4 rounded-xl border flex items-start gap-3.5 ${
                     isCorrect
                       ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-500 dark:border-emerald-600'
@@ -586,22 +587,22 @@ export const ReadModeView: React.FC<ReadModeViewProps> = ({
 
                   <div className="flex-1 min-w-0 space-y-2">
                     {!(
-                      opt.imageKey &&
-                      /^[A-D]$/.test(opt.textEn.trim()) &&
-                      /^[A-D]$/.test(opt.textGu.trim())
+                      entry.imageKey &&
+                      /^[A-D]$/.test(entry.textEn.trim()) &&
+                      /^[A-D]$/.test(entry.textGu.trim())
                     ) && (
                       <BilingualBlock
-                        textEn={opt.textEn}
-                        textGu={opt.textGu}
+                        textEn={entry.textEn}
+                        textGu={entry.textGu}
                         languageMode={languageMode}
                         gujaratiSize={settings.gujaratiFontSize}
                         englishSize={settings.englishFontSize}
                         variant="option"
                       />
                     )}
-                    {opt.imageKey && (
+                    {entry.imageKey && (
                       <FigureImage
-                        figureKey={opt.imageKey}
+                        figureKey={entry.imageKey}
                         alt={`Option ${OPTION_LETTERS[idx]} figure`}
                         compact
                         onZoom={(src, alt) => setZoomedImage({ src, alt })}

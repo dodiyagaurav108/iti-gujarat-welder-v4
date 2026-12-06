@@ -5,12 +5,13 @@ import type {
   ExamResult,
   ExamSession,
   MockPatternConfig,
+  OriginalOptionId,
   QidRangeSpec,
   Question,
   SubjectCode,
   SubjectPerformance,
 } from '@/src/types/cbt';
-import { SUBJECT_CODES } from '@/src/types/cbt';
+import { ORIGINAL_OPTION_IDS, SUBJECT_CODES } from '@/src/types/cbt';
 
 export function isQuestionEligibleForExam(q: Question): boolean {
   // TT QID 489 requires its figure (/figures/tt/489.png); re-enabled once verified figure is present
@@ -91,10 +92,121 @@ export function sortQuestionsByOriginalQid(questions: Question[]): Question[] {
   });
 }
 
-function buildOptionOrder(shuffleOptions: boolean): [number, number, number, number] {
-  const base: [number, number, number, number] = [0, 1, 2, 3];
-  if (!shuffleOptions) return base;
-  return shuffleArray(base) as [number, number, number, number];
+export interface ResolvedOptionEntry {
+  optionId: OriginalOptionId;
+  originalIndex: 0 | 1 | 2 | 3;
+  displayedIndex: 0 | 1 | 2 | 3;
+  displayedLetter: OriginalOptionId;
+  textEn: string;
+  textGu: string;
+  imageKey?: string;
+  isCorrect: boolean;
+}
+
+export function buildOptionIdentityList(question: Question): ResolvedOptionEntry[] {
+  return [0, 1, 2, 3].map((idx) => {
+    const safeIdx = idx as 0 | 1 | 2 | 3;
+    const rawOpt = question.options[safeIdx] || { textEn: '', textGu: '' };
+    const origIdx =
+      typeof rawOpt.originalIndex === 'number' &&
+      rawOpt.originalIndex >= 0 &&
+      rawOpt.originalIndex <= 3
+        ? rawOpt.originalIndex
+        : safeIdx;
+    const optionId = rawOpt.id ?? ORIGINAL_OPTION_IDS[origIdx];
+
+    return {
+      optionId,
+      originalIndex: origIdx,
+      displayedIndex: safeIdx,
+      displayedLetter: ORIGINAL_OPTION_IDS[safeIdx],
+      textEn: rawOpt.textEn,
+      textGu: rawOpt.textGu,
+      imageKey: rawOpt.imageKey,
+      isCorrect: origIdx === question.correctOptionIndex,
+    };
+  });
+}
+
+export function normalizeOptionOrder(
+  optionOrder?: readonly number[]
+): [0 | 1 | 2 | 3, 0 | 1 | 2 | 3, 0 | 1 | 2 | 3, 0 | 1 | 2 | 3] {
+  if (Array.isArray(optionOrder) && optionOrder.length === 4) {
+    const seen = new Set<number>();
+    const valid = optionOrder.every((n) => {
+      if (typeof n !== 'number' || !Number.isInteger(n) || n < 0 || n > 3 || seen.has(n)) {
+        return false;
+      }
+      seen.add(n);
+      return true;
+    });
+    if (valid) {
+      return [
+        optionOrder[0] as 0 | 1 | 2 | 3,
+        optionOrder[1] as 0 | 1 | 2 | 3,
+        optionOrder[2] as 0 | 1 | 2 | 3,
+        optionOrder[3] as 0 | 1 | 2 | 3,
+      ];
+    }
+  }
+  return [0, 1, 2, 3];
+}
+
+/**
+ * Shuffles complete option objects together (never shuffling text and image paths independently)
+ * and preserves original option ID, image association, and correct answer identity.
+ */
+export function shuffleOptionsWithIdentity(
+  question: Question,
+  shuffleOptions: boolean
+): ResolvedOptionEntry[] {
+  const baseEntries = buildOptionIdentityList(question);
+  const ordered = shuffleOptions ? shuffleArray(baseEntries) : baseEntries;
+  return ordered.map((entry, dispIdx) => ({
+    ...entry,
+    displayedIndex: dispIdx as 0 | 1 | 2 | 3,
+    displayedLetter: ORIGINAL_OPTION_IDS[dispIdx as 0 | 1 | 2 | 3],
+  }));
+}
+
+export function resolveOrderedOptions(
+  question: Question,
+  optionOrder?: readonly number[]
+): ResolvedOptionEntry[] {
+  const baseEntries = buildOptionIdentityList(question);
+  const byOrigIdx = new Map<0 | 1 | 2 | 3, ResolvedOptionEntry>(
+    baseEntries.map((entry) => [entry.originalIndex, entry])
+  );
+  const safeOrder = normalizeOptionOrder(optionOrder);
+
+  return safeOrder.map((origIdx, dispIdx) => {
+    const base = byOrigIdx.get(origIdx) ?? baseEntries[origIdx];
+    const safeDisp = dispIdx as 0 | 1 | 2 | 3;
+    return {
+      ...base,
+      displayedIndex: safeDisp,
+      displayedLetter: ORIGINAL_OPTION_IDS[safeDisp],
+    };
+  });
+}
+
+export function evaluateSelectedOption(
+  question: Question | undefined,
+  selectedOriginalIndex: 0 | 1 | 2 | 3 | null
+): { isAttempted: boolean; isCorrect: boolean } {
+  if (selectedOriginalIndex === null) {
+    return { isAttempted: false, isCorrect: false };
+  }
+  if (!question) {
+    return { isAttempted: true, isCorrect: false };
+  }
+  const identity = buildOptionIdentityList(question).find(
+    (entry) => entry.originalIndex === selectedOriginalIndex
+  );
+  const isCorrect = identity
+    ? identity.isCorrect
+    : selectedOriginalIndex === question.correctOptionIndex;
+  return { isAttempted: true, isCorrect };
 }
 
 export function buildExamItems(
@@ -141,15 +253,19 @@ export function buildExamItems(
     }
   }
 
-  return selected.map((q, idx) => ({
-    uid: q.uid,
-    subject: q.subject,
-    qid: q.qid,
-    optionOrder: buildOptionOrder(config.shuffleOptions),
-    selectedOriginalIndex: null,
-    visited: idx === 0,
-    markedForReview: false,
-  }));
+  return selected.map((q, idx) => {
+    const orderedOptions = shuffleOptionsWithIdentity(q, config.shuffleOptions);
+    return {
+      uid: q.uid,
+      subject: q.subject,
+      qid: q.qid,
+      optionOrder: orderedOptions.map((o) => o.originalIndex) as [number, number, number, number],
+      shuffledOptionIds: orderedOptions.map((o) => o.optionId),
+      selectedOriginalIndex: null,
+      visited: idx === 0,
+      markedForReview: false,
+    };
+  });
 }
 
 export function createExamSession(
@@ -208,11 +324,12 @@ export function evaluateExamSession(
     bucket.total += 1;
 
     const q = questionsMap.get(item.uid);
-    if (item.selectedOriginalIndex !== null) {
+    const { isAttempted, isCorrect } = evaluateSelectedOption(q, item.selectedOriginalIndex);
+    if (isAttempted) {
       attempted += 1;
       bucket.attempted += 1;
       attemptedUids.push(item.uid);
-      if (q && item.selectedOriginalIndex === q.correctOptionIndex) {
+      if (isCorrect) {
         correct += 1;
         bucket.correct += 1;
         correctUids.push(item.uid);

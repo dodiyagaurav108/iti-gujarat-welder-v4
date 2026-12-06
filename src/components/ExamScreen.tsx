@@ -23,7 +23,11 @@ import { ImageZoomModal } from '@/src/components/ImageZoomModal';
 import { ReportErrorModal } from '@/src/components/ReportErrorModal';
 import { getQuestionFigureKeys } from '@/src/data/questionBank';
 import { saveExamSession } from '@/src/services/db';
-import { formatTimeHMS, getPaletteStatus } from '@/src/services/examEngine';
+import {
+  formatTimeHMS,
+  getPaletteStatus,
+  resolveOrderedOptions,
+} from '@/src/services/examEngine';
 import type {
   AppSettings,
   ExamSession,
@@ -158,6 +162,13 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
 
   const currentItem = session.items[session.currentIndex];
   const currentQuestion = currentItem ? questionsMap.get(currentItem.uid) : undefined;
+  const displayedOptions = useMemo(
+    () =>
+      currentQuestion && currentItem
+        ? resolveOrderedOptions(currentQuestion, currentItem.optionOrder)
+        : [],
+    [currentQuestion, currentItem]
+  );
 
   const updateAndSave = useCallback(
     (updater: (prev: ExamSession) => ExamSession) => {
@@ -190,8 +201,9 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
   };
 
   const handleSelectOption = (displayedIdx: number) => {
-    if (!currentItem) return;
-    const originalIdx = currentItem.optionOrder[displayedIdx] as 0 | 1 | 2 | 3;
+    const selectedEntry = displayedOptions[displayedIdx];
+    if (!currentItem || !selectedEntry) return;
+    const originalIdx = selectedEntry.originalIndex;
     updateAndSave((prev) => {
       const items = prev.items.map((it, idx) =>
         idx === prev.currentIndex
@@ -639,12 +651,9 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
 
             {/* 4 Options */}
             <div className="space-y-3 pt-2">
-              {currentItem.optionOrder.map((origIdx, dispIdx) => {
-                const opt = currentQuestion.options[origIdx];
-                if (!opt) return null;
-
-                const isSelected = currentItem.selectedOriginalIndex === origIdx;
-                const isCorrectOpt = origIdx === currentQuestion.correctOptionIndex;
+              {displayedOptions.map((entry, dispIdx) => {
+                const isSelected = currentItem.selectedOriginalIndex === entry.originalIndex;
+                const isCorrectOpt = entry.isCorrect;
                 const showPracticeFeedback =
                   isPractice && currentItem.selectedOriginalIndex !== null;
 
@@ -671,7 +680,7 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
 
                 return (
                   <div
-                    key={`${currentItem.uid}_opt_${dispIdx}`}
+                    key={`${currentItem.uid}_opt_${entry.optionId}`}
                     role="button"
                     tabIndex={0}
                     onClick={() => handleSelectOption(dispIdx)}
@@ -691,23 +700,23 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
 
                     <div className="flex-1 min-w-0 space-y-2">
                       {!(
-                        opt.imageKey &&
-                        /^[A-D]$/.test(opt.textEn.trim()) &&
-                        /^[A-D]$/.test(opt.textGu.trim())
+                        entry.imageKey &&
+                        /^[A-D]$/.test(entry.textEn.trim()) &&
+                        /^[A-D]$/.test(entry.textGu.trim())
                       ) && (
                         <BilingualBlock
-                          textEn={opt.textEn}
-                          textGu={opt.textGu}
+                          textEn={entry.textEn}
+                          textGu={entry.textGu}
                           languageMode={languageMode}
                           gujaratiSize={settings.gujaratiFontSize}
                           englishSize={settings.englishFontSize}
                           variant="option"
                         />
                       )}
-                      {opt.imageKey && (
+                      {entry.imageKey && (
                         <div>
                           <FigureImage
-                            figureKey={opt.imageKey}
+                            figureKey={entry.imageKey}
                             alt={`Option ${OPTION_LETTERS[dispIdx]} figure`}
                             compact
                             onZoom={(src, alt) => setZoomedImage({ src, alt })}

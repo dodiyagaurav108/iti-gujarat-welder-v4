@@ -13,6 +13,10 @@ import { FigureImage } from '@/src/components/FigureImage';
 import { ImageZoomModal } from '@/src/components/ImageZoomModal';
 import { ReportErrorModal } from '@/src/components/ReportErrorModal';
 import { getQuestionFigureKeys } from '@/src/data/questionBank';
+import {
+  evaluateSelectedOption,
+  resolveOrderedOptions,
+} from '@/src/services/examEngine';
 import type {
   AppScreen,
   AppSettings,
@@ -56,13 +60,8 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({
   const annotatedItems = useMemo(() => {
     return result.items.map((item, idx) => {
       const q = questionsMap.get(item.uid);
-      const isAttempted = item.selectedOriginalIndex !== null;
-      const isCorrect = Boolean(
-        q && isAttempted && item.selectedOriginalIndex === q.correctOptionIndex
-      );
-      const isWrong = Boolean(
-        q && isAttempted && item.selectedOriginalIndex !== q.correctOptionIndex
-      );
+      const { isAttempted, isCorrect } = evaluateSelectedOption(q, item.selectedOriginalIndex);
+      const isWrong = Boolean(q && isAttempted && !isCorrect);
       return {
         index: idx + 1,
         item,
@@ -271,11 +270,9 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({
                 })()}
 
                 <div className="space-y-2.5 pt-1">
-                  {item.optionOrder.map((origIdx, dispIdx) => {
-                    const opt = question.options[origIdx];
-                    if (!opt) return null;
-                    const isSelected = item.selectedOriginalIndex === origIdx;
-                    const isCorrectOpt = origIdx === question.correctOptionIndex;
+                  {resolveOrderedOptions(question, item.optionOrder).map((entry, dispIdx) => {
+                    const isSelected = item.selectedOriginalIndex === entry.originalIndex;
+                    const isCorrectOpt = entry.isCorrect;
 
                     let cls =
                       'bg-slate-50 dark:bg-slate-900/60 border-slate-200 dark:border-slate-800';
@@ -289,7 +286,7 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({
 
                     return (
                       <div
-                        key={`${item.uid}_rev_${dispIdx}`}
+                        key={`${item.uid}_rev_${entry.optionId}`}
                         className={`p-3.5 rounded-xl border flex items-start gap-3 ${cls}`}
                       >
                         <span className="w-7 h-7 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 font-mono-nums text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 text-slate-800 dark:text-slate-200">
@@ -297,22 +294,22 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({
                         </span>
                         <div className="flex-1 min-w-0 space-y-2">
                           {!(
-                            opt.imageKey &&
-                            /^[A-D]$/.test(opt.textEn.trim()) &&
-                            /^[A-D]$/.test(opt.textGu.trim())
+                            entry.imageKey &&
+                            /^[A-D]$/.test(entry.textEn.trim()) &&
+                            /^[A-D]$/.test(entry.textGu.trim())
                           ) && (
                             <BilingualBlock
-                              textEn={opt.textEn}
-                              textGu={opt.textGu}
+                              textEn={entry.textEn}
+                              textGu={entry.textGu}
                               languageMode={languageMode}
                               gujaratiSize={settings.gujaratiFontSize}
                               englishSize={settings.englishFontSize}
                               variant="option"
                             />
                           )}
-                          {opt.imageKey && (
+                          {entry.imageKey && (
                             <FigureImage
-                              figureKey={opt.imageKey}
+                              figureKey={entry.imageKey}
                               alt={`Option ${OPTION_LETTERS[dispIdx]} figure`}
                               compact
                               onZoom={(src, alt) => setZoomedImage({ src, alt })}

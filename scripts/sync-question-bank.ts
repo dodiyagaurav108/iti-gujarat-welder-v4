@@ -13,6 +13,8 @@ interface SourceWcsEdItem {
 }
 
 interface QuestionOption {
+  id?: 'A' | 'B' | 'C' | 'D';
+  originalIndex?: 0 | 1 | 2 | 3;
   textEn: string;
   textGu: string;
   imageKey?: string;
@@ -373,10 +375,17 @@ function main() {
     const optFigs = wcsEdMap.optionMatchedByQid[qid] || {};
     const qFigs = wcsEdMap.matchedByQid[qid] || [];
 
+    const optIds: Array<'A' | 'B' | 'C' | 'D'> = ['A', 'B', 'C', 'D'];
     const options = src.options.map((rawOpt, idx) => {
       const { en, gu } = splitOptionVerbatim(rawOpt);
       const fig = optFigs[String(idx) as '0' | '1' | '2' | '3'];
-      return fig ? { textEn: en, textGu: gu, imageKey: fig } : { textEn: en, textGu: gu };
+      const base = {
+        id: optIds[idx],
+        originalIndex: idx as 0 | 1 | 2 | 3,
+        textEn: en,
+        textGu: gu,
+      };
+      return fig ? { ...base, imageKey: fig } : base;
     }) as [QuestionOption, QuestionOption, QuestionOption, QuestionOption];
 
     if (src.correctOption < 1 || src.correctOption > 4) {

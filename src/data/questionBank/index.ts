@@ -14,6 +14,7 @@ import type {
   QuestionBankManifest,
   SubjectCode,
 } from '@/src/types/cbt';
+import { ORIGINAL_OPTION_IDS } from '@/src/types/cbt';
 
 export const BUNDLED_BANK_MANIFEST: QuestionBankManifest = manifest as QuestionBankManifest;
 
@@ -130,6 +131,23 @@ export function getQuestionFigureKeys(
   return result;
 }
 
+function normalizeQuestionOptionIdentities(q: Question): Question {
+  const normalizedOptions = q.options.map((opt, idx) => {
+    const safeIdx = idx as 0 | 1 | 2 | 3;
+    return {
+      ...opt,
+      id: opt.id ?? ORIGINAL_OPTION_IDS[safeIdx],
+      originalIndex: opt.originalIndex ?? safeIdx,
+      isCorrect: safeIdx === q.correctOptionIndex,
+    };
+  }) as Question['options'];
+
+  return {
+    ...q,
+    options: normalizedOptions,
+  };
+}
+
 function enrichQuestionWithBundledFigures(q: Question): Question {
   const mappedQFigs = getFiguresForQid(q.subject, q.qid);
   const optMap = getWcsEdOptionFiguresForQid(q.subject, q.qid);
@@ -166,10 +184,10 @@ function enrichQuestionWithBundledFigures(q: Question): Question {
 
 export function getBundledQuestions(): Question[] {
   return [
-    ...(ttQuestions as Question[]).map(enrichQuestionWithBundledFigures),
-    ...(esQuestions as Question[]),
-    ...(wcsQuestions as Question[]).map(enrichQuestionWithBundledFigures),
-    ...(edQuestions as Question[]).map(enrichQuestionWithBundledFigures),
+    ...(ttQuestions as Question[]).map(enrichQuestionWithBundledFigures).map(normalizeQuestionOptionIdentities),
+    ...(esQuestions as Question[]).map(normalizeQuestionOptionIdentities),
+    ...(wcsQuestions as Question[]).map(enrichQuestionWithBundledFigures).map(normalizeQuestionOptionIdentities),
+    ...(edQuestions as Question[]).map(enrichQuestionWithBundledFigures).map(normalizeQuestionOptionIdentities),
   ];
 }
 
@@ -266,6 +284,25 @@ export function getBundledFigures(): FigureAsset[] {
   return [...fromJson, ...fromFolder, ...fromPublicMaps];
 }
 
+function computeBankContentHash(questions: Question[]): string {
+  let hash = 0x811c9dc5;
+  const feed = (str: string) => {
+    for (let i = 0; i < str.length; i++) {
+      hash ^= str.charCodeAt(i);
+      hash = Math.imul(hash, 0x01000193);
+    }
+  };
+
+  for (const q of questions) {
+    feed(q.uid);
+    feed(`:${q.correctOptionIndex}:`);
+    for (const opt of q.options) {
+      feed(`${opt.id || ''}|${opt.textEn}|${opt.textGu}|${opt.imageKey || ''};`);
+    }
+  }
+  return (hash >>> 0).toString(16);
+}
+
 export function getBundledFingerprint(): string {
   const sources = getBundledSourceFiles()
     .map((s) => s.filename)
@@ -276,12 +313,10 @@ export function getBundledFingerprint(): string {
     Object.keys(bundledFigures).length +
     (typedTTFiguresMap.totalImageFiles || 0) +
     (typedWcsEdFiguresMap.totalImageFiles || 0);
-  const qCount =
-    (ttQuestions as unknown[]).length +
-    (esQuestions as unknown[]).length +
-    (wcsQuestions as unknown[]).length +
-    (edQuestions as unknown[]).length;
+  const bundled = getBundledQuestions();
+  const qCount = bundled.length;
   const matchedCount =
     (typedTTFiguresMap.matchedQidCount || 0) + (typedWcsEdFiguresMap.matchedQidCount || 0);
-  return `${BUNDLED_BANK_MANIFEST.version}|q:${qCount}|f:${figs}|m:${matchedCount}|s:${sources}`;
+  const contentHash = computeBankContentHash(bundled);
+  return `${BUNDLED_BANK_MANIFEST.version}|q:${qCount}|f:${figs}|m:${matchedCount}|h:${contentHash}|s:${sources}`;
 }

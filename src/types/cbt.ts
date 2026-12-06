@@ -50,10 +50,16 @@ export type QuestionOrder = 'random' | 'sequential';
 export type TimerMode = 'auto' | 'custom' | 'unlimited';
 export type ThemeMode = 'light' | 'dark';
 
+export type OriginalOptionId = 'A' | 'B' | 'C' | 'D';
+export const ORIGINAL_OPTION_IDS: readonly OriginalOptionId[] = ['A', 'B', 'C', 'D'] as const;
+
 export interface QuestionOption {
+  id?: OriginalOptionId;
+  originalIndex?: 0 | 1 | 2 | 3;
   textEn: string;
   textGu: string;
   imageKey?: string;
+  isCorrect?: boolean;
 }
 
 export interface Question {
@@ -137,6 +143,7 @@ export interface ExamQuestionItem {
   subject: SubjectCode;
   qid: string;
   optionOrder: [number, number, number, number]; // maps displayed index 0..3 -> original option index 0..3
+  shuffledOptionIds?: OriginalOptionId[];
   selectedOriginalIndex: 0 | 1 | 2 | 3 | null;
   visited: boolean;
   markedForReview: boolean;

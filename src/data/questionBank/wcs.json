@@ -539,27 +539,35 @@
     "questionGu": "જો Sin θ =1/√2 હોય તો tan 45o ની કિમત શું થાય ?",
     "options": [
       {
-        "textEn": "A",
-        "textGu": "A",
+        "id": "A",
+        "originalIndex": 0,
+        "textEn": "1",
+        "textGu": "1",
         "imageKey": "/figures/wcs-ed/20_A.png"
       },
       {
-        "textEn": "B",
-        "textGu": "B",
+        "id": "B",
+        "originalIndex": 1,
+        "textEn": "1/√3",
+        "textGu": "1/√3",
         "imageKey": "/figures/wcs-ed/20_B.png"
       },
       {
-        "textEn": "1",
-        "textGu": "1",
+        "id": "C",
+        "originalIndex": 2,
+        "textEn": "1/√2",
+        "textGu": "1/√2",
         "imageKey": "/figures/wcs-ed/20_C.png"
       },
       {
-        "textEn": "D",
-        "textGu": "D",
+        "id": "D",
+        "originalIndex": 3,
+        "textEn": "√3/2",
+        "textGu": "√3/2",
         "imageKey": "/figures/wcs-ed/20_D.png"
       }
     ],
-    "correctOptionIndex": 2,
+    "correctOptionIndex": 0,
     "sourceFile": "wcs-ed-source.json",
     "importedAt": 1764710400000
   }
