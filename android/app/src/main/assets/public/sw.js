@@ -87,7 +87,7 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "revision": "19ca1c0abb6c7b6d788ee9faf7fde653"
   }, {
     "url": "index.html",
-    "revision": "a00e94c3e981dd32c53d48f46d6cf773"
+    "revision": "06af9b6ff9154351c313e6773c186fac"
   }, {
     "url": "icon.svg",
     "revision": "309403419c133ef588c0c8b4fc7ec893"
@@ -848,10 +848,10 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/jetbrains-mono-cyrillic-400-normal-BEIGL1Tu.woff2",
     "revision": null
   }, {
-    "url": "assets/index-CITix6tC.css",
+    "url": "assets/index-C6efD8f3.js",
     "revision": null
   }, {
-    "url": "assets/index-Bd1s4a1c.js",
+    "url": "assets/index-ByCiPOtW.css",
     "revision": null
   }, {
     "url": "assets/aistudio/Welder_TT_Figures_487c1f85.json",

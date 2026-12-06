@@ -1,10 +1,26 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowLeft, CheckCircle2, MinusCircle, Star, XCircle } from 'lucide-react';
+import {
+  AlertTriangle,
+  ArrowLeft,
+  BookOpen,
+  CheckCircle2,
+  MinusCircle,
+  Star,
+  XCircle,
+} from 'lucide-react';
 import { BilingualBlock } from '@/src/components/BilingualBlock';
 import { FigureImage } from '@/src/components/FigureImage';
 import { ImageZoomModal } from '@/src/components/ImageZoomModal';
+import { ReportErrorModal } from '@/src/components/ReportErrorModal';
 import { getQuestionFigureKeys } from '@/src/data/questionBank';
-import type { AppScreen, AppSettings, ExamResult, LanguageMode, Question, SubjectCode } from '@/src/types/cbt';
+import type {
+  AppScreen,
+  AppSettings,
+  ExamResult,
+  LanguageMode,
+  Question,
+  SubjectCode,
+} from '@/src/types/cbt';
 import { SUBJECT_META } from '@/src/types/cbt';
 
 interface ReviewScreenProps {
@@ -15,6 +31,7 @@ interface ReviewScreenProps {
   bookmarkedUids: Set<string>;
   onToggleBookmark: (item: { uid: string; subject: SubjectCode; qid: string }) => void;
   onNavigate: (screen: AppScreen) => void;
+  onNotify?: (msg: string) => void;
 }
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D'] as const;
@@ -27,17 +44,25 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({
   bookmarkedUids,
   onToggleBookmark,
   onNavigate,
+  onNotify,
 }) => {
   const [filter, setFilter] = useState(initialFilter);
-  const [languageMode, setLanguageMode] = useState<LanguageMode>(result.languageMode || settings.defaultLanguage);
+  const [languageMode, setLanguageMode] = useState<LanguageMode>(
+    result.languageMode || settings.defaultLanguage
+  );
   const [zoomedImage, setZoomedImage] = useState<{ src: string; alt: string } | null>(null);
+  const [reportingQuestion, setReportingQuestion] = useState<Question | null>(null);
 
   const annotatedItems = useMemo(() => {
     return result.items.map((item, idx) => {
       const q = questionsMap.get(item.uid);
       const isAttempted = item.selectedOriginalIndex !== null;
-      const isCorrect = Boolean(q && isAttempted && item.selectedOriginalIndex === q.correctOptionIndex);
-      const isWrong = Boolean(q && isAttempted && item.selectedOriginalIndex !== q.correctOptionIndex);
+      const isCorrect = Boolean(
+        q && isAttempted && item.selectedOriginalIndex === q.correctOptionIndex
+      );
+      const isWrong = Boolean(
+        q && isAttempted && item.selectedOriginalIndex !== q.correctOptionIndex
+      );
       return {
         index: idx + 1,
         item,
@@ -151,7 +176,35 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({
                     {question.qid}
                   </span>
 
-                  <div className="flex items-center gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        onNavigate({
+                          name: 'read',
+                          launch: {
+                            scope: question.subject,
+                            initialUid: question.uid,
+                            title: `Read ${question.subject} QID ${question.qid}`,
+                          },
+                        })
+                      }
+                      className="min-h-[32px] px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-[#0F294A] dark:hover:border-blue-400 text-xs font-semibold inline-flex items-center gap-1"
+                    >
+                      <BookOpen className="w-3.5 h-3.5" />
+                      <span className="hidden sm:inline">Read Mode</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => setReportingQuestion(question)}
+                      aria-label="Report Question Error"
+                      className="min-h-[32px] px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-red-400 hover:text-red-600 dark:hover:text-red-400 text-xs font-semibold inline-flex items-center gap-1"
+                    >
+                      <AlertTriangle className="w-3.5 h-3.5" />
+                      <span className="hidden sm:inline">Report</span>
+                    </button>
+
                     <button
                       type="button"
                       onClick={() =>
@@ -293,6 +346,15 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({
           src={zoomedImage.src}
           alt={zoomedImage.alt}
           onClose={() => setZoomedImage(null)}
+        />
+      )}
+
+      {reportingQuestion && (
+        <ReportErrorModal
+          question={reportingQuestion}
+          bankVersion={settings.bankVersion}
+          onClose={() => setReportingQuestion(null)}
+          onNotify={onNotify}
         />
       )}
     </div>

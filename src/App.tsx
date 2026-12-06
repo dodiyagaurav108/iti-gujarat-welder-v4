@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { BookmarksView } from '@/src/components/BookmarksView';
 import { BottomNav } from '@/src/components/BottomNav';
 import { CustomExamView } from '@/src/components/CustomExamView';
@@ -8,21 +8,28 @@ import { HistoryView } from '@/src/components/HistoryView';
 import { HomeView } from '@/src/components/HomeView';
 import { MockTestIntroView } from '@/src/components/MockTestIntroView';
 import { PreviousPapersView } from '@/src/components/PreviousPapersView';
+import { ProgressDashboardView } from '@/src/components/ProgressDashboardView';
+import { ReadModeView } from '@/src/components/ReadModeView';
 import { ResultScreen } from '@/src/components/ResultScreen';
 import { ReviewScreen } from '@/src/components/ReviewScreen';
+import { SearchView } from '@/src/components/SearchView';
 import { SettingsView } from '@/src/components/SettingsView';
 import { SubjectQuickStartView } from '@/src/components/SubjectQuickStartView';
 import { TopHeader } from '@/src/components/TopHeader';
 import { WrongPracticeView } from '@/src/components/WrongPracticeView';
+import { resolveAssetUrl } from '@/src/services/assetUrl';
 import { syncBuiltInQuestionBank } from '@/src/services/bundledLoader';
 import {
   clearBookmarks,
   clearExamResults,
   clearWrongBank,
+  commitSubmittedExamSession,
   deleteExamResult,
   deleteExamSession,
   getActiveExamSession,
+  getAllQuestions,
   getBookmarkedQuestions,
+  getDailyStudyState,
   getEligibleSubjectCounts,
   getExamResultById,
   getExamResults,
@@ -30,33 +37,42 @@ import {
   getFiguresCount,
   getPreviousPapers,
   getQuestionsByPaper,
+  getQuestionsByQidRange,
   getQuestionsBySubjects,
   getQuestionsByUids,
+  getReadingProgress,
   getSettings,
   getSubjectCounts,
   getWrongPracticeStats,
   getWrongQuestions,
   initializeDatabase,
+  recordDailyStudyActivity,
+  recordQuestionRead,
   recordWrongPracticeAttemptStats,
   recordWrongQuestions,
   removeBookmarkQuestion,
   removeWrongQuestion,
-  saveExamResult,
+  saveDailyStudyTarget,
   saveExamSession,
   saveSettings,
   toggleBookmarkQuestion,
 } from '@/src/services/db';
 import { createExamSession, evaluateExamSession } from '@/src/services/examEngine';
+import { computePreparationAnalytics } from '@/src/services/progressAnalytics';
 import type {
   AppScreen,
   AppSettings,
   BookmarkRecord,
+  DailyStudyState,
   ExamConfig,
   ExamResult,
   ExamSession,
   LanguageMode,
   PreviousPaperMeta,
   Question,
+  ReadingPosition,
+  ReadingProgressState,
+  StudentProfile,
   SubjectCode,
   WrongPracticeStats,
   WrongQuestionRecord,
@@ -68,6 +84,7 @@ export default function App() {
   const [splashDone, setSplashDone] = useState(false);
   const [screen, setScreen] = useState<AppScreen>({ name: 'home' });
   const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
+  const [allQuestions, setAllQuestions] = useState<Question[]>([]);
   const [counts, setCounts] = useState<Record<SubjectCode | 'total', number>>({
     TT: 0,
     ES: 0,
@@ -94,6 +111,14 @@ export default function App() {
   const [bookmarks, setBookmarks] = useState<BookmarkRecord[]>([]);
   const [results, setResults] = useState<ExamResult[]>([]);
   const [activeSession, setActiveSession] = useState<ExamSession | null>(null);
+  const [readingProgress, setReadingProgress] = useState<ReadingProgressState>({
+    readUids: [],
+    lastPosition: null,
+  });
+  const [dailyStudyState, setDailyStudyState] = useState<DailyStudyState>({
+    targetCount: 20,
+    logsByDate: {},
+  });
 
   // Active loaded session / result & question lookup map
   const [examSession, setExamSession] = useState<ExamSession | null>(null);
@@ -101,9 +126,34 @@ export default function App() {
   const [questionsMap, setQuestionsMap] = useState<Map<string, Question>>(new Map());
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
+  const submittingSessionIdsRef = useRef<Set<string>>(new Set());
+  const mainScrollRef = useRef<HTMLElement | null>(null);
+
+  const scrollMainToTop = useCallback(() => {
+    if (mainScrollRef.current) {
+      mainScrollRef.current.scrollTop = 0;
+    }
+  }, []);
+
   const bookmarkedUids = useMemo(
     () => new Set(bookmarks.map((b) => b.uid)),
     [bookmarks]
+  );
+
+  const readUidSet = useMemo(
+    () => new Set(readingProgress.readUids),
+    [readingProgress.readUids]
+  );
+
+  const analytics = useMemo(
+    () =>
+      computePreparationAnalytics(
+        allQuestions,
+        results,
+        readingProgress.readUids,
+        wrongRecords
+      ),
+    [allQuestions, results, readingProgress.readUids, wrongRecords]
   );
 
   const showToast = useCallback((msg: string) => {
@@ -116,6 +166,7 @@ export default function App() {
   const refreshData = useCallback(async () => {
     const [
       loadedSettings,
+      loadedAllQuestions,
       loadedCounts,
       loadedEligibleCounts,
       loadedFiguresCount,
@@ -125,8 +176,11 @@ export default function App() {
       loadedBookmarks,
       loadedResults,
       loadedSession,
+      loadedReadingProgress,
+      loadedDailyStudy,
     ] = await Promise.all([
       getSettings(),
+      getAllQuestions(),
       getSubjectCounts(),
       getEligibleSubjectCounts(),
       getFiguresCount(),
@@ -136,9 +190,12 @@ export default function App() {
       getBookmarkedQuestions(),
       getExamResults(),
       getActiveExamSession(),
+      getReadingProgress(),
+      getDailyStudyState(),
     ]);
 
     setSettings(loadedSettings);
+    setAllQuestions(loadedAllQuestions);
     setCounts(loadedCounts);
     setEligibleCounts(loadedEligibleCounts);
     setFiguresCount(loadedFiguresCount);
@@ -148,6 +205,8 @@ export default function App() {
     setBookmarks(loadedBookmarks);
     setResults(loadedResults);
     setActiveSession(loadedSession || null);
+    setReadingProgress(loadedReadingProgress);
+    setDailyStudyState(loadedDailyStudy);
   }, []);
 
   useEffect(() => {
@@ -206,6 +265,40 @@ export default function App() {
     handleUpdateSettings({ ...settings, defaultLanguage: lang });
   };
 
+  const handleUpdateProfile = async (profile: StudentProfile) => {
+    await handleUpdateSettings({
+      ...settings,
+      studentProfile: profile,
+    });
+    showToast('Student profile saved.');
+  };
+
+  const handleUpdateDailyTarget = async (targetCount: number) => {
+    const updated = await saveDailyStudyTarget(targetCount);
+    setDailyStudyState(updated);
+    await handleUpdateSettings({
+      ...settings,
+      dailyTargetCount: updated.targetCount,
+    });
+    showToast(`Daily study target updated to ${updated.targetCount} questions.`);
+  };
+
+  const handleMarkQuestionRead = useCallback(
+    (uid: string, position: ReadingPosition) => {
+      recordQuestionRead(uid, position)
+        .then((nextProgress) => setReadingProgress(nextProgress))
+        .catch(() => {
+          // Ignore IDB write failures while browsing
+        });
+      recordDailyStudyActivity({ readUids: [uid] })
+        .then((nextDaily) => setDailyStudyState(nextDaily))
+        .catch(() => {
+          // Ignore IDB write failures
+        });
+    },
+    []
+  );
+
   const handleToggleBookmark = async (item: {
     uid: string;
     subject: SubjectCode;
@@ -244,12 +337,14 @@ export default function App() {
     setExamSession(session);
     setActiveSession(session);
     setScreen({ name: 'exam', sessionId: session.id });
-    window.scrollTo({ top: 0 });
+    scrollMainToTop();
   };
 
   const handleStartExam = async (config: ExamConfig) => {
     const pool = config.paperId
       ? await getQuestionsByPaper(config.paperId)
+      : config.qidRange
+      ? await getQuestionsByQidRange(config.subjects, config.qidRange)
       : await getQuestionsBySubjects(config.subjects);
     await launchExamWithPool(pool, config);
   };
@@ -276,7 +371,7 @@ export default function App() {
     setQuestionsMap(qMap);
     setExamSession(sess);
     setScreen({ name: 'exam', sessionId: sess.id });
-    window.scrollTo({ top: 0 });
+    scrollMainToTop();
   };
 
   const handleDiscardSession = async (sessionId: string) => {
@@ -288,41 +383,50 @@ export default function App() {
   const handlePauseAndExit = async () => {
     await refreshData();
     setScreen({ name: 'home' });
-    window.scrollTo({ top: 0 });
+    scrollMainToTop();
   };
 
   const handleSubmitSession = async (finalSession: ExamSession) => {
-    const { result, wrongItems, correctUids } = evaluateExamSession(
-      finalSession,
-      questionsMap
-    );
+    if (submittingSessionIdsRef.current.has(finalSession.id)) return;
+    submittingSessionIdsRef.current.add(finalSession.id);
 
-    await saveExamResult(result);
-    await deleteExamSession(finalSession.id);
-
-    if (wrongItems.length > 0) {
-      await recordWrongQuestions(wrongItems);
-    }
-    if (finalSession.config.type === 'wrong') {
-      let clearedCount = 0;
-      if (finalSession.config.removeWrongOnCorrect && correctUids.length > 0) {
-        for (const uid of correctUids) {
-          await removeWrongQuestion(uid);
-          clearedCount++;
-        }
-      }
-      await recordWrongPracticeAttemptStats(
-        result.attempted,
-        correctUids.length,
-        clearedCount
+    try {
+      const { result, wrongItems, correctUids, attemptedUids } = evaluateExamSession(
+        finalSession,
+        questionsMap
       );
-    }
 
-    setCurrentResult(result);
-    setExamSession(null);
-    await refreshData();
-    setScreen({ name: 'result', resultId: result.id });
-    window.scrollTo({ top: 0 });
+      const savedResult = await commitSubmittedExamSession(finalSession.id, result);
+
+      if (wrongItems.length > 0) {
+        await recordWrongQuestions(wrongItems);
+      }
+      if (attemptedUids.length > 0) {
+        await recordDailyStudyActivity({ attemptedUids });
+      }
+      if (finalSession.config.type === 'wrong') {
+        let clearedCount = 0;
+        if (finalSession.config.removeWrongOnCorrect && correctUids.length > 0) {
+          for (const uid of correctUids) {
+            await removeWrongQuestion(uid);
+            clearedCount++;
+          }
+        }
+        await recordWrongPracticeAttemptStats(
+          savedResult.attempted,
+          correctUids.length,
+          clearedCount
+        );
+      }
+
+      setCurrentResult(savedResult);
+      setExamSession(null);
+      await refreshData();
+      setScreen({ name: 'result', resultId: savedResult.id });
+      scrollMainToTop();
+    } finally {
+      submittingSessionIdsRef.current.delete(finalSession.id);
+    }
   };
 
   const handleNavigate = async (target: AppScreen) => {
@@ -350,7 +454,7 @@ export default function App() {
     }
 
     setScreen(target);
-    window.scrollTo({ top: 0 });
+    scrollMainToTop();
   };
 
   const handleRetryWrongFromResult = async (result: ExamResult) => {
@@ -361,7 +465,11 @@ export default function App() {
     const wrongPool: Question[] = [];
     for (const item of result.items) {
       const q = qMap.get(item.uid);
-      if (q && item.selectedOriginalIndex !== null && item.selectedOriginalIndex !== q.correctOptionIndex) {
+      if (
+        q &&
+        item.selectedOriginalIndex !== null &&
+        item.selectedOriginalIndex !== q.correctOptionIndex
+      ) {
         wrongPool.push(q);
       }
     }
@@ -412,7 +520,7 @@ export default function App() {
     return (
       <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F294A] overflow-hidden select-none">
         <img
-          src="/branding/splash.png"
+          src={resolveAssetUrl('/branding/splash.png')}
           alt="GUJARAT ITI WELDER – OFFLINE CBT EXAM"
           className="max-h-full max-w-full w-auto h-auto object-contain"
         />
@@ -420,148 +528,18 @@ export default function App() {
     );
   }
 
-  const isExamScreen = screen.name === 'exam';
+  const isExamScreen = screen.name === 'exam' && Boolean(examSession);
   const isReviewScreen = screen.name === 'review';
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-[#09111E] text-slate-900 dark:text-slate-100 overflow-x-hidden">
-      {!isExamScreen && (
-        <TopHeader
-          screen={screen}
-          theme={settings.theme}
-          onToggleTheme={handleToggleTheme}
-          onNavigate={handleNavigate}
-        />
-      )}
-
+    <div className="app-shell bg-slate-50 dark:bg-[#09111E] text-slate-900 dark:text-slate-100">
       {toastMsg && (
-        <div className="fixed top-16 right-4 z-50 max-w-sm rounded-xl bg-[#0F294A] text-white px-4 py-3 text-xs sm:text-sm font-medium shadow-xl border border-blue-800">
+        <div className="no-print pointer-events-none fixed top-16 right-4 z-50 max-w-sm rounded-xl bg-[#0F294A] text-white px-4 py-3 text-xs sm:text-sm font-medium shadow-xl border border-blue-800">
           {toastMsg}
         </div>
       )}
 
-      {screen.name === 'home' && (
-        <HomeView
-          counts={counts}
-          papersCount={papers.length}
-          wrongCount={wrongRecords.length}
-          bookmarksCount={bookmarks.length}
-          resultsCount={results.length}
-          activeSession={activeSession}
-          settings={settings}
-          onChangeLanguage={handleChangeLanguage}
-          onNavigate={handleNavigate}
-          onResumeSession={handleResumeSession}
-          onDiscardSession={handleDiscardSession}
-        />
-      )}
-
-      {screen.name === 'subject' && (
-        <SubjectQuickStartView
-          key={screen.subject}
-          subject={screen.subject}
-          availableCount={eligibleCounts[screen.subject]}
-          totalCount={counts[screen.subject]}
-          settings={settings}
-          onStartExam={handleStartExam}
-          onNavigate={handleNavigate}
-        />
-      )}
-
-      {screen.name === 'mock' && (
-        <MockTestIntroView
-          counts={eligibleCounts}
-          settings={settings}
-          onStartExam={handleStartExam}
-          onNavigate={handleNavigate}
-        />
-      )}
-
-      {screen.name === 'daily' && (
-        <DailyPracticeView
-          counts={eligibleCounts}
-          results={results}
-          settings={settings}
-          onStartExam={handleStartExam}
-          onNavigate={handleNavigate}
-        />
-      )}
-
-      {screen.name === 'custom' && (
-        <CustomExamView
-          counts={eligibleCounts}
-          settings={settings}
-          onStartExam={handleStartExam}
-          onNavigate={handleNavigate}
-        />
-      )}
-
-      {screen.name === 'papers' && (
-        <PreviousPapersView
-          papers={papers}
-          settings={settings}
-          onStartExam={handleStartExam}
-          onNavigate={handleNavigate}
-        />
-      )}
-
-      {screen.name === 'bookmarks' && (
-        <BookmarksView
-          bookmarks={bookmarks}
-          settings={settings}
-          onStartBookmarkExam={handleStartByUids}
-          onRemoveBookmark={async (uid) => {
-            await removeBookmarkQuestion(uid);
-            await refreshData();
-          }}
-          onClearBookmarks={async () => {
-            await clearBookmarks();
-            await refreshData();
-          }}
-        />
-      )}
-
-      {screen.name === 'wrong' && (
-        <WrongPracticeView
-          wrongRecords={wrongRecords}
-          wrongStats={wrongStats}
-          results={results}
-          settings={settings}
-          onStartWrongPractice={handleStartByUids}
-          onClearWrongBank={async () => {
-            await clearWrongBank();
-            await refreshData();
-          }}
-        />
-      )}
-
-      {screen.name === 'history' && (
-        <HistoryView
-          results={results}
-          onNavigate={handleNavigate}
-          onRetryWrong={handleRetryWrongFromResult}
-          onDeleteResult={async (id) => {
-            await deleteExamResult(id);
-            await refreshData();
-          }}
-          onClearAllResults={async () => {
-            await clearExamResults();
-            await refreshData();
-          }}
-        />
-      )}
-
-      {screen.name === 'settings' && (
-        <SettingsView
-          settings={settings}
-          counts={counts}
-          figuresCount={figuresCount}
-          onUpdateSettings={handleUpdateSettings}
-          onRefreshData={refreshData}
-        />
-      )}
-
-      {screen.name === 'exam' && examSession && (
+      {isExamScreen && examSession ? (
         <ExamScreen
           initialSession={examSession}
           questionsMap={questionsMap}
@@ -570,32 +548,215 @@ export default function App() {
           onToggleBookmark={handleToggleBookmark}
           onSubmitSession={handleSubmitSession}
           onPauseAndExit={handlePauseAndExit}
+          onNotify={showToast}
         />
-      )}
+      ) : (
+        <>
+          <TopHeader
+            screen={screen}
+            theme={settings.theme}
+            onToggleTheme={handleToggleTheme}
+            onNavigate={handleNavigate}
+          />
 
-      {screen.name === 'result' && currentResult && (
-        <ResultScreen
-          result={currentResult}
-          onNavigate={handleNavigate}
-          onRetryWrong={handleRetryWrongFromResult}
-          onStartNewExam={handleStartNewExamFromResult}
-        />
-      )}
+          <main ref={mainScrollRef} className="app-scroll-main">
+            {screen.name === 'home' && (
+              <HomeView
+                counts={counts}
+                papersCount={papers.length}
+                wrongCount={wrongRecords.length}
+                bookmarksCount={bookmarks.length}
+                resultsCount={results.length}
+                activeSession={activeSession}
+                dailyStudyState={dailyStudyState}
+                analytics={analytics}
+                lastReadPosition={readingProgress.lastPosition}
+                settings={settings}
+                onChangeLanguage={handleChangeLanguage}
+                onNavigate={handleNavigate}
+                onResumeSession={handleResumeSession}
+                onDiscardSession={handleDiscardSession}
+              />
+            )}
 
-      {screen.name === 'review' && currentResult && (
-        <ReviewScreen
-          result={currentResult}
-          initialFilter={screen.filter}
-          questionsMap={questionsMap}
-          settings={settings}
-          bookmarkedUids={bookmarkedUids}
-          onToggleBookmark={handleToggleBookmark}
-          onNavigate={handleNavigate}
-        />
-      )}
+            {screen.name === 'read' && (
+              <ReadModeView
+                key={JSON.stringify(screen.launch || 'default')}
+                allQuestions={allQuestions}
+                launch={screen.launch}
+                lastPosition={readingProgress.lastPosition}
+                readUidSet={readUidSet}
+                bookmarkedUids={bookmarkedUids}
+                settings={settings}
+                onMarkQuestionRead={handleMarkQuestionRead}
+                onToggleBookmark={handleToggleBookmark}
+                onNavigate={handleNavigate}
+                onNotify={showToast}
+                onScrollToTop={scrollMainToTop}
+              />
+            )}
 
-      {!isExamScreen && !isReviewScreen && (
-        <BottomNav screen={screen} onNavigate={handleNavigate} />
+            {screen.name === 'search' && (
+              <SearchView
+                allQuestions={allQuestions}
+                bookmarkedUids={bookmarkedUids}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {screen.name === 'progress' && (
+              <ProgressDashboardView
+                analytics={analytics}
+                results={results}
+                dailyStudyState={dailyStudyState}
+                settings={settings}
+                onStartWeakPractice={handleStartByUids}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {screen.name === 'subject' && (
+              <SubjectQuickStartView
+                key={screen.subject}
+                subject={screen.subject}
+                availableCount={eligibleCounts[screen.subject]}
+                totalCount={counts[screen.subject]}
+                settings={settings}
+                onStartExam={handleStartExam}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {screen.name === 'mock' && (
+              <MockTestIntroView
+                counts={eligibleCounts}
+                settings={settings}
+                onStartExam={handleStartExam}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {screen.name === 'daily' && (
+              <DailyPracticeView
+                counts={eligibleCounts}
+                results={results}
+                dailyStudyState={dailyStudyState}
+                settings={settings}
+                onUpdateDailyTarget={handleUpdateDailyTarget}
+                onStartExam={handleStartExam}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {screen.name === 'custom' && (
+              <CustomExamView
+                counts={eligibleCounts}
+                allQuestions={allQuestions}
+                settings={settings}
+                onStartExam={handleStartExam}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {screen.name === 'papers' && (
+              <PreviousPapersView
+                papers={papers}
+                settings={settings}
+                onStartExam={handleStartExam}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {screen.name === 'bookmarks' && (
+              <BookmarksView
+                bookmarks={bookmarks}
+                settings={settings}
+                onStartBookmarkExam={handleStartByUids}
+                onRemoveBookmark={async (uid) => {
+                  await removeBookmarkQuestion(uid);
+                  await refreshData();
+                }}
+                onClearBookmarks={async () => {
+                  await clearBookmarks();
+                  await refreshData();
+                }}
+              />
+            )}
+
+            {screen.name === 'wrong' && (
+              <WrongPracticeView
+                wrongRecords={wrongRecords}
+                wrongStats={wrongStats}
+                results={results}
+                allQuestions={allQuestions}
+                settings={settings}
+                onStartWrongPractice={handleStartByUids}
+                onClearWrongBank={async () => {
+                  await clearWrongBank();
+                  await refreshData();
+                }}
+                onNavigate={handleNavigate}
+              />
+            )}
+
+            {screen.name === 'history' && (
+              <HistoryView
+                results={results}
+                settings={settings}
+                onUpdateProfile={handleUpdateProfile}
+                onNavigate={handleNavigate}
+                onRetryWrong={handleRetryWrongFromResult}
+                onDeleteResult={async (id) => {
+                  await deleteExamResult(id);
+                  await refreshData();
+                }}
+                onClearAllResults={async () => {
+                  await clearExamResults();
+                  await refreshData();
+                }}
+                onNotify={showToast}
+              />
+            )}
+
+            {screen.name === 'settings' && (
+              <SettingsView
+                settings={settings}
+                counts={counts}
+                figuresCount={figuresCount}
+                onUpdateSettings={handleUpdateSettings}
+                onRefreshData={refreshData}
+              />
+            )}
+
+            {screen.name === 'result' && currentResult && (
+              <ResultScreen
+                result={currentResult}
+                settings={settings}
+                onNavigate={handleNavigate}
+                onRetryWrong={handleRetryWrongFromResult}
+                onStartNewExam={handleStartNewExamFromResult}
+                onNotify={showToast}
+              />
+            )}
+
+            {screen.name === 'review' && currentResult && (
+              <ReviewScreen
+                result={currentResult}
+                initialFilter={screen.filter}
+                questionsMap={questionsMap}
+                settings={settings}
+                bookmarkedUids={bookmarkedUids}
+                onToggleBookmark={handleToggleBookmark}
+                onNavigate={handleNavigate}
+                onNotify={showToast}
+              />
+            )}
+          </main>
+
+          {!isReviewScreen && (
+            <BottomNav screen={screen} onNavigate={handleNavigate} />
+          )}
+        </>
       )}
     </div>
   );

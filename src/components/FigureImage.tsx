@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { ImageOff, Maximize2 } from 'lucide-react';
+import { resolveAssetUrl } from '@/src/services/assetUrl';
 import { getFigure } from '@/src/services/db';
 
 const memoryFigureCache = new Map<string, string>();
@@ -23,7 +24,8 @@ export const FigureImage: React.FC<FigureImageProps> = ({
 }) => {
   const [src, setSrc] = useState<string | null>(() => {
     if (!figureKey) return null;
-    if (figureKey.startsWith('data:') || figureKey.startsWith('/')) return figureKey;
+    if (figureKey.startsWith('data:')) return figureKey;
+    if (figureKey.startsWith('/')) return resolveAssetUrl(figureKey);
     return memoryFigureCache.get(figureKey) || null;
   });
   const [missing, setMissing] = useState(false);
@@ -37,8 +39,13 @@ export const FigureImage: React.FC<FigureImageProps> = ({
       return;
     }
 
-    if (figureKey.startsWith('data:') || figureKey.startsWith('/')) {
+    if (figureKey.startsWith('data:')) {
       setSrc(figureKey);
+      return;
+    }
+
+    if (figureKey.startsWith('/')) {
+      setSrc(resolveAssetUrl(figureKey));
       return;
     }
 

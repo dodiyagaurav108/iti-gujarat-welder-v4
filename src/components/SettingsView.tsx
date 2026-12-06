@@ -10,6 +10,7 @@ import {
   ShieldCheck,
   Sun,
   Upload,
+  User,
 } from 'lucide-react';
 import { APP_INFO } from '@/src/config/appInfo';
 import { usePWAInstall } from '@/src/hooks/usePWAInstall';
@@ -23,9 +24,15 @@ import type {
   LanguageMode,
   MockPatternConfig,
   StudentBackupRestoreSummary,
+  StudentProfile,
   SubjectCode,
 } from '@/src/types/cbt';
-import { DEFAULT_MOCK_PATTERN, SUBJECT_CODES, SUBJECT_META } from '@/src/types/cbt';
+import {
+  DEFAULT_MOCK_PATTERN,
+  DEFAULT_STUDENT_PROFILE,
+  SUBJECT_CODES,
+  SUBJECT_META,
+} from '@/src/types/cbt';
 
 interface SettingsViewProps {
   settings: AppSettings;
@@ -56,6 +63,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
 
   const [patternDraft, setPatternDraft] = useState<MockPatternConfig>(settings.mockPattern);
   const [patternSavedMsg, setPatternSavedMsg] = useState(false);
+  const [profileDraft, setProfileDraft] = useState<StudentProfile>(
+    settings.studentProfile || DEFAULT_STUDENT_PROFILE
+  );
+  const [profileSavedMsg, setProfileSavedMsg] = useState(false);
 
   const handleBackupDownload = async () => {
     setBackingUp(true);
@@ -161,6 +172,19 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       ...settings,
       mockPattern: DEFAULT_MOCK_PATTERN,
     });
+  };
+
+  const handleSaveProfile = async () => {
+    await onUpdateSettings({
+      ...settings,
+      studentProfile: {
+        studentName: profileDraft.studentName.trim(),
+        instituteName: profileDraft.instituteName.trim(),
+        batch: profileDraft.batch.trim(),
+      },
+    });
+    setProfileSavedMsg(true);
+    window.setTimeout(() => setProfileSavedMsg(false), 2500);
   };
 
   return (
@@ -495,6 +519,79 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               ))}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 3B. Optional Student Profile for Reports & WhatsApp Sharing */}
+      <section className="rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-5 sm:p-6 space-y-4">
+        <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2">
+            <User className="w-4 h-4 text-[#0F294A] dark:text-blue-300" />
+            <div>
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+                Student Profile (Optional)
+              </h2>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                Displayed on WhatsApp result shares and downloadable/printable PDF reports
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="space-y-1">
+            <label className="block text-xs font-semibold text-slate-600 dark:text-slate-400">
+              Student Name
+            </label>
+            <input
+              type="text"
+              value={profileDraft.studentName}
+              onChange={(e) =>
+                setProfileDraft((p) => ({ ...p, studentName: e.target.value }))
+              }
+              placeholder="e.g., Patel Rahul"
+              className="w-full min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
+            />
+          </div>
+          <div className="space-y-1">
+            <label className="block text-xs font-semibold text-slate-600 dark:text-slate-400">
+              ITI Institute
+            </label>
+            <input
+              type="text"
+              value={profileDraft.instituteName}
+              onChange={(e) =>
+                setProfileDraft((p) => ({ ...p, instituteName: e.target.value }))
+              }
+              placeholder="e.g., ITI Porbandar"
+              className="w-full min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
+            />
+          </div>
+          <div className="space-y-1">
+            <label className="block text-xs font-semibold text-slate-600 dark:text-slate-400">
+              Batch / Year
+            </label>
+            <input
+              type="text"
+              value={profileDraft.batch}
+              onChange={(e) =>
+                setProfileDraft((p) => ({ ...p, batch: e.target.value }))
+              }
+              placeholder="e.g., 2025-26"
+              className="w-full min-h-[42px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-white"
+            />
+          </div>
+        </div>
+
+        <div className="flex justify-end">
+          <button
+            type="button"
+            onClick={handleSaveProfile}
+            className="min-h-[42px] px-5 rounded-xl bg-[#0F294A] hover:bg-blue-900 dark:bg-orange-600 dark:hover:bg-orange-500 text-white text-sm font-semibold inline-flex items-center gap-1.5"
+          >
+            {profileSavedMsg && <CheckCircle2 className="w-4 h-4" />}
+            <span>{profileSavedMsg ? 'Profile Saved' : 'Save Student Profile'}</span>
+          </button>
         </div>
       </section>
 

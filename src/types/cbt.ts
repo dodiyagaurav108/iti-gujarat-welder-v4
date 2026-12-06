@@ -37,6 +37,13 @@ export const SUBJECT_META: Record<
 
 export const SUBJECT_CODES: SubjectCode[] = ['TT', 'ES', 'WCS', 'ED'];
 
+export const SUBJECT_QID_BOUNDS: Record<SubjectCode, { min: number; max: number }> = {
+  TT: { min: 1, max: 500 },
+  WCS: { min: 501, max: 520 },
+  ED: { min: 521, max: 544 },
+  ES: { min: 545, max: 744 },
+};
+
 export type LanguageMode = 'both' | 'gu' | 'en';
 export type ExamMode = 'exam' | 'practice';
 export type QuestionOrder = 'random' | 'sequential';
@@ -103,6 +110,11 @@ export const DEFAULT_MOCK_PATTERN: MockPatternConfig = {
   negativeMarking: 0,
 };
 
+export interface QidRangeSpec {
+  from: number;
+  to: number;
+}
+
 export interface ExamConfig {
   title: string;
   type: 'subject' | 'mock' | 'custom' | 'paper' | 'wrong' | 'daily' | 'bookmarks';
@@ -117,6 +129,7 @@ export interface ExamConfig {
   marksPerCorrect: number;
   paperId?: string;
   removeWrongOnCorrect?: boolean;
+  qidRange?: QidRangeSpec;
 }
 
 export interface ExamQuestionItem {
@@ -155,6 +168,7 @@ export interface SubjectPerformance {
 
 export interface ExamResult {
   id: string;
+  sessionId?: string;
   title: string;
   type: ExamConfig['type'];
   examMode: ExamMode;
@@ -170,6 +184,7 @@ export interface ExamResult {
   obtainedMarks: number;
   totalMarks: number;
   percentage: number;
+  qidRange?: QidRangeSpec;
   subjectPerformance: SubjectPerformance[];
   items: ExamQuestionItem[];
 }
@@ -200,6 +215,44 @@ export interface BookmarkRecord {
   bookmarkedAt: number;
 }
 
+export interface ReadingPosition {
+  uid: string;
+  subject: SubjectCode;
+  qid: string;
+  scope: 'ALL' | SubjectCode;
+  updatedAt: number;
+}
+
+export interface ReadingProgressState {
+  readUids: string[];
+  lastPosition: ReadingPosition | null;
+}
+
+export interface DailyStudyDayLog {
+  dateKey: string; // YYYY-MM-DD (local time)
+  attemptedUids: string[];
+  readUids: string[];
+  updatedAt: number;
+}
+
+export interface DailyStudyState {
+  targetCount: number;
+  logsByDate: Record<string, DailyStudyDayLog>;
+}
+
+export interface StudentProfile {
+  studentName: string;
+  instituteName: string;
+  batch: string;
+}
+
+export type QuestionErrorCategory =
+  | 'Incorrect answer'
+  | 'Incorrect figure'
+  | 'Typing mistake'
+  | 'Translation issue'
+  | 'Other issue';
+
 export interface StudentDataBackup {
   format: 'gujarat_iti_welder_student_backup';
   schemaVersion: 1;
@@ -214,6 +267,8 @@ export interface StudentDataBackup {
     bookmarks: BookmarkRecord[];
     sessions: ExamSession[];
     wrongPracticeStats: WrongPracticeStats;
+    readingProgress?: ReadingProgressState;
+    dailyStudy?: DailyStudyState;
   };
 }
 
@@ -241,7 +296,15 @@ export interface AppSettings {
   englishFontSize: 'normal' | 'large' | 'xlarge';
   mockPattern: MockPatternConfig;
   bankVersion: string;
+  studentProfile?: StudentProfile;
+  dailyTargetCount?: number;
 }
+
+export const DEFAULT_STUDENT_PROFILE: StudentProfile = {
+  studentName: '',
+  instituteName: '',
+  batch: '',
+};
 
 export const DEFAULT_SETTINGS: AppSettings = {
   theme: 'light',
@@ -250,10 +313,24 @@ export const DEFAULT_SETTINGS: AppSettings = {
   englishFontSize: 'normal',
   mockPattern: DEFAULT_MOCK_PATTERN,
   bankVersion: '2026.4.0-wcs-ed',
+  studentProfile: DEFAULT_STUDENT_PROFILE,
+  dailyTargetCount: 20,
+};
+
+export type ReadModeLaunchConfig = {
+  scope?: 'ALL' | SubjectCode;
+  qidRange?: QidRangeSpec;
+  subjects?: SubjectCode[];
+  initialUid?: string;
+  customUids?: string[];
+  title?: string;
 };
 
 export type AppScreen =
   | { name: 'home' }
+  | { name: 'read'; launch?: ReadModeLaunchConfig }
+  | { name: 'search' }
+  | { name: 'progress' }
   | { name: 'subject'; subject: SubjectCode }
   | { name: 'mock' }
   | { name: 'daily' }

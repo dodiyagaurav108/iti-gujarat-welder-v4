@@ -1,33 +1,99 @@
 import React from 'react';
 import {
   CheckCircle2,
+  Copy,
+  Download,
   Eye,
   Home,
   Play,
+  Printer,
   RotateCcw,
+  Share2,
   XCircle,
 } from 'lucide-react';
+import { APP_INFO } from '@/src/config/appInfo';
 import { formatTimeHMS } from '@/src/services/examEngine';
-import type { AppScreen, ExamResult } from '@/src/types/cbt';
+import {
+  copyTextToClipboard,
+  downloadPerformancePdf,
+  formatSingleResultShareText,
+  shareResultOrReport,
+} from '@/src/services/shareAndPdf';
+import type { AppScreen, AppSettings, ExamResult } from '@/src/types/cbt';
 import { SUBJECT_META } from '@/src/types/cbt';
 
 interface ResultScreenProps {
   result: ExamResult;
+  settings: AppSettings;
   onNavigate: (screen: AppScreen) => void;
   onRetryWrong: (result: ExamResult) => void;
   onStartNewExam: (result: ExamResult) => void;
+  onNotify?: (msg: string) => void;
 }
 
 export const ResultScreen: React.FC<ResultScreenProps> = ({
   result,
+  settings,
   onNavigate,
   onRetryWrong,
   onStartNewExam,
+  onNotify,
 }) => {
   const passed = result.percentage >= 33;
+  const profile = settings.studentProfile;
+  const hasProfile = Boolean(
+    profile?.studentName?.trim() || profile?.instituteName?.trim() || profile?.batch?.trim()
+  );
+
+  const handleWhatsAppShare = async () => {
+    const text = formatSingleResultShareText(result, profile);
+    const outcome = await shareResultOrReport({
+      title: `${APP_INFO.appName} - ${result.title}`,
+      text,
+    });
+    onNotify?.(outcome.message);
+  };
+
+  const handleCopyResult = async () => {
+    const text = formatSingleResultShareText(result, profile);
+    const ok = await copyTextToClipboard(text);
+    onNotify?.(ok ? 'Result summary copied to clipboard.' : 'Clipboard access unavailable.');
+  };
+
+  const handleDownloadPdf = () => {
+    const fileName = downloadPerformancePdf([result], profile, result.title);
+    onNotify?.(`Downloaded ${fileName}`);
+  };
+
+  const handlePrint = () => {
+    if (typeof window !== 'undefined' && typeof window.print === 'function') {
+      window.print();
+    }
+  };
 
   return (
     <div className="max-w-4xl mx-auto px-4 pt-6 pb-24 md:pb-12 space-y-6">
+      {/* Print-Only Header */}
+      <div className="print-only hidden pb-3 border-b-2 border-[#0F294A]">
+        <div className="text-base font-bold text-[#0F294A]">
+          GUJARAT ITI WELDER – OFFLINE CBT EXAM (v{APP_INFO.versionName})
+        </div>
+        {hasProfile && (
+          <div className="text-xs text-slate-700 mt-0.5">
+            {[
+              profile?.studentName ? `Student: ${profile.studentName}` : '',
+              profile?.instituteName ? `Institute: ${profile.instituteName}` : '',
+              profile?.batch ? `Batch: ${profile.batch}` : '',
+            ]
+              .filter(Boolean)
+              .join('  |  ')}
+          </div>
+        )}
+        <div className="text-xs text-slate-500 mt-0.5">
+          Developer: Gaurav Dodiya, ITI Porbandar
+        </div>
+      </div>
+
       {/* Score Overview */}
       <section className="rounded-2xl bg-[#0F294A] dark:bg-[#101F36] text-white p-5 sm:p-7 border border-blue-900/50 dark:border-slate-800">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -39,7 +105,19 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
             <p className="text-sm text-blue-100/85 font-mono-nums">
               Time Taken: {formatTimeHMS(result.timeTakenSeconds)} ·{' '}
               {result.examMode === 'practice' ? 'Practice Mode' : 'Exam Mode'}
+              {result.qidRange ? ` · QID Range: ${result.qidRange.from}–${result.qidRange.to}` : ''}
             </p>
+            {hasProfile && (
+              <p className="text-xs text-blue-200 pt-0.5">
+                {[
+                  profile?.studentName?.trim(),
+                  profile?.instituteName?.trim(),
+                  profile?.batch?.trim() ? `Batch: ${profile.batch.trim()}` : '',
+                ]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </p>
+            )}
           </div>
 
           <div className="rounded-2xl bg-blue-950/70 border border-blue-800/70 px-6 py-4 text-center shrink-0">
@@ -56,6 +134,45 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
             </div>
           </div>
         </div>
+      </section>
+
+      {/* Share & PDF Export Bar */}
+      <section className="no-print rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-4 flex flex-wrap items-center gap-2.5">
+        <button
+          type="button"
+          onClick={handleWhatsAppShare}
+          className="min-h-[42px] px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold inline-flex items-center gap-1.5"
+        >
+          <Share2 className="w-4 h-4" />
+          <span>Share on WhatsApp</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={handleCopyResult}
+          className="min-h-[42px] px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 hover:bg-slate-50 dark:hover:bg-slate-800"
+        >
+          <Copy className="w-4 h-4" />
+          <span>Copy Summary</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={handleDownloadPdf}
+          className="min-h-[42px] px-3.5 rounded-xl bg-[#0F294A] hover:bg-blue-900 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5"
+        >
+          <Download className="w-4 h-4" />
+          <span>Download PDF</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={handlePrint}
+          className="min-h-[42px] px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 hover:bg-slate-50 dark:hover:bg-slate-800"
+        >
+          <Printer className="w-4 h-4" />
+          <span>Print / Save PDF</span>
+        </button>
       </section>
 
       {/* Metrics Grid */}
@@ -141,7 +258,7 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
       </section>
 
       {/* Required Result Actions */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      <section className="no-print grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
         <button
           type="button"
           onClick={() =>

@@ -1,21 +1,30 @@
 import { BUNDLED_BANK_MANIFEST } from '@/src/data/questionBank';
-import { isQuestionEligibleForExam } from '@/src/services/examEngine';
+import {
+  filterQuestionsByQidRange,
+  isQuestionEligibleForExam,
+} from '@/src/services/examEngine';
 import {
   DEFAULT_SETTINGS,
+  DEFAULT_STUDENT_PROFILE,
   type AppSettings,
   type BookmarkRecord,
+  type DailyStudyDayLog,
+  type DailyStudyState,
   type ExamResult,
   type ExamSession,
   type FigureAsset,
   type PreviousPaperMeta,
+  type QidRangeSpec,
   type Question,
+  type ReadingPosition,
+  type ReadingProgressState,
   type SubjectCode,
   type WrongPracticeStats,
   type WrongQuestionRecord,
 } from '@/src/types/cbt';
 
 const DB_NAME = 'gujarat_iti_welder_cbt_db';
-const DB_VERSION = 2;
+const DB_VERSION = 3;
 
 const STORES = {
   QUESTIONS: 'questions',
@@ -36,8 +45,10 @@ function openDB(): Promise<IDBDatabase> {
   dbPromise = new Promise((resolve, reject) => {
     const request = indexedDB.open(DB_NAME, DB_VERSION);
 
-    request.onupgradeneeded = () => {
+    request.onupgradeneeded = (event) => {
       const db = request.result;
+      const tx = request.transaction;
+      const oldVersion = event.oldVersion || 0;
 
       if (!db.objectStoreNames.contains(STORES.QUESTIONS)) {
         const qStore = db.createObjectStore(STORES.QUESTIONS, { keyPath: 'uid' });
@@ -56,6 +67,12 @@ function openDB(): Promise<IDBDatabase> {
       if (!db.objectStoreNames.contains(STORES.RESULTS)) {
         const rStore = db.createObjectStore(STORES.RESULTS, { keyPath: 'id' });
         rStore.createIndex('completedAt', 'completedAt', { unique: false });
+        rStore.createIndex('sessionId', 'sessionId', { unique: false });
+      } else if (oldVersion < 3 && tx) {
+        const rStore = tx.objectStore(STORES.RESULTS);
+        if (!rStore.indexNames.contains('sessionId')) {
+          rStore.createIndex('sessionId', 'sessionId', { unique: false });
+        }
       }
 
       if (!db.objectStoreNames.contains(STORES.WRONG_BANK)) {
@@ -99,6 +116,13 @@ function txDone(tx: IDBTransaction): Promise<void> {
   });
 }
 
+export function getLocalDateKey(date: Date = new Date()): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
 export async function getMetaValue<T>(key: string): Promise<T | undefined> {
   const db = await openDB();
   const tx = db.transaction([STORES.META], 'readonly');
@@ -129,10 +153,23 @@ export async function getSettings(): Promise<AppSettings> {
   const record = await reqToPromise<{ key: string; value: AppSettings } | undefined>(
     tx.objectStore(STORES.META).get('settings')
   );
-  if (!record?.value) return { ...DEFAULT_SETTINGS };
+  if (!record?.value) {
+    return {
+      ...DEFAULT_SETTINGS,
+      studentProfile: { ...DEFAULT_STUDENT_PROFILE },
+    };
+  }
   return {
     ...DEFAULT_SETTINGS,
     ...record.value,
+    studentProfile: {
+      ...DEFAULT_STUDENT_PROFILE,
+      ...(record.value.studentProfile || {}),
+    },
+    dailyTargetCount:
+      typeof record.value.dailyTargetCount === 'number' && record.value.dailyTargetCount > 0
+        ? record.value.dailyTargetCount
+        : DEFAULT_SETTINGS.dailyTargetCount,
     mockPattern: {
       ...DEFAULT_SETTINGS.mockPattern,
       ...(record.value.mockPattern || {}),
@@ -204,6 +241,14 @@ export async function getQuestionsBySubjects(subjects: SubjectCode[]): Promise<Q
     subjects.map((subj) => reqToPromise<Question[]>(index.getAll(subj)))
   );
   return arrays.flat();
+}
+
+export async function getQuestionsByQidRange(
+  subjects: SubjectCode[],
+  range: QidRangeSpec
+): Promise<Question[]> {
+  const subjPool = await getQuestionsBySubjects(subjects);
+  return filterQuestionsByQidRange(subjPool, range);
 }
 
 export async function getQuestionsByPaper(paperId: string): Promise<Question[]> {
@@ -379,6 +424,41 @@ export async function saveExamResult(result: ExamResult): Promise<void> {
   const tx = db.transaction([STORES.RESULTS], 'readwrite');
   tx.objectStore(STORES.RESULTS).put(result);
   await txDone(tx);
+}
+
+/**
+ * Atomically saves the completed exam result (preventing duplicates by sessionId)
+ * and removes the in-progress session in one IndexedDB transaction.
+ */
+export async function commitSubmittedExamSession(
+  sessionId: string,
+  result: ExamResult
+): Promise<ExamResult> {
+  const db = await openDB();
+  const tx = db.transaction([STORES.RESULTS, STORES.SESSIONS], 'readwrite');
+  const rStore = tx.objectStore(STORES.RESULTS);
+  const sStore = tx.objectStore(STORES.SESSIONS);
+
+  let existingBySession: ExamResult | undefined;
+  if (rStore.indexNames.contains('sessionId')) {
+    existingBySession = await reqToPromise<ExamResult | undefined>(
+      rStore.index('sessionId').get(sessionId)
+    );
+  } else {
+    const allResults = await reqToPromise<ExamResult[]>(rStore.getAll());
+    existingBySession = allResults.find((r) => r.sessionId === sessionId);
+  }
+
+  let savedResult = result;
+  if (existingBySession) {
+    savedResult = existingBySession;
+  } else {
+    rStore.put({ ...result, sessionId });
+  }
+
+  sStore.delete(sessionId);
+  await txDone(tx);
+  return savedResult;
 }
 
 export async function getExamResults(): Promise<ExamResult[]> {
@@ -591,10 +671,146 @@ export async function getAllExamSessions(): Promise<ExamSession[]> {
   return reqToPromise<ExamSession[]>(tx.objectStore(STORES.SESSIONS).getAll());
 }
 
+// --- Read Mode Progress & Last Position ---
+
+const DEFAULT_READING_PROGRESS: ReadingProgressState = {
+  readUids: [],
+  lastPosition: null,
+};
+
+export async function getReadingProgress(): Promise<ReadingProgressState> {
+  const saved = await getMetaValue<ReadingProgressState>('readingProgress');
+  if (!saved) return { ...DEFAULT_READING_PROGRESS, readUids: [], lastPosition: null };
+  return {
+    readUids: Array.isArray(saved.readUids) ? Array.from(new Set(saved.readUids)) : [],
+    lastPosition: saved.lastPosition || null,
+  };
+}
+
+export async function recordQuestionRead(
+  uid: string,
+  position?: ReadingPosition
+): Promise<ReadingProgressState> {
+  const db = await openDB();
+  const tx = db.transaction([STORES.META], 'readwrite');
+  const store = tx.objectStore(STORES.META);
+  const rec = await reqToPromise<{ key: string; value: ReadingProgressState } | undefined>(
+    store.get('readingProgress')
+  );
+  const prev = rec?.value || DEFAULT_READING_PROGRESS;
+  const uidSet = new Set(Array.isArray(prev.readUids) ? prev.readUids : []);
+  uidSet.add(uid);
+
+  const next: ReadingProgressState = {
+    readUids: Array.from(uidSet),
+    lastPosition: position ?? prev.lastPosition ?? null,
+  };
+  store.put({ key: 'readingProgress', value: next });
+  await txDone(tx);
+  return next;
+}
+
+export async function clearReadingProgress(): Promise<void> {
+  await setMetaValue<ReadingProgressState>('readingProgress', {
+    readUids: [],
+    lastPosition: null,
+  });
+}
+
+// --- Daily Study Target & Unique Daily Completion Log ---
+
+const DEFAULT_DAILY_STUDY_STATE: DailyStudyState = {
+  targetCount: 20,
+  logsByDate: {},
+};
+
+export async function getDailyStudyState(): Promise<DailyStudyState> {
+  const saved = await getMetaValue<DailyStudyState>('dailyStudyState');
+  if (!saved) {
+    return { targetCount: DEFAULT_SETTINGS.dailyTargetCount || 20, logsByDate: {} };
+  }
+  return {
+    targetCount:
+      typeof saved.targetCount === 'number' && saved.targetCount > 0 ? saved.targetCount : 20,
+    logsByDate: saved.logsByDate && typeof saved.logsByDate === 'object' ? saved.logsByDate : {},
+  };
+}
+
+export async function saveDailyStudyTarget(targetCount: number): Promise<DailyStudyState> {
+  const cleanTarget = Math.max(1, Math.min(687, Math.round(targetCount)));
+  const db = await openDB();
+  const tx = db.transaction([STORES.META], 'readwrite');
+  const store = tx.objectStore(STORES.META);
+  const rec = await reqToPromise<{ key: string; value: DailyStudyState } | undefined>(
+    store.get('dailyStudyState')
+  );
+  const prev = rec?.value || DEFAULT_DAILY_STUDY_STATE;
+  const next: DailyStudyState = {
+    ...prev,
+    targetCount: cleanTarget,
+  };
+  store.put({ key: 'dailyStudyState', value: next });
+  await txDone(tx);
+  return next;
+}
+
+export async function recordDailyStudyActivity(params: {
+  attemptedUids?: string[];
+  readUids?: string[];
+  dateKey?: string;
+}): Promise<DailyStudyState> {
+  const dateKey = params.dateKey || getLocalDateKey();
+  const db = await openDB();
+  const tx = db.transaction([STORES.META], 'readwrite');
+  const store = tx.objectStore(STORES.META);
+  const rec = await reqToPromise<{ key: string; value: DailyStudyState } | undefined>(
+    store.get('dailyStudyState')
+  );
+  const prev = rec?.value || DEFAULT_DAILY_STUDY_STATE;
+  const existingLog: DailyStudyDayLog = prev.logsByDate?.[dateKey] || {
+    dateKey,
+    attemptedUids: [],
+    readUids: [],
+    updatedAt: Date.now(),
+  };
+
+  const attSet = new Set(existingLog.attemptedUids || []);
+  for (const u of params.attemptedUids || []) attSet.add(u);
+
+  const readSet = new Set(existingLog.readUids || []);
+  for (const u of params.readUids || []) readSet.add(u);
+
+  // Retain last 60 days to keep IndexedDB metadata lightweight
+  const nextLogs: Record<string, DailyStudyDayLog> = {
+    ...(prev.logsByDate || {}),
+    [dateKey]: {
+      dateKey,
+      attemptedUids: Array.from(attSet),
+      readUids: Array.from(readSet),
+      updatedAt: Date.now(),
+    },
+  };
+  const keys = Object.keys(nextLogs).sort();
+  if (keys.length > 60) {
+    for (const oldKey of keys.slice(0, keys.length - 60)) {
+      delete nextLogs[oldKey];
+    }
+  }
+
+  const next: DailyStudyState = {
+    targetCount: prev.targetCount || 20,
+    logsByDate: nextLogs,
+  };
+  store.put({ key: 'dailyStudyState', value: next });
+  await txDone(tx);
+  return next;
+}
+
 /**
  * Replaces ONLY the read-only bundled bank stores (questions, figures, papers)
  * during first hydration or APK version upgrades, strictly preserving student
- * results, bookmarks, wrong-answer records, active sessions, and preferences.
+ * results, bookmarks, wrong-answer records, active sessions, reading progress,
+ * daily study logs, and preferences.
  */
 export async function replaceBundledQuestionBank(payload: {
   questions: Question[];
@@ -630,8 +846,8 @@ export async function replaceBundledQuestionBank(payload: {
 
 /**
  * Atomically merges/restores local student data (results, bookmarks, wrongBank,
- * active sessions, settings, wrongPracticeStats) without touching the bundled
- * questions, figures, or answer keys.
+ * active sessions, settings, wrongPracticeStats, readingProgress, dailyStudy)
+ * without touching the bundled questions, figures, or answer keys.
  */
 export async function restoreStudentSnapshot(payload: {
   results: ExamResult[];
@@ -640,6 +856,8 @@ export async function restoreStudentSnapshot(payload: {
   sessions: ExamSession[];
   settings?: AppSettings;
   wrongPracticeStats?: WrongPracticeStats;
+  readingProgress?: ReadingProgressState;
+  dailyStudy?: DailyStudyState;
 }): Promise<{
   resultsRestored: number;
   bookmarksRestored: number;
@@ -679,6 +897,10 @@ export async function restoreStudentSnapshot(payload: {
     const mergedSettings: AppSettings = {
       ...DEFAULT_SETTINGS,
       ...payload.settings,
+      studentProfile: {
+        ...DEFAULT_STUDENT_PROFILE,
+        ...(payload.settings.studentProfile || {}),
+      },
       mockPattern: {
         ...DEFAULT_SETTINGS.mockPattern,
         ...(payload.settings.mockPattern || {}),
@@ -697,6 +919,54 @@ export async function restoreStudentSnapshot(payload: {
     metaStore.put({ key: 'wrongPracticeStats', value: payload.wrongPracticeStats });
   }
 
+  if (payload.readingProgress) {
+    const existingRead = await reqToPromise<{ key: string; value: ReadingProgressState } | undefined>(
+      metaStore.get('readingProgress')
+    );
+    const mergedUids = Array.from(
+      new Set([
+        ...(existingRead?.value?.readUids || []),
+        ...(payload.readingProgress.readUids || []),
+      ])
+    );
+    metaStore.put({
+      key: 'readingProgress',
+      value: {
+        readUids: mergedUids,
+        lastPosition: payload.readingProgress.lastPosition || existingRead?.value?.lastPosition || null,
+      },
+    });
+  }
+
+  if (payload.dailyStudy) {
+    const existingDaily = await reqToPromise<{ key: string; value: DailyStudyState } | undefined>(
+      metaStore.get('dailyStudyState')
+    );
+    const mergedLogs: Record<string, DailyStudyDayLog> = {
+      ...(existingDaily?.value?.logsByDate || {}),
+    };
+    for (const [dk, log] of Object.entries(payload.dailyStudy.logsByDate || {})) {
+      const cur = mergedLogs[dk];
+      if (!cur) {
+        mergedLogs[dk] = log;
+      } else {
+        mergedLogs[dk] = {
+          dateKey: dk,
+          attemptedUids: Array.from(new Set([...(cur.attemptedUids || []), ...(log.attemptedUids || [])])),
+          readUids: Array.from(new Set([...(cur.readUids || []), ...(log.readUids || [])])),
+          updatedAt: Math.max(cur.updatedAt || 0, log.updatedAt || 0),
+        };
+      }
+    }
+    metaStore.put({
+      key: 'dailyStudyState',
+      value: {
+        targetCount: payload.dailyStudy.targetCount || existingDaily?.value?.targetCount || 20,
+        logsByDate: mergedLogs,
+      },
+    });
+  }
+
   await txDone(tx);
   return {
     resultsRestored: payload.results.length,
@@ -706,4 +976,3 @@ export async function restoreStudentSnapshot(payload: {
     settingsRestored,
   };
 }
-

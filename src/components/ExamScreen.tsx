@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  AlertTriangle,
   Bookmark,
   CheckCircle2,
   ChevronLeft,
@@ -7,6 +8,8 @@ import {
   Clock,
   Eraser,
   Grid3X3,
+  Maximize2,
+  Minimize2,
   Pause,
   Send,
   SkipForward,
@@ -17,6 +20,7 @@ import {
 import { BilingualBlock } from '@/src/components/BilingualBlock';
 import { FigureImage } from '@/src/components/FigureImage';
 import { ImageZoomModal } from '@/src/components/ImageZoomModal';
+import { ReportErrorModal } from '@/src/components/ReportErrorModal';
 import { getQuestionFigureKeys } from '@/src/data/questionBank';
 import { saveExamSession } from '@/src/services/db';
 import { formatTimeHMS, getPaletteStatus } from '@/src/services/examEngine';
@@ -37,6 +41,7 @@ interface ExamScreenProps {
   onToggleBookmark: (item: { uid: string; subject: SubjectCode; qid: string }) => void;
   onSubmitSession: (finalSession: ExamSession) => Promise<void>;
   onPauseAndExit: (savedSession: ExamSession) => void;
+  onNotify?: (msg: string) => void;
 }
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D'] as const;
@@ -49,6 +54,7 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
   onToggleBookmark,
   onSubmitSession,
   onPauseAndExit,
+  onNotify,
 }) => {
   const [session, setSession] = useState<ExamSession>(initialSession);
   const [languageMode, setLanguageMode] = useState<LanguageMode>(
@@ -58,11 +64,14 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
   const [submitConfirmOpen, setSubmitConfirmOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [zoomedImage, setZoomedImage] = useState<{ src: string; alt: string } | null>(null);
+  const [reportingOpen, setReportingOpen] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
 
   const sessionRef = useRef(session);
   sessionRef.current = session;
 
   const submittedOnceRef = useRef(false);
+  const examScrollRef = useRef<HTMLElement | null>(null);
 
   const persistNow = useCallback((nextSession: ExamSession) => {
     saveExamSession({ ...nextSession, lastSavedAt: Date.now() }).catch(() => {
@@ -132,12 +141,18 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
       persistNow(sessionRef.current);
     };
 
+    const onBeforeUnload = () => {
+      persistNow(sessionRef.current);
+    };
+
     document.addEventListener('visibilitychange', onVisibilityChange);
     window.addEventListener('pagehide', onPageHide);
+    window.addEventListener('beforeunload', onBeforeUnload);
     return () => {
       window.clearInterval(interval);
       document.removeEventListener('visibilitychange', onVisibilityChange);
       window.removeEventListener('pagehide', onPageHide);
+      window.removeEventListener('beforeunload', onBeforeUnload);
     };
   }, [persistNow, triggerFinalSubmit]);
 
@@ -169,6 +184,9 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
       };
     });
     setPaletteOpen(false);
+    if (examScrollRef.current) {
+      examScrollRef.current.scrollTop = 0;
+    }
   };
 
   const handleSelectOption = (displayedIdx: number) => {
@@ -251,6 +269,85 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
     }));
   };
 
+  useEffect(() => {
+    const onFsChange = () => {
+      setIsFullscreen(Boolean(document.fullscreenElement));
+    };
+    document.addEventListener('fullscreenchange', onFsChange);
+    return () => document.removeEventListener('fullscreenchange', onFsChange);
+  }, []);
+
+  const handleToggleFullscreen = async () => {
+    try {
+      if (!document.fullscreenElement) {
+        await document.documentElement.requestFullscreen?.();
+      } else {
+        await document.exitFullscreen?.();
+      }
+    } catch {
+      // Ignore fullscreen denial on unsupported browsers
+    }
+  };
+
+  // Windows & Keyboard CBT Shortcuts
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      if (e.key === 'Escape') {
+        if (zoomedImage) setZoomedImage(null);
+        else if (reportingOpen) setReportingOpen(false);
+        else if (submitConfirmOpen) setSubmitConfirmOpen(false);
+        else if (paletteOpen) setPaletteOpen(false);
+        return;
+      }
+
+      if (zoomedImage || reportingOpen || submitConfirmOpen || paletteOpen) return;
+
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        if (session.currentIndex > 0) goToIndex(session.currentIndex - 1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        if (session.currentIndex < session.items.length - 1) goToIndex(session.currentIndex + 1);
+      } else if (e.key === '1' || e.key.toLowerCase() === 'a') {
+        e.preventDefault();
+        handleSelectOption(0);
+      } else if (e.key === '2' || e.key.toLowerCase() === 'b') {
+        e.preventDefault();
+        if (e.key.toLowerCase() === 'b' && e.shiftKey && currentQuestion) {
+          onToggleBookmark({
+            uid: currentQuestion.uid,
+            subject: currentQuestion.subject,
+            qid: currentQuestion.qid,
+          });
+        } else {
+          handleSelectOption(1);
+        }
+      } else if (e.key === '3' || e.key.toLowerCase() === 'c') {
+        e.preventDefault();
+        handleSelectOption(2);
+      } else if (e.key === '4' || e.key.toLowerCase() === 'd') {
+        e.preventDefault();
+        handleSelectOption(3);
+      } else if (e.key.toLowerCase() === 'm') {
+        e.preventDefault();
+        handleToggleMark();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  });
+
   const isTimed = session.config.durationSeconds > 0;
   const isLowTime = isTimed && session.remainingSeconds <= 300;
   const isPractice = session.config.examMode === 'practice';
@@ -292,7 +389,7 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
       </div>
 
       {/* Grid of Question Numbers */}
-      <div className="flex-1 overflow-y-auto p-4">
+      <div className="flex-1 min-h-0 overflow-y-auto p-4">
         <div className="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2">
           {session.items.map((item, idx) => {
             const st = getPaletteStatus(item);
@@ -343,18 +440,20 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
 
   if (!currentItem || !currentQuestion) {
     return (
-      <div className="max-w-xl mx-auto p-6 text-center space-y-4">
-        <p className="text-base font-bold text-slate-900 dark:text-white">
-          Question data unavailable for this session.
-        </p>
-        <button
-          type="button"
-          onClick={() => onPauseAndExit(session)}
-          className="min-h-[44px] px-5 py-2.5 rounded-xl bg-[#0F294A] text-white text-sm font-semibold"
-        >
-          Return Home
-        </button>
-      </div>
+      <main className="app-scroll-main flex items-center justify-center p-6">
+        <div className="max-w-xl mx-auto text-center space-y-4">
+          <p className="text-base font-bold text-slate-900 dark:text-white">
+            Question data unavailable for this session.
+          </p>
+          <button
+            type="button"
+            onClick={() => onPauseAndExit(session)}
+            className="min-h-[44px] px-5 py-2.5 rounded-xl bg-[#0F294A] text-white text-sm font-semibold"
+          >
+            Return Home
+          </button>
+        </div>
+      </main>
     );
   }
 
@@ -363,9 +462,9 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
   const isBookmarked = bookmarkedUids.has(currentQuestion.uid);
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-[#09111E] overflow-x-hidden">
-      {/* Sticky Exam Top Bar */}
-      <header className="sticky top-0 z-30 bg-[#0F294A] dark:bg-[#0B192E] text-white border-b border-blue-900/60 dark:border-slate-800 pt-safe">
+    <>
+      {/* Non-shrinking Exam Top Bar */}
+      <header className="shrink-0 z-30 bg-[#0F294A] dark:bg-[#0B192E] text-white border-b border-blue-900/60 dark:border-slate-800 pt-safe">
         <div className="max-w-7xl mx-auto px-2 sm:px-4 py-2 flex items-center justify-between gap-1.5 sm:gap-2">
           <div className="flex-1 min-w-0">
             <div className="text-[11px] sm:text-xs text-orange-300 font-semibold truncate">
@@ -432,6 +531,17 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
               <span className="hidden sm:inline">Save & Exit</span>
             </button>
 
+            {/* Full-Screen CBT Toggle */}
+            <button
+              type="button"
+              onClick={handleToggleFullscreen}
+              aria-label={isFullscreen ? 'Exit Fullscreen' : 'Enter Fullscreen'}
+              title={isFullscreen ? 'Exit Fullscreen (Esc)' : 'Full-Screen CBT Mode'}
+              className="hidden sm:flex min-h-[38px] min-w-[38px] rounded-lg bg-white/10 hover:bg-white/15 items-center justify-center"
+            >
+              {isFullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
+            </button>
+
             {/* Submit button */}
             <button
               type="button"
@@ -444,12 +554,13 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
         </div>
       </header>
 
-      {/* Main Split Stage: Question Area + Desktop Palette */}
-      <div className="flex-1 max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-5 px-3 sm:px-4 py-4 pb-24 lg:pb-6">
-        {/* Question & Options Stage */}
-        <main className="lg:col-span-8 xl:col-span-9 flex flex-col gap-4">
+      {/* Single Main Scroll Container: Question Area + Desktop Palette */}
+      <main ref={examScrollRef} className="app-scroll-main">
+        <div className="max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-5 px-3 sm:px-4 py-4 pb-8">
+          {/* Question & Options Stage */}
+          <section className="lg:col-span-8 xl:col-span-9 flex flex-col gap-4 min-w-0">
           <div className="rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-4 sm:p-6 space-y-5">
-            {/* Meta Line + Bookmark */}
+            {/* Meta Line + Report + Bookmark */}
             <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
               <span>
                 <strong className="text-[#0F294A] dark:text-blue-300">
@@ -460,13 +571,22 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
                   {currentQuestion.qid}
                 </span>
               </span>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 {currentItem.markedForReview && (
                   <span className="font-semibold text-purple-600 dark:text-purple-400 flex items-center gap-1">
                     <Bookmark className="w-3.5 h-3.5 fill-current" />
                     <span>Marked for Review</span>
                   </span>
                 )}
+                <button
+                  type="button"
+                  onClick={() => setReportingOpen(true)}
+                  aria-label="Report Question Error"
+                  className="min-h-[34px] px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-red-400 hover:text-red-600 dark:hover:text-red-400 text-xs font-semibold inline-flex items-center gap-1 transition-colors"
+                >
+                  <AlertTriangle className="w-3.5 h-3.5" />
+                  <span className="hidden sm:inline">Report Error</span>
+                </button>
                 <button
                   type="button"
                   onClick={() =>
@@ -678,18 +798,19 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
               )}
             </div>
           </div>
-        </main>
+          </section>
 
-        {/* Desktop Sidebar Question Palette */}
-        <aside className="hidden lg:block lg:col-span-4 xl:col-span-3">
-          <div className="sticky top-[74px] max-h-[calc(100vh-92px)] rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col">
-            {palettePanel}
-          </div>
-        </aside>
-      </div>
+          {/* Desktop Sidebar Question Palette */}
+          <aside className="hidden lg:block lg:col-span-4 xl:col-span-3 min-w-0">
+            <div className="lg:sticky lg:top-4 max-h-[calc(100dvh-100px)] rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col">
+              {palettePanel}
+            </div>
+          </aside>
+        </div>
+      </main>
 
-      {/* Mobile Sticky Bottom Exam Controls */}
-      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-white/95 dark:bg-[#0B192E]/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 sm:px-3 py-2 pb-safe">
+      {/* Mobile Non-shrinking Bottom Exam Controls */}
+      <div className="lg:hidden shrink-0 z-30 bg-white/95 dark:bg-[#0B192E]/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 sm:px-3 py-2 pb-safe">
         <div className="flex items-center justify-between gap-1.5">
           <button
             type="button"
@@ -839,6 +960,16 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
           onClose={() => setZoomedImage(null)}
         />
       )}
-    </div>
+
+      {/* Report Question Error Modal */}
+      {reportingOpen && currentQuestion && (
+        <ReportErrorModal
+          question={currentQuestion}
+          bankVersion={settings.bankVersion}
+          onClose={() => setReportingOpen(false)}
+          onNotify={onNotify}
+        />
+      )}
+    </>
   );
 };

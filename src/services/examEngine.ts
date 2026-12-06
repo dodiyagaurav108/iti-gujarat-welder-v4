@@ -5,6 +5,7 @@ import type {
   ExamResult,
   ExamSession,
   MockPatternConfig,
+  QidRangeSpec,
   Question,
   SubjectCode,
   SubjectPerformance,
@@ -28,6 +29,39 @@ export function isQuestionEligibleForExam(q: Question): boolean {
     }
   }
   return true;
+}
+
+export function parseNumericQid(qid: string): number | null {
+  const trimmed = String(qid || '').trim();
+  if (!/^\d+$/.test(trimmed)) return null;
+  const num = Number(trimmed);
+  return Number.isSafeInteger(num) && num > 0 ? num : null;
+}
+
+export function sortQuestionsByNumericQid(questions: Question[]): Question[] {
+  return [...questions].sort((a, b) => {
+    const na = parseNumericQid(a.qid);
+    const nb = parseNumericQid(b.qid);
+    if (na !== null && nb !== null && na !== nb) {
+      return na - nb;
+    }
+    return a.qid.localeCompare(b.qid, undefined, { numeric: true, sensitivity: 'base' });
+  });
+}
+
+export function filterQuestionsByQidRange(
+  questions: Question[],
+  range: QidRangeSpec
+): Question[] {
+  if (!Number.isInteger(range.from) || !Number.isInteger(range.to)) return [];
+  if (range.from <= 0 || range.to <= 0 || range.from > range.to) return [];
+
+  const matched = questions.filter((q) => {
+    const num = parseNumericQid(q.qid);
+    return num !== null && num >= range.from && num <= range.to;
+  });
+
+  return sortQuestionsByNumericQid(matched);
 }
 
 export type PaletteStatus = 'answered' | 'visited_unanswered' | 'marked' | 'not_visited';
@@ -91,11 +125,20 @@ export function buildExamItems(
     for (const q of eligiblePool) {
       if (!uniqueMap.has(q.uid)) uniqueMap.set(q.uid, q);
     }
-    const uniquePool = Array.from(uniqueMap.values());
-    const ordered =
-      config.order === 'random' ? shuffleArray(uniquePool) : sortQuestionsByOriginalQid(uniquePool);
-    const limit = config.questionCount > 0 ? Math.min(config.questionCount, ordered.length) : ordered.length;
-    selected = ordered.slice(0, limit);
+    let uniquePool = Array.from(uniqueMap.values());
+
+    if (config.qidRange) {
+      // Custom QID Range: inclusive endpoints, skips unavailable QIDs, strictly ascending QID order
+      uniquePool = filterQuestionsByQidRange(uniquePool, config.qidRange);
+      const limit =
+        config.questionCount > 0 ? Math.min(config.questionCount, uniquePool.length) : uniquePool.length;
+      selected = uniquePool.slice(0, limit);
+    } else {
+      const ordered =
+        config.order === 'random' ? shuffleArray(uniquePool) : sortQuestionsByOriginalQid(uniquePool);
+      const limit = config.questionCount > 0 ? Math.min(config.questionCount, ordered.length) : ordered.length;
+      selected = ordered.slice(0, limit);
+    }
   }
 
   return selected.map((q, idx) => ({
@@ -139,6 +182,7 @@ export function evaluateExamSession(
   result: ExamResult;
   wrongItems: Array<{ uid: string; subject: SubjectCode; qid: string }>;
   correctUids: string[];
+  attemptedUids: string[];
 } {
   const marksPerCorrect = session.config.marksPerCorrect || 2;
   let attempted = 0;
@@ -147,6 +191,7 @@ export function evaluateExamSession(
 
   const wrongItems: Array<{ uid: string; subject: SubjectCode; qid: string }> = [];
   const correctUids: string[] = [];
+  const attemptedUids: string[] = [];
 
   const subjBuckets: Record<
     SubjectCode,
@@ -166,6 +211,7 @@ export function evaluateExamSession(
     if (item.selectedOriginalIndex !== null) {
       attempted += 1;
       bucket.attempted += 1;
+      attemptedUids.push(item.uid);
       if (q && item.selectedOriginalIndex === q.correctOptionIndex) {
         correct += 1;
         bucket.correct += 1;
@@ -205,6 +251,7 @@ export function evaluateExamSession(
 
   const result: ExamResult = {
     id: `res_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+    sessionId: session.id,
     title: session.config.title,
     type: session.config.type,
     examMode: session.config.examMode,
@@ -220,11 +267,12 @@ export function evaluateExamSession(
     obtainedMarks,
     totalMarks,
     percentage,
+    ...(session.config.qidRange ? { qidRange: session.config.qidRange } : {}),
     subjectPerformance,
     items: session.items,
   };
 
-  return { result, wrongItems, correctUids };
+  return { result, wrongItems, correctUids, attemptedUids };
 }
 
 export function formatTimeHMS(totalSeconds: number): string {

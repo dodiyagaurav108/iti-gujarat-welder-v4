@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, ClipboardCheck, Home, Settings } from 'lucide-react';
+import { Award, BarChart3, BookOpen, Home, Search } from 'lucide-react';
 import type { AppScreen } from '@/src/types/cbt';
 
 interface BottomNavProps {
@@ -9,23 +9,24 @@ interface BottomNavProps {
 
 export const BottomNav: React.FC<BottomNavProps> = ({ screen, onNavigate }) => {
   const tabs: Array<{
-    key: 'home' | 'mock' | 'history' | 'settings';
+    key: 'home' | 'read' | 'search' | 'progress' | 'history';
     label: string;
     icon: React.ComponentType<{ className?: string }>;
     target: AppScreen;
   }> = [
     { key: 'home', label: 'Home', icon: Home, target: { name: 'home' } },
-    { key: 'mock', label: 'Mock Test', icon: ClipboardCheck, target: { name: 'mock' } },
+    { key: 'read', label: 'Read', icon: BookOpen, target: { name: 'read' } },
+    { key: 'search', label: 'Search', icon: Search, target: { name: 'search' } },
+    { key: 'progress', label: 'Progress', icon: BarChart3, target: { name: 'progress' } },
     { key: 'history', label: 'Results', icon: Award, target: { name: 'history' } },
-    { key: 'settings', label: 'Settings', icon: Settings, target: { name: 'settings' } },
   ];
 
   return (
     <nav
       aria-label="Mobile Navigation"
-      className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white/95 dark:bg-[#0B192E]/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 pb-safe"
+      className="no-print md:hidden shrink-0 z-30 bg-white/95 dark:bg-[#0B192E]/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 pb-safe"
     >
-      <div className="grid grid-cols-4 h-[58px]">
+      <div className="grid grid-cols-5 h-[58px]">
         {tabs.map((tab) => {
           const Icon = tab.icon;
           const active = screen.name === tab.key;

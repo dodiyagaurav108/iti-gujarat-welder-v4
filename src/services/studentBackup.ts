@@ -3,7 +3,9 @@ import { BUNDLED_BANK_MANIFEST } from '@/src/data/questionBank';
 import {
   getAllExamSessions,
   getBookmarkedQuestions,
+  getDailyStudyState,
   getExamResults,
+  getReadingProgress,
   getSettings,
   getWrongPracticeStats,
   getWrongQuestions,
@@ -12,8 +14,10 @@ import {
 import type {
   AppSettings,
   BookmarkRecord,
+  DailyStudyState,
   ExamResult,
   ExamSession,
+  ReadingProgressState,
   StudentBackupRestoreSummary,
   StudentDataBackup,
   SubjectCode,
@@ -29,15 +33,25 @@ function isValidSubject(s: unknown): s is SubjectCode {
 }
 
 export async function createStudentBackupPayload(): Promise<StudentDataBackup> {
-  const [settings, results, wrongBank, bookmarks, sessions, wrongPracticeStats] =
-    await Promise.all([
-      getSettings(),
-      getExamResults(),
-      getWrongQuestions(),
-      getBookmarkedQuestions(),
-      getAllExamSessions(),
-      getWrongPracticeStats(),
-    ]);
+  const [
+    settings,
+    results,
+    wrongBank,
+    bookmarks,
+    sessions,
+    wrongPracticeStats,
+    readingProgress,
+    dailyStudy,
+  ] = await Promise.all([
+    getSettings(),
+    getExamResults(),
+    getWrongQuestions(),
+    getBookmarkedQuestions(),
+    getAllExamSessions(),
+    getWrongPracticeStats(),
+    getReadingProgress(),
+    getDailyStudyState(),
+  ]);
 
   return {
     format: BACKUP_FORMAT,
@@ -53,6 +67,8 @@ export async function createStudentBackupPayload(): Promise<StudentDataBackup> {
       bookmarks,
       sessions,
       wrongPracticeStats,
+      readingProgress,
+      dailyStudy,
     },
   };
 }
@@ -136,6 +152,16 @@ export function parseAndValidateStudentBackup(rawText: string): StudentDataBacku
       ? (data.wrongPracticeStats as WrongPracticeStats)
       : undefined;
 
+  const readingProgress =
+    data.readingProgress && typeof data.readingProgress === 'object'
+      ? (data.readingProgress as ReadingProgressState)
+      : undefined;
+
+  const dailyStudy =
+    data.dailyStudy && typeof data.dailyStudy === 'object'
+      ? (data.dailyStudy as DailyStudyState)
+      : undefined;
+
   return {
     format: BACKUP_FORMAT,
     schemaVersion: 1,
@@ -150,6 +176,8 @@ export function parseAndValidateStudentBackup(rawText: string): StudentDataBacku
       bookmarks,
       sessions,
       wrongPracticeStats: wrongPracticeStats as WrongPracticeStats,
+      ...(readingProgress ? { readingProgress } : {}),
+      ...(dailyStudy ? { dailyStudy } : {}),
     },
   };
 }
@@ -166,6 +194,8 @@ export async function restoreStudentBackupFromText(
     sessions: backup.data.sessions,
     settings: backup.data.settings,
     wrongPracticeStats: backup.data.wrongPracticeStats,
+    readingProgress: backup.data.readingProgress,
+    dailyStudy: backup.data.dailyStudy,
   });
 
   return {

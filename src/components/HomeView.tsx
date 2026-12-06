@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import {
   Award,
+  BarChart3,
   BookOpen,
   Calculator,
   CalendarCheck,
@@ -12,16 +13,22 @@ import {
   History,
   Play,
   RotateCcw,
+  Search,
   Settings,
   SlidersHorizontal,
   Star,
+  Target,
   Trash2,
 } from 'lucide-react';
+import { getLocalDateKey } from '@/src/services/db';
+import type { PreparationAnalytics } from '@/src/services/progressAnalytics';
 import type {
   AppScreen,
   AppSettings,
+  DailyStudyState,
   ExamSession,
   LanguageMode,
+  ReadingPosition,
   SubjectCode,
 } from '@/src/types/cbt';
 import { SUBJECT_META } from '@/src/types/cbt';
@@ -33,6 +40,9 @@ interface HomeViewProps {
   bookmarksCount: number;
   resultsCount: number;
   activeSession: ExamSession | null;
+  dailyStudyState: DailyStudyState;
+  analytics: PreparationAnalytics;
+  lastReadPosition: ReadingPosition | null;
   settings: AppSettings;
   onChangeLanguage: (lang: LanguageMode) => void;
   onNavigate: (screen: AppScreen) => void;
@@ -47,6 +57,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
   bookmarksCount,
   resultsCount,
   activeSession,
+  dailyStudyState,
+  analytics,
+  lastReadPosition,
   settings,
   onChangeLanguage,
   onNavigate,
@@ -60,6 +73,19 @@ export const HomeView: React.FC<HomeViewProps> = ({
     mockPattern.counts.ED +
     mockPattern.counts.ES;
   const mockTotalMarks = mockTotalQ * mockPattern.marksPerCorrect;
+
+  const todayKey = getLocalDateKey();
+  const todayLog = dailyStudyState.logsByDate?.[todayKey];
+  const todayUniqueCount = useMemo(() => {
+    const combined = new Set<string>([
+      ...(todayLog?.attemptedUids || []),
+      ...(todayLog?.readUids || []),
+    ]);
+    return combined.size;
+  }, [todayLog]);
+  const targetCount = Math.max(1, dailyStudyState.targetCount || 20);
+  const dailyPct = Math.min(100, Math.round((todayUniqueCount / targetCount) * 100));
+  const dailyDone = todayUniqueCount >= targetCount;
 
   const subjectCards: Array<{
     code: SubjectCode;
@@ -159,6 +185,117 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </section>
       )}
 
+      {/* Daily Study Target + Quick Read/Search/Progress Bar */}
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        {/* Read Mode Dedicated Entry */}
+        <button
+          type="button"
+          onClick={() => onNavigate({ name: 'read' })}
+          className="lg:col-span-5 text-left rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-5 hover:border-emerald-500 dark:hover:border-emerald-500 transition-colors flex flex-col justify-between gap-3 group"
+        >
+          <div className="flex items-start justify-between gap-3">
+            <div className="space-y-1">
+              <div className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+                Answer Book · Instant Highlight · No Timer
+              </div>
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
+                Read Mode
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-gujarati">
+                સાચા જવાબ (લીલા રંગમાં), ચિત્રો અને QID રેન્જ સાથે પ્રશ્નો વાંચો
+              </p>
+            </div>
+            <div className="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+              <BookOpen className="w-5 h-5" />
+            </div>
+          </div>
+          <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-slate-100 dark:border-slate-800 text-xs sm:text-sm">
+            <span className="font-mono-nums text-slate-600 dark:text-slate-300">
+              {lastReadPosition
+                ? `Continue: ${lastReadPosition.subject} QID ${lastReadPosition.qid}`
+                : `${analytics.totalUniqueRead}/${counts.total} Read`}
+            </span>
+            <span className="inline-flex items-center gap-1 font-semibold text-emerald-600 dark:text-emerald-400 whitespace-nowrap">
+              <span>{lastReadPosition ? 'Continue Reading' : 'Start Reading'}</span>
+              <ChevronRight className="w-4 h-4" />
+            </span>
+          </div>
+        </button>
+
+        {/* Daily Study Target Progress */}
+        <button
+          type="button"
+          onClick={() => onNavigate({ name: 'daily' })}
+          className="lg:col-span-4 text-left rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-5 hover:border-orange-500 transition-colors flex flex-col justify-between gap-3"
+        >
+          <div className="flex items-start justify-between gap-3">
+            <div className="space-y-1">
+              <div className="text-xs font-semibold text-orange-600 dark:text-orange-400">
+                Daily Study Target
+              </div>
+              <div className="text-lg font-bold font-mono-nums text-slate-900 dark:text-white">
+                {todayUniqueCount} / {targetCount} Qs Today
+              </div>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                {dailyDone ? 'Today target completed!' : `${Math.max(0, targetCount - todayUniqueCount)} questions left today`}
+              </p>
+            </div>
+            <div className="w-11 h-11 rounded-xl bg-orange-50 dark:bg-orange-950/50 text-orange-600 dark:text-orange-400 flex items-center justify-center shrink-0">
+              <Target className="w-5 h-5" />
+            </div>
+          </div>
+          <div className="space-y-1.5">
+            <div className="h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+              <div
+                className={`h-full rounded-full transition-all ${dailyDone ? 'bg-emerald-600' : 'bg-orange-600'}`}
+                style={{ width: `${dailyPct}%` }}
+              />
+            </div>
+            <div className="flex items-center justify-between text-xs font-mono-nums text-slate-500 dark:text-slate-400">
+              <span>{dailyPct}% Daily Goal</span>
+              <span className="font-sans font-semibold text-orange-600 dark:text-orange-400 inline-flex items-center gap-0.5">
+                Practice <ChevronRight className="w-3.5 h-3.5" />
+              </span>
+            </div>
+          </div>
+        </button>
+
+        {/* Search + Preparation Progress Quick Cards */}
+        <div className="lg:col-span-3 grid grid-cols-2 lg:grid-cols-1 gap-3">
+          <button
+            type="button"
+            onClick={() => onNavigate({ name: 'search' })}
+            className="text-left rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-4 hover:border-[#0F294A] dark:hover:border-blue-500 transition-colors flex items-center justify-between gap-2"
+          >
+            <div className="min-w-0">
+              <div className="text-sm font-bold text-slate-900 dark:text-white truncate">
+                Search QID / Text
+              </div>
+              <div className="text-xs text-slate-500 dark:text-slate-400 truncate">
+                Offline bilingual search
+              </div>
+            </div>
+            <Search className="w-5 h-5 text-[#0F294A] dark:text-blue-300 shrink-0" />
+          </button>
+
+          <button
+            type="button"
+            onClick={() => onNavigate({ name: 'progress' })}
+            className="text-left rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-4 hover:border-orange-500 transition-colors flex items-center justify-between gap-2"
+          >
+            <div className="min-w-0">
+              <div className="text-sm font-bold text-slate-900 dark:text-white truncate">
+                Progress Dashboard
+              </div>
+              <div className="text-xs font-mono-nums text-emerald-600 dark:text-emerald-400 font-semibold truncate">
+                {analytics.overallPreparationPercentage}% Mastered · {analytics.totalUniqueRead} Read
+              </div>
+            </div>
+            <BarChart3 className="w-5 h-5 text-orange-600 dark:text-orange-400 shrink-0" />
+          </button>
+        </div>
+      </section>
+
       {/* Primary Featured Exam Modes: Full CBT Mock Test & Custom Exam */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-4">
         {/* 5. Full CBT Mock Test */}
@@ -195,7 +332,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
         </button>
 
-        {/* 6. Custom Exam */}
+        {/* 6. Custom Exam & QID Range */}
         <button
           type="button"
           onClick={() => onNavigate({ name: 'custom' })}
@@ -204,13 +341,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="flex items-start justify-between gap-4">
             <div className="space-y-1.5">
               <div className="text-xs font-semibold text-[#0F294A] dark:text-blue-400">
-                Flexible Practice & Exam Builder
+                Custom Exam & Custom QID Range
               </div>
               <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-                Custom Exam
+                Custom Exam / QID Range
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 font-gujarati">
-                તમારી પસંદગી મુજબ વિષય, પ્રશ્નો અને સમય નક્કી કરો
+                વિષય, QID રેન્જ (જેમ કે 1–20, 480–500), Read, Practice અને Exam પસંદ કરો
               </p>
             </div>
             <div className="w-12 h-12 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-[#0F294A] dark:text-blue-300 flex items-center justify-center shrink-0">
@@ -220,7 +357,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
           <div className="flex items-center justify-between gap-3 pt-3 border-t border-slate-100 dark:border-slate-800">
             <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-              Multi-Subject · Random/QID · Timer · Mode
+              From–To QID · Read / Practice / Exam
             </div>
             <span className="inline-flex items-center gap-1 text-sm font-semibold text-[#0F294A] dark:text-blue-400 whitespace-nowrap">
               <span>Configure</span>
@@ -281,7 +418,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
       </section>
 
-      {/* Practice, Papers, Bookmarks, Results & Question Bank Management */}
+      {/* Practice, Papers, Bookmarks, Results & Tools */}
       <section className="space-y-3">
         <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
           Daily Practice, Revision & Local Tools
@@ -297,17 +434,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="flex items-start justify-between gap-3">
               <div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                  Daily Practice
+                  Daily Practice & Target
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 font-gujarati mt-0.5">
-                  દરરોજ 10, 20, 30 કે કસ્ટમ પ્રશ્નોનો મહાવરો
+                  દરરોજ 10, 20, 30, 50 કે કસ્ટમ પ્રશ્નોનો લક્ષ્ય અને મહાવરો
                 </p>
               </div>
               <CalendarCheck className="w-5 h-5 text-orange-600 dark:text-orange-400 shrink-0" />
             </div>
             <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800 text-sm">
               <span className="font-mono-nums font-medium text-slate-700 dark:text-slate-300">
-                10 · 20 · 30 · Custom Qs
+                Today: {todayUniqueCount}/{targetCount} Qs
               </span>
               <ChevronRight className="w-4 h-4 text-slate-400" />
             </div>
@@ -338,7 +475,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
           </button>
 
-          {/* 7. Previous Year Papers */}
+          {/* Previous Year Papers */}
           <button
             type="button"
             onClick={() => onNavigate({ name: 'papers' })}
@@ -363,7 +500,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
           </button>
 
-          {/* 8. Wrong Answer Practice */}
+          {/* Wrong Answer Practice */}
           <button
             type="button"
             onClick={() => onNavigate({ name: 'wrong' })}
@@ -388,7 +525,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
           </button>
 
-          {/* 9. My Exam Results */}
+          {/* My Exam Results */}
           <button
             type="button"
             onClick={() => onNavigate({ name: 'history' })}
@@ -397,10 +534,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="flex items-start justify-between gap-3">
               <div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                  My Exam Results
+                  My Exam Results & PDF
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 font-gujarati mt-0.5">
-                  મારા પરીક્ષા પરિણામો
+                  પરીક્ષા પરિણામો, WhatsApp શેર અને PDF
                 </p>
               </div>
               <Award className="w-5 h-5 text-[#0F294A] dark:text-blue-300 shrink-0" />
@@ -413,7 +550,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
           </button>
 
-          {/* 10. Settings */}
+          {/* Settings */}
           <button
             type="button"
             onClick={() => onNavigate({ name: 'settings' })}
@@ -425,7 +562,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   Settings
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 font-gujarati mt-0.5">
-                  સેટિંગ્સ અને પ્રશ્ન બેંક વ્યવસ્થાપન
+                  સેટિંગ્સ, વિદ્યાર્થી પ્રોફાઇલ, વર્ઝન અને બેકઅપ
                 </p>
               </div>
               <Settings className="w-5 h-5 text-[#0F294A] dark:text-blue-300 shrink-0" />
