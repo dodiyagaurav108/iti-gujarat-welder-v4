@@ -571,42 +571,42 @@ export default function App() {
             onNavigate={handleNavigate}
           />
 
-          <main ref={mainScrollRef} className="app-scroll-main">
-            {screen.name === 'home' && (
-              <HomeView
-                counts={counts}
-                papersCount={papers.length}
-                wrongCount={wrongRecords.length}
-                bookmarksCount={bookmarks.length}
-                resultsCount={results.length}
-                activeSession={activeSession}
-                dailyStudyState={dailyStudyState}
-                analytics={analytics}
-                lastReadPosition={readingProgress.lastPosition}
-                settings={settings}
-                onChangeLanguage={handleChangeLanguage}
-                onNavigate={handleNavigate}
-                onResumeSession={handleResumeSession}
-                onDiscardSession={handleDiscardSession}
-              />
-            )}
-
-            {screen.name === 'read' && (
-              <ReadModeView
-                key={JSON.stringify(screen.launch || 'default')}
-                allQuestions={allQuestions}
-                launch={screen.launch}
-                lastPosition={readingProgress.lastPosition}
-                readUidSet={readUidSet}
-                bookmarkedUids={bookmarkedUids}
-                settings={settings}
-                onMarkQuestionRead={handleMarkQuestionRead}
-                onToggleBookmark={handleToggleBookmark}
-                onNavigate={handleNavigate}
-                onNotify={showToast}
-                onScrollToTop={scrollMainToTop}
-              />
-            )}
+          {screen.name === 'read' ? (
+            <ReadModeView
+              key={JSON.stringify(screen.launch || 'default')}
+              allQuestions={allQuestions}
+              launch={screen.launch}
+              lastPosition={readingProgress.lastPosition}
+              readUidSet={readUidSet}
+              bookmarkedUids={bookmarkedUids}
+              settings={settings}
+              mainScrollRef={mainScrollRef}
+              onMarkQuestionRead={handleMarkQuestionRead}
+              onToggleBookmark={handleToggleBookmark}
+              onNavigate={handleNavigate}
+              onNotify={showToast}
+              onScrollToTop={scrollMainToTop}
+            />
+          ) : (
+            <main ref={mainScrollRef} className="app-scroll-main">
+              {screen.name === 'home' && (
+                <HomeView
+                  counts={counts}
+                  papersCount={papers.length}
+                  wrongCount={wrongRecords.length}
+                  bookmarksCount={bookmarks.length}
+                  resultsCount={results.length}
+                  activeSession={activeSession}
+                  dailyStudyState={dailyStudyState}
+                  analytics={analytics}
+                  lastReadPosition={readingProgress.lastPosition}
+                  settings={settings}
+                  onChangeLanguage={handleChangeLanguage}
+                  onNavigate={handleNavigate}
+                  onResumeSession={handleResumeSession}
+                  onDiscardSession={handleDiscardSession}
+                />
+              )}
 
             {screen.name === 'search' && (
               <SearchView
@@ -764,6 +764,7 @@ export default function App() {
               />
             )}
           </main>
+          )}
 
           {!isReviewScreen && (
             <BottomNav screen={screen} onNavigate={handleNavigate} />

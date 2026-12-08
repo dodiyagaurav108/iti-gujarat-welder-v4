@@ -475,39 +475,30 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
 
   return (
     <>
-      {/* Non-shrinking Exam Top Bar */}
+      {/* Non-shrinking Compact Distraction-Free Exam Top Bar */}
       <header className="shrink-0 z-30 bg-[#0F294A] dark:bg-[#0B192E] text-white border-b border-blue-900/60 dark:border-slate-800 pt-safe">
-        <div className="max-w-7xl mx-auto px-2 sm:px-4 py-2 flex items-center justify-between gap-1.5 sm:gap-2">
-          <div className="flex-1 min-w-0">
-            <div className="text-[11px] sm:text-xs text-orange-300 font-semibold truncate">
-              {subjectMeta.shortName} ({currentQuestion.subject}) · QID: {currentQuestion.qid}
-            </div>
-            <div className="text-xs sm:text-base font-bold font-mono-nums truncate">
+        <div className="max-w-7xl mx-auto px-2.5 sm:px-4 py-1.5 min-h-[46px] flex items-center justify-between gap-1.5 sm:gap-2">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="font-mono-nums text-xs sm:text-sm font-bold whitespace-nowrap">
               Q {session.currentIndex + 1}/{session.items.length}
-              <span className="ml-1.5 text-[11px] sm:text-xs font-sans font-normal text-blue-200">
-                {isPractice ? 'Practice' : 'Exam'}
-              </span>
-            </div>
+            </span>
+            <span className="font-mono-nums text-[11px] sm:text-xs font-semibold text-emerald-300 bg-blue-950/70 px-2 py-0.5 rounded whitespace-nowrap">
+              Ans {paletteCounts.totalAttempted}/{session.items.length}
+            </span>
+            <span className="hidden sm:inline text-xs text-blue-200 whitespace-nowrap">
+              {isPractice ? 'Practice' : 'Exam'}
+            </span>
           </div>
 
-          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
-            {/* Quick Language Toggle */}
-            <button
-              type="button"
-              onClick={handleToggleLanguage}
-              className="min-h-[36px] sm:min-h-[38px] px-1.5 sm:px-2.5 rounded-lg bg-white/10 hover:bg-white/15 text-[11px] sm:text-xs font-semibold whitespace-nowrap"
-              title="Switch Question Language"
-            >
-              {languageMode === 'both' ? 'GU+EN' : languageMode === 'gu' ? 'GU' : 'EN'}
-            </button>
-
+          <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
             {/* Timer */}
             <div
-              className={`min-h-[36px] sm:min-h-[38px] px-2 sm:px-3 rounded-lg font-mono-nums text-[11px] sm:text-sm font-bold flex items-center gap-1 ${
+              className={`min-h-[34px] sm:min-h-[36px] px-2 sm:px-2.5 rounded-lg font-mono-nums text-[11px] sm:text-xs font-bold flex items-center gap-1 ${
                 isLowTime
                   ? 'bg-red-600 text-white'
                   : 'bg-blue-950/80 text-white border border-blue-800/70'
               }`}
+              title={isTimed ? 'Remaining Time' : 'Elapsed Time'}
             >
               <Clock className="w-3.5 h-3.5 shrink-0" />
               <span>
@@ -517,15 +508,26 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
               </span>
             </div>
 
+            {/* Quick Language Toggle */}
+            <button
+              type="button"
+              onClick={handleToggleLanguage}
+              className="min-h-[34px] sm:min-h-[36px] px-2 rounded-lg bg-white/10 hover:bg-white/15 text-[11px] font-semibold whitespace-nowrap"
+              title="Switch Question Language"
+              aria-label="Switch Question Language"
+            >
+              {languageMode === 'both' ? 'GU+EN' : languageMode === 'gu' ? 'GU' : 'EN'}
+            </button>
+
             {/* Mobile Palette Trigger */}
             <button
               type="button"
               onClick={() => setPaletteOpen(true)}
               aria-label="Open Question Palette"
-              className="lg:hidden min-h-[36px] min-w-[36px] sm:min-h-[38px] px-2 sm:px-2.5 rounded-lg bg-white/10 hover:bg-white/15 text-xs font-semibold flex items-center justify-center gap-1"
+              title="Question Palette"
+              className="lg:hidden min-h-[34px] min-w-[34px] px-2 rounded-lg bg-white/10 hover:bg-white/15 text-xs font-semibold flex items-center justify-center gap-1"
             >
               <Grid3X3 className="w-4 h-4" />
-              <span className="hidden sm:inline">Palette</span>
             </button>
 
             {/* Save & Pause Exit */}
@@ -536,11 +538,11 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
                 onPauseAndExit(session);
               }}
               aria-label="Save and Pause Exam"
-              className="min-h-[36px] min-w-[36px] sm:min-h-[38px] px-2 sm:px-2.5 rounded-lg bg-white/10 hover:bg-white/15 text-xs font-semibold flex items-center justify-center gap-1"
-              title="Save progress and resume later"
+              className="min-h-[34px] min-w-[34px] px-2 rounded-lg bg-white/10 hover:bg-white/15 text-xs font-semibold flex items-center justify-center gap-1"
+              title="Save progress and pause"
             >
-              <Pause className="w-4 h-4" />
-              <span className="hidden sm:inline">Save & Exit</span>
+              <Pause className="w-3.5 h-3.5" />
+              <span className="hidden md:inline">Pause</span>
             </button>
 
             {/* Full-Screen CBT Toggle */}
@@ -549,7 +551,7 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
               onClick={handleToggleFullscreen}
               aria-label={isFullscreen ? 'Exit Fullscreen' : 'Enter Fullscreen'}
               title={isFullscreen ? 'Exit Fullscreen (Esc)' : 'Full-Screen CBT Mode'}
-              className="hidden sm:flex min-h-[38px] min-w-[38px] rounded-lg bg-white/10 hover:bg-white/15 items-center justify-center"
+              className="hidden sm:flex min-h-[36px] min-w-[36px] rounded-lg bg-white/10 hover:bg-white/15 items-center justify-center"
             >
               {isFullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
             </button>
@@ -558,7 +560,7 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
             <button
               type="button"
               onClick={() => setSubmitConfirmOpen(true)}
-              className="min-h-[36px] sm:min-h-[38px] px-2.5 sm:px-3 rounded-lg bg-orange-600 hover:bg-orange-500 text-xs font-bold whitespace-nowrap"
+              className="min-h-[34px] sm:min-h-[36px] px-2.5 sm:px-3 rounded-lg bg-orange-600 hover:bg-orange-500 text-xs font-bold whitespace-nowrap"
             >
               Submit
             </button>
@@ -568,37 +570,31 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
 
       {/* Single Main Scroll Container: Question Area + Desktop Palette */}
       <main ref={examScrollRef} className="app-scroll-main">
-        <div className="max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-5 px-3 sm:px-4 py-4 pb-8">
+        <div className="max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-4 px-2.5 sm:px-4 py-2.5 sm:py-4 pb-6">
           {/* Question & Options Stage */}
-          <section className="lg:col-span-8 xl:col-span-9 flex flex-col gap-4 min-w-0">
-          <div className="rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-4 sm:p-6 space-y-5">
-            {/* Meta Line + Report + Bookmark */}
-            <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
-              <span>
+          <section className="lg:col-span-8 xl:col-span-9 flex flex-col gap-3 min-w-0">
+          <div className="rounded-2xl bg-white dark:bg-[#101B2D] border border-slate-200 dark:border-slate-800 p-3 sm:p-5 space-y-3.5">
+            {/* Compact Meta Line + Icon Actions */}
+            <div className="flex items-center justify-between gap-2 pb-2 border-b border-slate-100 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
+              <span className="min-w-0 truncate">
                 <strong className="text-[#0F294A] dark:text-blue-300">
-                  {subjectMeta.nameEn}
+                  {subjectMeta.shortName} ({currentQuestion.subject})
                 </strong>{' '}
-                · Original QID:{' '}
+                ·{' '}
                 <span className="font-mono-nums font-semibold text-slate-800 dark:text-slate-200">
-                  {currentQuestion.qid}
+                  QID {currentQuestion.qid}
                 </span>
               </span>
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex items-center gap-1.5 shrink-0">
                 {currentItem.markedForReview && (
-                  <span className="font-semibold text-purple-600 dark:text-purple-400 flex items-center gap-1">
+                  <span
+                    className="font-semibold text-purple-600 dark:text-purple-400 flex items-center gap-1 text-[11px]"
+                    title="Marked for Review"
+                  >
                     <Bookmark className="w-3.5 h-3.5 fill-current" />
-                    <span>Marked for Review</span>
+                    <span className="hidden sm:inline">Marked</span>
                   </span>
                 )}
-                <button
-                  type="button"
-                  onClick={() => setReportingOpen(true)}
-                  aria-label="Report Question Error"
-                  className="min-h-[34px] px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-red-400 hover:text-red-600 dark:hover:text-red-400 text-xs font-semibold inline-flex items-center gap-1 transition-colors"
-                >
-                  <AlertTriangle className="w-3.5 h-3.5" />
-                  <span className="hidden sm:inline">Report Error</span>
-                </button>
                 <button
                   type="button"
                   onClick={() =>
@@ -609,14 +605,23 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
                     })
                   }
                   aria-label={isBookmarked ? 'Remove Bookmark' : 'Bookmark Question'}
-                  className={`min-h-[34px] px-2.5 py-1 rounded-lg border text-xs font-semibold inline-flex items-center gap-1 transition-colors ${
+                  title={isBookmarked ? 'Remove Bookmark' : 'Bookmark Question'}
+                  className={`min-h-[32px] min-w-[32px] px-2 rounded-lg border inline-flex items-center justify-center transition-colors ${
                     isBookmarked
-                      ? 'bg-orange-50 dark:bg-orange-950/40 border-orange-500 text-orange-700 dark:text-orange-300'
+                      ? 'bg-orange-50 dark:bg-orange-950/40 border-orange-500 text-orange-600 dark:text-orange-300'
                       : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-orange-400'
                   }`}
                 >
                   <Star className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-current' : ''}`} />
-                  <span>{isBookmarked ? 'Bookmarked' : 'Bookmark'}</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setReportingOpen(true)}
+                  aria-label="Report Question Error"
+                  title="Report Question Error"
+                  className="min-h-[32px] min-w-[32px] px-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-red-400 hover:text-red-600 dark:hover:text-red-400 inline-flex items-center justify-center transition-colors"
+                >
+                  <AlertTriangle className="w-3.5 h-3.5" />
                 </button>
               </div>
             </div>
@@ -650,7 +655,7 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
             })()}
 
             {/* 4 Options */}
-            <div className="space-y-3 pt-2">
+            <div className="space-y-2.5 pt-1">
               {displayedOptions.map((entry, dispIdx) => {
                 const isSelected = currentItem.selectedOriginalIndex === entry.originalIndex;
                 const isCorrectOpt = entry.isCorrect;
@@ -690,10 +695,10 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
                         handleSelectOption(dispIdx);
                       }
                     }}
-                    className={`w-full min-h-[56px] p-3.5 sm:p-4 rounded-xl border text-left flex items-start gap-3.5 cursor-pointer transition-colors select-none focus-visible:outline-2 focus-visible:outline-orange-500 ${containerStyle}`}
+                    className={`w-full min-h-[50px] p-3 sm:p-3.5 rounded-xl border text-left flex items-start gap-3 cursor-pointer transition-colors select-none focus-visible:outline-2 focus-visible:outline-orange-500 ${containerStyle}`}
                   >
                     <span
-                      className={`w-8 h-8 rounded-lg border font-mono-nums text-sm font-bold flex items-center justify-center shrink-0 mt-0.5 ${badgeStyle}`}
+                      className={`w-7 h-7 sm:w-8 sm:h-8 rounded-lg border font-mono-nums text-xs sm:text-sm font-bold flex items-center justify-center shrink-0 mt-0.5 ${badgeStyle}`}
                     >
                       {OPTION_LETTERS[dispIdx]}
                     </span>
@@ -819,60 +824,51 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
       </main>
 
       {/* Mobile Non-shrinking Bottom Exam Controls */}
-      <div className="lg:hidden shrink-0 z-30 bg-white/95 dark:bg-[#0B192E]/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 sm:px-3 py-2 pb-safe">
+      <div className="lg:hidden shrink-0 z-30 bg-white/95 dark:bg-[#0B192E]/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2.5 py-1.5 pb-safe">
         <div className="flex items-center justify-between gap-1.5">
           <button
             type="button"
             disabled={session.currentIndex === 0}
             onClick={() => goToIndex(session.currentIndex - 1)}
             aria-label="Previous Question"
-            className="min-h-[44px] px-2.5 sm:px-3 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center gap-1 disabled:opacity-40"
+            className="min-h-[40px] px-3 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center gap-1 disabled:opacity-40"
           >
             <ChevronLeft className="w-4 h-4" />
-            <span>Prev</span>
+            <span>Previous</span>
           </button>
 
-          <button
-            type="button"
-            onClick={handleClearResponse}
-            disabled={currentItem.selectedOriginalIndex === null}
-            aria-label="Clear Response"
-            className="min-h-[44px] min-w-[44px] px-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center justify-center gap-1 disabled:opacity-40"
-          >
-            <Eraser className="w-4 h-4" />
-            <span className="hidden sm:inline">Clear</span>
-          </button>
+          <div className="flex items-center gap-1">
+            <button
+              type="button"
+              onClick={handleClearResponse}
+              disabled={currentItem.selectedOriginalIndex === null}
+              aria-label="Clear Response"
+              title="Clear Response"
+              className="min-h-[40px] min-w-[40px] px-2 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center justify-center gap-1 disabled:opacity-40"
+            >
+              <Eraser className="w-4 h-4" />
+            </button>
 
-          <button
-            type="button"
-            onClick={handleToggleMark}
-            aria-label="Mark for Review"
-            className={`min-h-[44px] min-w-[44px] px-2.5 rounded-xl border text-xs font-semibold flex items-center justify-center gap-1 ${
-              currentItem.markedForReview
-                ? 'bg-purple-600 text-white border-purple-600'
-                : 'border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200'
-            }`}
-          >
-            <Bookmark className="w-4 h-4" />
-            <span className="hidden sm:inline">Mark</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={handleSkip}
-            disabled={session.currentIndex >= session.items.length - 1}
-            aria-label="Skip Question"
-            className="min-h-[44px] min-w-[44px] px-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center justify-center gap-1 disabled:opacity-40"
-          >
-            <SkipForward className="w-4 h-4" />
-            <span className="hidden sm:inline">Skip</span>
-          </button>
+            <button
+              type="button"
+              onClick={handleToggleMark}
+              aria-label="Mark for Review"
+              title="Mark for Review"
+              className={`min-h-[40px] min-w-[40px] px-2 rounded-xl border text-xs font-semibold flex items-center justify-center gap-1 ${
+                currentItem.markedForReview
+                  ? 'bg-purple-600 text-white border-purple-600'
+                  : 'border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200'
+              }`}
+            >
+              <Bookmark className="w-4 h-4" />
+            </button>
+          </div>
 
           {session.currentIndex < session.items.length - 1 ? (
             <button
               type="button"
               onClick={() => goToIndex(session.currentIndex + 1)}
-              className="min-h-[44px] px-3 sm:px-4 rounded-xl bg-[#0F294A] dark:bg-orange-600 text-white text-xs font-bold flex items-center gap-1"
+              className="min-h-[40px] px-4 rounded-xl bg-[#0F294A] dark:bg-orange-600 text-white text-xs font-bold flex items-center gap-1"
             >
               <span>Next</span>
               <ChevronRight className="w-4 h-4" />
@@ -881,7 +877,7 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
             <button
               type="button"
               onClick={() => setSubmitConfirmOpen(true)}
-              className="min-h-[44px] px-3 sm:px-4 rounded-xl bg-orange-600 text-white text-xs font-bold flex items-center gap-1"
+              className="min-h-[40px] px-4 rounded-xl bg-orange-600 text-white text-xs font-bold flex items-center gap-1"
             >
               <Send className="w-3.5 h-3.5" />
               <span>Submit</span>
@@ -892,7 +888,15 @@ export const ExamScreen: React.FC<ExamScreenProps> = ({
 
       {/* Mobile Palette Slide-over Drawer */}
       {paletteOpen && (
-        <div className="lg:hidden fixed inset-0 z-50 bg-black/60 flex justify-end">
+        <div
+          className="lg:hidden fixed inset-0 z-50 bg-black/60 flex justify-end"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Question Palette"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setPaletteOpen(false);
+          }}
+        >
           <div className="w-full max-w-sm bg-white dark:bg-[#101B2D] h-full shadow-2xl">
             {palettePanel}
           </div>
