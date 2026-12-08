@@ -324,7 +324,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   gujaratiFontSize: 'large',
   englishFontSize: 'normal',
   mockPattern: DEFAULT_MOCK_PATTERN,
-  bankVersion: '2026.4.1',
+  bankVersion: '2026.4.2',
   studentProfile: DEFAULT_STUDENT_PROFILE,
   dailyTargetCount: 20,
 };

@@ -61,7 +61,7 @@ export default defineConfig(() => {
           cleanupOutdatedCaches: true,
         },
         devOptions: {
-          enabled: !disableHmr,
+          enabled: false,
           type: 'module',
         },
       }),

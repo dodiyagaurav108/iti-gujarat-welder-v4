@@ -8,7 +8,7 @@
     "options": [
       {
         "textEn": "Injury by hot flying particles",
-        "textGu": "ગરમ ઉડતી કણો દ્વાારા ઇજા"
+        "textGu": "ગરમ ઉડતી કણો દ્વારા ઇજા"
       },
       {
         "textEn": "Bleeding due to cut injury",
@@ -36,7 +36,7 @@
     "options": [
       {
         "textEn": "Hand screen",
-        "textGu": "હેન્ડ સ્ક્રીીન"
+        "textGu": "હેન્ડ સ્ક્રીન"
       },
       {
         "textEn": "Clamp",
@@ -88,7 +88,7 @@
     "subject": "TT",
     "qid": "4",
     "questionEn": "Which safety device is used to protect face from ultra-violet rays while welding?",
-    "questionGu": "વેલ્ડીંગ કરતી વખતે અલ્ટ્રાા-વાયોલેટ કિરણોથી ચહેરાને સુરક્ષિત કરવા માટે કયા સુરક્ષા ઉપકરણનો ઉપયોગ થાય છે?",
+    "questionGu": "વેલ્ડીંગ કરતી વખતે અલ્ટ્રા-વાયોલેટ કિરણોથી ચહેરાને સુરક્ષિત કરવા માટે કયા સુરક્ષા ઉપકરણનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Hand shield",
@@ -328,7 +328,7 @@
       },
       {
         "textEn": "Severe bleeding",
-        "textGu": "ગંભીર રક્તસ્ત્રાાવ"
+        "textGu": "ગંભીર રક્તસ્ત્રાવ"
       }
     ],
     "correctOptionIndex": 1,
@@ -340,7 +340,7 @@
     "subject": "TT",
     "qid": "13",
     "questionEn": "What action takes for severe bleeding?",
-    "questionGu": "ગંભીર રક્તસ્રાાવ માટે શું પગલાં લેવામાં આવે છે?",
+    "questionGu": "ગંભીર રક્તસ્રાવ માટે શું પગલાં લેવામાં આવે છે?",
     "options": [
       {
         "textEn": "Sleep and rest",
@@ -456,7 +456,7 @@
     "options": [
       {
         "textEn": "Atomic hydrogen welding",
-        "textGu": "એટોમિક હાઇડ્રોોજન વેલ્ડીંગ"
+        "textGu": "એટોમિક હાઇડ્રોજન વેલ્ડીંગ"
       },
       {
         "textEn": "Manual metal arc welding",
@@ -540,7 +540,7 @@
     "options": [
       {
         "textEn": "Severe bleeding",
-        "textGu": "ગંભીર રક્તસ્ત્રાાવ"
+        "textGu": "ગંભીર રક્તસ્ત્રાવ"
       },
       {
         "textEn": "Electric shock",
@@ -548,7 +548,7 @@
       },
       {
         "textEn": "Breathing",
-        "textGu": "શ્વાાસ"
+        "textGu": "શ્વાસ"
       },
       {
         "textEn": "Head injury",
@@ -576,7 +576,7 @@
       },
       {
         "textEn": "Electrode holder",
-        "textGu": "ઇલેક્ટ્રોોડ ધારક"
+        "textGu": "ઇલેક્ટ્રોડ ધારક"
       },
       {
         "textEn": "Earth clamp holder",
@@ -796,7 +796,7 @@
       },
       {
         "textEn": "Electro beam welding",
-        "textGu": "ઇલેક્ટ્રોો બીમ વેલ્ડીંગ"
+        "textGu": "ઇલેક્ટ્રો બીમ વેલ્ડીંગ"
       },
       {
         "textEn": "Seam welding",
@@ -804,7 +804,7 @@
       },
       {
         "textEn": "Electro slag welding",
-        "textGu": "ઇલેક્ટ્રોો સ્લેગ વેલ્ડીંગ"
+        "textGu": "ઇલેક્ટ્રો સ્લેગ વેલ્ડીંગ"
       }
     ],
     "correctOptionIndex": 3,
@@ -960,19 +960,19 @@
     "options": [
       {
         "textEn": "Speed control",
-        "textGu": "સ્પીડ કંટ્રોોલ"
+        "textGu": "સ્પીડ કંટ્રોલ"
       },
       {
         "textEn": "Vertical control",
-        "textGu": "વર્ટીકલ કંટ્રોોલ"
+        "textGu": "વર્ટીકલ કંટ્રોલ"
       },
       {
         "textEn": "Horizontal control",
-        "textGu": "હોરિજોંટલ કંટ્રોોલ"
+        "textGu": "હોરિજોંટલ કંટ્રોલ"
       },
       {
         "textEn": "Preheat control",
-        "textGu": "પ્રીહીટ કંટ્રોોલ"
+        "textGu": "પ્રીહીટ કંટ્રોલ"
       }
     ],
     "correctOptionIndex": 1,
@@ -988,11 +988,11 @@
     "options": [
       {
         "textEn": "Acetylene control valve",
-        "textGu": "એસીટીલીન કટ્રોોલ વાલ્વ"
+        "textGu": "એસીટીલીન કટ્રોલ વાલ્વ"
       },
       {
         "textEn": "Oxygen control valve",
-        "textGu": "ઓક્સિજન કટ્રોોલ વાલ્વ"
+        "textGu": "ઓક્સિજન કટ્રોલ વાલ્વ"
       },
       {
         "textEn": "Oxygen inlet",
@@ -1332,7 +1332,7 @@
       },
       {
         "textEn": "Electrode",
-        "textGu": "ઇલેક્ટ્રોોડ"
+        "textGu": "ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Job",
@@ -1364,7 +1364,7 @@
       },
       {
         "textEn": "Electro magnetic",
-        "textGu": "ઇલેક્ટ્રોોમેગ્નેટિક"
+        "textGu": "ઇલેક્ટ્રોમેગ્નેટિક"
       }
     ],
     "correctOptionIndex": 2,
@@ -1384,7 +1384,7 @@
       },
       {
         "textEn": "Electro magnetic",
-        "textGu": "ઇલેક્ટ્રોોમેગ્નેટિક"
+        "textGu": "ઇલેક્ટ્રોમેગ્નેટિક"
       },
       {
         "textEn": "Gas expansion",
@@ -1448,7 +1448,7 @@
       },
       {
         "textEn": "Grinding",
-        "textGu": "ગ્રાાઇન્ડીંગ"
+        "textGu": "ગ્રાઇન્ડીંગ"
       }
     ],
     "correctOptionIndex": 1,
@@ -1552,11 +1552,11 @@
       },
       {
         "textEn": "Neutrons motion",
-        "textGu": "ન્યુટ્રોોન ગતિ"
+        "textGu": "ન્યુટ્રોન ગતિ"
       },
       {
         "textEn": "Electrons motion",
-        "textGu": "ઇલેક્ટ્રોોન ગતિ"
+        "textGu": "ઇલેક્ટ્રોન ગતિ"
       },
       {
         "textEn": "Molecules motion",
@@ -1656,7 +1656,7 @@
     "subject": "TT",
     "qid": "60",
     "questionEn": "Which type of cleaning uses hydrochloric acid?",
-    "questionGu": "કયા પ્રકારની સફાઈમાં હાઈડ્રોોક્લોરિક એસિડનો ઉપયોગ થાય છે?",
+    "questionGu": "કયા પ્રકારની સફાઈમાં હાઈડ્રોક્લોરિક એસિડનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Rubbing with emery",
@@ -2020,7 +2020,7 @@
     "subject": "TT",
     "qid": "73",
     "questionEn": "Which process removed grease, oil paint, etc. on welding metal surface?",
-    "questionGu": "વેલ્ડીંગ ધાતુની સપાટી પર કઈ પ્રક્રિયાથી ગ્રીીસ, ઓઈલ પેઈન્ટ વગેરે દૂર કરવામાં આવે છે?",
+    "questionGu": "વેલ્ડીંગ ધાતુની સપાટી પર કઈ પ્રક્રિયાથી ગ્રીસ, ઓઈલ પેઈન્ટ વગેરે દૂર કરવામાં આવે છે?",
     "options": [
       {
         "textEn": "Air pressure cleaning",
@@ -2056,7 +2056,7 @@
       },
       {
         "textEn": "Electromagnetic force",
-        "textGu": "ઇલેક્ટ્રોોમેગ્નેટિક બળ"
+        "textGu": "ઇલેક્ટ્રોમેગ્નેટિક બળ"
       },
       {
         "textEn": "Gas expansion force",
@@ -2076,7 +2076,7 @@
     "subject": "TT",
     "qid": "75",
     "questionEn": "Which cleaning includes wire brush, grinding, filing, sand blasting, scraping, machining or rubbing with emery paper?",
-    "questionGu": "કઈ સફાઈમાં વાયર બ્રશ, ગ્રાાઇન્ડિંગ, ફાઇલિંગ, સેન્ડ બ્લાસ્ટિંગ, સ્ક્રેપિંગ, મશીનિંગ અથવા એમરી પેપર સાથે ઘસવું શામેલ છે?",
+    "questionGu": "કઈ સફાઈમાં વાયર બ્રશ, ગ્રાઇન્ડિંગ, ફાઇલિંગ, સેન્ડ બ્લાસ્ટિંગ, સ્ક્રેપિંગ, મશીનિંગ અથવા એમરી પેપર સાથે ઘસવું શામેલ છે?",
     "options": [
       {
         "textEn": "Surface cleaning",
@@ -2104,7 +2104,7 @@
     "subject": "TT",
     "qid": "76",
     "questionEn": "Which is an arc welding process in that the welding heat is obtained from an arc, formed between a metallic (Consumables) electrode and welding job?",
-    "questionGu": "આર્ક વેલ્ડીંગ પ્રક્રિયા કઈ છે જેમાં વેલ્ડીંગની ગરમી એક ચાપમાંથી મેળવવામાં આવે છે, જે મેટાલિક (ઉપયોગી) ઇલેક્ટ્રોોડ અને વેલ્ડીંગ જોબ વચ્ચે રચાય છે?",
+    "questionGu": "આર્ક વેલ્ડીંગ પ્રક્રિયા કઈ છે જેમાં વેલ્ડીંગની ગરમી એક ચાપમાંથી મેળવવામાં આવે છે, જે મેટાલિક (ઉપયોગી) ઇલેક્ટ્રોડ અને વેલ્ડીંગ જોબ વચ્ચે રચાય છે?",
     "options": [
       {
         "textEn": "Friction Welding (FW)",
@@ -2188,7 +2188,7 @@
     "subject": "TT",
     "qid": "79",
     "questionEn": "What is the angle of electrode in flat position welding?",
-    "questionGu": "ફ્લેટ પોઝિશન વેલ્ડીંગમાં ઇલેક્ટ્રોોડનો કોણ શું છે?",
+    "questionGu": "ફ્લેટ પોઝિશન વેલ્ડીંગમાં ઇલેક્ટ્રોડનો કોણ શું છે?",
     "options": [
       {
         "textEn": "60o to 70o",
@@ -2244,7 +2244,7 @@
     "subject": "TT",
     "qid": "81",
     "questionEn": "Which polarity is used to weld aluminium by GTAW?",
-    "questionGu": "GTAW દ્વાારા એલ્મિનિયમને વેલ્ડ કરવા માટે કઈ પોલેનિટીનો ઉપયોગ થાય છે?",
+    "questionGu": "GTAW દ્વારા એલ્મિનિયમને વેલ્ડ કરવા માટે કઈ પોલેનિટીનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Rectifier set",
@@ -2252,7 +2252,7 @@
       },
       {
         "textEn": "AC Transformer",
-        "textGu": "AC ટ્રાાન્સફોર્મર"
+        "textGu": "AC ટ્રાન્સફોર્મર"
       },
       {
         "textEn": "Reverse polarity",
@@ -2272,7 +2272,7 @@
     "subject": "TT",
     "qid": "82",
     "questionEn": "Which type of polarity is used in bare wire electrode?",
-    "questionGu": "એકદમ વાયર ઇલેક્ટ્રોોડમાં કયા પ્રકારની ધ્રુવીયતાનો ઉપયોગ થાય છે?",
+    "questionGu": "એકદમ વાયર ઇલેક્ટ્રોડમાં કયા પ્રકારની ધ્રુવીયતાનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Straight polarity",
@@ -2284,7 +2284,7 @@
       },
       {
         "textEn": "AC Transformer",
-        "textGu": "AC ટ્રાાન્સફોર્મર"
+        "textGu": "AC ટ્રાન્સફોર્મર"
       },
       {
         "textEn": "Reverse polarity",
@@ -2396,7 +2396,7 @@
       },
       {
         "textEn": "To control arc speed",
-        "textGu": "આર્ક લેંથ કંટ્રોોલ કરવા માટે"
+        "textGu": "આર્ક લેંથ કંટ્રોલ કરવા માટે"
       },
       {
         "textEn": "To control arc length",
@@ -2560,7 +2560,7 @@
       },
       {
         "textEn": "Wrong selection of electrode",
-        "textGu": "ખોટા ઈલેક્ટ્રોોડ ની પસંદંગી"
+        "textGu": "ખોટા ઈલેક્ટ્રોડ ની પસંદંગી"
       },
       {
         "textEn": "Long arc length",
@@ -2588,7 +2588,7 @@
       },
       {
         "textEn": "Hydrogen + Oxygen",
-        "textGu": "હાઈડ્રોોજન + ઓક્સીજન"
+        "textGu": "હાઈડ્રોજન + ઓક્સીજન"
       },
       {
         "textEn": "Acetylene + Air",
@@ -2608,7 +2608,7 @@
     "subject": "TT",
     "qid": "94",
     "questionEn": "Which is the hottest point in a oxyacetylene flame?",
-    "questionGu": "ઓક્સિએટીટીનની જ્યોોતમાં સૌથી ગરમ બિંદુ કોણ છે?",
+    "questionGu": "ઓક્સિએટીટીનની જ્યોતમાં સૌથી ગરમ બિંદુ કોણ છે?",
     "options": [
       {
         "textEn": "Outer envelope",
@@ -2692,7 +2692,7 @@
     "subject": "TT",
     "qid": "97",
     "questionEn": "Which Material is used in Manufacturing gas cylinder?",
-    "questionGu": "ગેસ સિલિન્ડરના ઉત્પાદનમાં કઈ સામગ્રીીનો ઉપયોગ થાય છે?",
+    "questionGu": "ગેસ સિલિન્ડરના ઉત્પાદનમાં કઈ સામગ્રીનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Stainless steel",
@@ -2704,7 +2704,7 @@
       },
       {
         "textEn": "Solid Drawn steel",
-        "textGu": "સોલીડ ડ્રોોન સ્ટીલ"
+        "textGu": "સોલીડ ડ્રોન સ્ટીલ"
       },
       {
         "textEn": "Forged steel",
@@ -2776,7 +2776,7 @@
     "subject": "TT",
     "qid": "100",
     "questionEn": "What is the angle of filler rod, by rightward welding?",
-    "questionGu": "જમણી તરફ વેલ્ડીંગ દ્વાારા ફિલર સળિયાનો કોણ શું છે?",
+    "questionGu": "જમણી તરફ વેલ્ડીંગ દ્વારા ફિલર સળિયાનો કોણ શું છે?",
     "options": [
       {
         "textEn": "60o - 70o",
@@ -3012,11 +3012,11 @@
       },
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       },
       {
         "textEn": "Nitrogen",
-        "textGu": "નાઈટ્રોોજન"
+        "textGu": "નાઈટ્રોજન"
       }
     ],
     "correctOptionIndex": 1,
@@ -3044,7 +3044,7 @@
       },
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       }
     ],
     "correctOptionIndex": 0,
@@ -3260,7 +3260,7 @@
       },
       {
         "textEn": "Burn through",
-        "textGu": "દ્વાારા બર્ન"
+        "textGu": "દ્વારા બર્ન"
       },
       {
         "textEn": "Blow holes",
@@ -3364,11 +3364,11 @@
     "subject": "TT",
     "qid": "121",
     "questionEn": "What is the letter H indicating the electrode coding?",
-    "questionGu": "ઇલેક્ટ્રોોડ કોડિંગ સૂચવતો અક્ષર H શું છે?",
+    "questionGu": "ઇલેક્ટ્રોડ કોડિંગ સૂચવતો અક્ષર H શું છે?",
     "options": [
       {
         "textEn": "Electrode efficiency",
-        "textGu": "ઇલેક્ટ્રોોડ કાર્યક્ષમતા"
+        "textGu": "ઇલેક્ટ્રોડ કાર્યક્ષમતા"
       },
       {
         "textEn": "Current condition",
@@ -3376,11 +3376,11 @@
       },
       {
         "textEn": "Hydrogen controlled",
-        "textGu": "હાઇડ્રોોજન કોન્ટ્રોોલલેડ"
+        "textGu": "હાઇડ્રોજન કોન્ટ્રોલલેડ"
       },
       {
         "textEn": "Radio graphic quality",
-        "textGu": "રેડિયો ગ્રાાફિક ગુણવત્તાા"
+        "textGu": "રેડિયો ગ્રાફિક ગુણવત્તા"
       }
     ],
     "correctOptionIndex": 2,
@@ -3396,11 +3396,11 @@
     "options": [
       {
         "textEn": "Produces hydrogen gas",
-        "textGu": "હાઇડ્રોોજન ગેસ ઉત્પન્ન કરે છે"
+        "textGu": "હાઇડ્રોજન ગેસ ઉત્પન્ન કરે છે"
       },
       {
         "textEn": "Produces nitrogen gas",
-        "textGu": "નાઈટ્રોોજન ગેસ ઉત્પન્ન કરે છે"
+        "textGu": "નાઈટ્રોજન ગેસ ઉત્પન્ન કરે છે"
       },
       {
         "textEn": "Produces oxygen gas",
@@ -3708,7 +3708,7 @@
       },
       {
         "textEn": "Strengthens electrode",
-        "textGu": "ઇલેક્ટ્રોોડને મજબૂત બનાવે છે"
+        "textGu": "ઇલેક્ટ્રોડને મજબૂત બનાવે છે"
       },
       {
         "textEn": "Prevents oxidation",
@@ -3788,7 +3788,7 @@
     "options": [
       {
         "textEn": "Cracks",
-        "textGu": "ક્રાાકસ"
+        "textGu": "ક્રાકસ"
       },
       {
         "textEn": "Porosity",
@@ -3796,7 +3796,7 @@
       },
       {
         "textEn": "Burn through",
-        "textGu": "દ્વાારા બર્ન"
+        "textGu": "દ્વારા બર્ન"
       },
       {
         "textEn": "Blow holes",
@@ -3816,7 +3816,7 @@
     "options": [
       {
         "textEn": "Transformer",
-        "textGu": "ટ્રાાન્સફોર્મર"
+        "textGu": "ટ્રાન્સફોર્મર"
       },
       {
         "textEn": "Generator",
@@ -3852,7 +3852,7 @@
       },
       {
         "textEn": "Transformer",
-        "textGu": "ટ્રાાન્સફોર્મર"
+        "textGu": "ટ્રાન્સફોર્મર"
       },
       {
         "textEn": "Generator set",
@@ -3868,7 +3868,7 @@
     "subject": "TT",
     "qid": "143",
     "questionEn": "Which material is used to make rectifier supporting plate?",
-    "questionGu": "રેક્ટિફાયર સપોર્ટિંગ પ્લેટ બનાવવા માટે કઈ સામગ્રીીનો ઉપયોગ થાય છે?",
+    "questionGu": "રેક્ટિફાયર સપોર્ટિંગ પ્લેટ બનાવવા માટે કઈ સામગ્રીનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Aluminium",
@@ -3912,7 +3912,7 @@
       },
       {
         "textEn": "Transformer",
-        "textGu": "ટ્રાાન્સફોર્મર"
+        "textGu": "ટ્રાન્સફોર્મર"
       }
     ],
     "correctOptionIndex": 0,
@@ -4016,7 +4016,7 @@
       },
       {
         "textEn": "Metal transfer",
-        "textGu": "મેટલ ટ્રાાન્સફર"
+        "textGu": "મેટલ ટ્રાન્સફર"
       },
       {
         "textEn": "Parent metal",
@@ -4024,7 +4024,7 @@
       },
       {
         "textEn": "Electrode",
-        "textGu": "ઇલેક્ટ્રોોડ"
+        "textGu": "ઇલેક્ટ્રોડ"
       }
     ],
     "correctOptionIndex": 0,
@@ -4120,7 +4120,7 @@
     "subject": "TT",
     "qid": "152",
     "questionEn": "How to specify the electrode size?",
-    "questionGu": "ઇલેક્ટ્રોોડનું કદ કેવી રીતે સ્પષ્ટ કરવું?",
+    "questionGu": "ઇલેક્ટ્રોડનું કદ કેવી રીતે સ્પષ્ટ કરવું?",
     "options": [
       {
         "textEn": "Diameter of core wire",
@@ -4176,7 +4176,7 @@
     "subject": "TT",
     "qid": "154",
     "questionEn": "Which operation uses carbon electrodes?",
-    "questionGu": "કયા ઓપરેશનમાં કાર્બન ઇલેક્ટ્રોોડનો ઉપયોગ થાય છે?",
+    "questionGu": "કયા ઓપરેશનમાં કાર્બન ઇલેક્ટ્રોડનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Reaming",
@@ -4204,7 +4204,7 @@
     "subject": "TT",
     "qid": "155",
     "questionEn": "Which type of welding supply convert AC welding transformer?",
-    "questionGu": "કયા પ્રકારનું વેલ્ડીંગ સપ્લાય AC વેલ્ડીંગ ટ્રાાન્સફોર્મરને કન્વર્ટ કરે છે?",
+    "questionGu": "કયા પ્રકારનું વેલ્ડીંગ સપ્લાય AC વેલ્ડીંગ ટ્રાન્સફોર્મરને કન્વર્ટ કરે છે?",
     "options": [
       {
         "textEn": "AC main supply into DC welding supply",
@@ -4244,7 +4244,7 @@
       },
       {
         "textEn": "To weld both ferrous and non ferrous material",
-        "textGu": "ફેરસ અને નોન-ફેરસ બંને પ્રકારની સામગ્રીીને વેલ્ડ કરવા માટે"
+        "textGu": "ફેરસ અને નોન-ફેરસ બંને પ્રકારની સામગ્રીને વેલ્ડ કરવા માટે"
       },
       {
         "textEn": "Lower working efficiency",
@@ -4276,7 +4276,7 @@
       },
       {
         "textEn": "It is not suitable for bare electrode",
-        "textGu": "તે ખુલ્લા ઇલેક્ટ્રોોડ માટે યોગ્ય નથી."
+        "textGu": "તે ખુલ્લા ઇલેક્ટ્રોડ માટે યોગ્ય નથી."
       }
     ],
     "correctOptionIndex": 3,
@@ -4400,7 +4400,7 @@
     "subject": "TT",
     "qid": "162",
     "questionEn": "What type of polarity electrode connected to positive terminal?",
-    "questionGu": "પોઝિટિવ ટર્મિનલ સાથે કયા પ્રકારના પોલેરિટી ઇલેક્ટ્રોોડ જોડાયેલા છે?",
+    "questionGu": "પોઝિટિવ ટર્મિનલ સાથે કયા પ્રકારના પોલેરિટી ઇલેક્ટ્રોડ જોડાયેલા છે?",
     "options": [
       {
         "textEn": "Polarity",
@@ -4548,11 +4548,11 @@
       },
       {
         "textEn": "Air cooled transformer set",
-        "textGu": "એર કૂલ્ડ ટ્રાાન્સફોર્મર સેટ"
+        "textGu": "એર કૂલ્ડ ટ્રાન્સફોર્મર સેટ"
       },
       {
         "textEn": "Oil cooled transformer set",
-        "textGu": "ઓઇલ કૂલ્ડ ટ્રાાન્સફોર્મર સેટ"
+        "textGu": "ઓઇલ કૂલ્ડ ટ્રાન્સફોર્મર સેટ"
       },
       {
         "textEn": "Rectifier set",
@@ -4576,7 +4576,7 @@
       },
       {
         "textEn": "Brass",
-        "textGu": "બ્રાાસ"
+        "textGu": "બ્રાસ"
       },
       {
         "textEn": "Iron",
@@ -4848,7 +4848,7 @@
     "subject": "TT",
     "qid": "179",
     "questionEn": "What is the name of last bit of an discarded electrode?",
-    "questionGu": "કાઢી નાખેલા ઇલેક્ટ્રોોડના છેલ્લા બીટનું નામ શું છે?",
+    "questionGu": "કાઢી નાખેલા ઇલેક્ટ્રોડના છેલ્લા બીટનું નામ શું છે?",
     "options": [
       {
         "textEn": "Red end",
@@ -4904,7 +4904,7 @@
     "subject": "TT",
     "qid": "181",
     "questionEn": "What does the fourth digit indicate as per AWS electrode coding?",
-    "questionGu": "AWS ઇલેક્ટ્રોોડ કોડિંગ મુજબ ચોથું અંક શું સૂચવે છે?",
+    "questionGu": "AWS ઇલેક્ટ્રોડ કોડિંગ મુજબ ચોથું અંક શું સૂચવે છે?",
     "options": [
       {
         "textEn": "Tensile strength",
@@ -4960,7 +4960,7 @@
     "subject": "TT",
     "qid": "183",
     "questionEn": "How is the electrode size identified?",
-    "questionGu": "ઈલેક્ટ્રોોડ ની સાઈઝ કેવી રીતે ઓડાખાઈ છે",
+    "questionGu": "ઈલેક્ટ્રોડ ની સાઈઝ કેવી રીતે ઓડાખાઈ છે",
     "options": [
       {
         "textEn": "Thickness of flux coated",
@@ -4972,11 +4972,11 @@
       },
       {
         "textEn": "Length of electrode",
-        "textGu": "ઈલેક્ટ્રોોડ ની લમ્બાઈ"
+        "textGu": "ઈલેક્ટ્રોડ ની લમ્બાઈ"
       },
       {
         "textEn": "Diameter (over all) of electrode",
-        "textGu": "ઇલેક્ટ્રોોડનો વ્યાસ (બધા ઉપર)"
+        "textGu": "ઇલેક્ટ્રોડનો વ્યાસ (બધા ઉપર)"
       }
     ],
     "correctOptionIndex": 1,
@@ -4988,7 +4988,7 @@
     "subject": "TT",
     "qid": "184",
     "questionEn": "What are the available standard electrode length used in SMAW?",
-    "questionGu": "SMAW માં ઉપયોગમાં લેવાતી ઉપલબ્ધ પ્રમાણભૂત ઇલેક્ટ્રોોડ લંબાઈ શું છે?",
+    "questionGu": "SMAW માં ઉપયોગમાં લેવાતી ઉપલબ્ધ પ્રમાણભૂત ઇલેક્ટ્રોડ લંબાઈ શું છે?",
     "options": [
       {
         "textEn": "500 mm and 600 mm",
@@ -5016,7 +5016,7 @@
     "subject": "TT",
     "qid": "185",
     "questionEn": "What is the main function of the flux coating in electrodes?",
-    "questionGu": "ઇલેક્ટ્રોોડ્સમાં ફ્લુક્સ કોટિંગનું મુખ્ય કાર્ય શું છે?",
+    "questionGu": "ઇલેક્ટ્રોડ્સમાં ફ્લુક્સ કોટિંગનું મુખ્ય કાર્ય શું છે?",
     "options": [
       {
         "textEn": "To prevent rusting",
@@ -5072,7 +5072,7 @@
     "subject": "TT",
     "qid": "187",
     "questionEn": "Which filler rod is used for bronze welding of cast iron, malleable iron and copper?",
-    "questionGu": "કાસ્ટ આયર્ન, મોલેબલ આયર્ન અને કોપરના કાસ્ટ વેલ્ડીંગ ાાટે કઈ ફિલર રોડનો ઉપયોગ થાય છે?",
+    "questionGu": "કાસ્ટ આયર્ન, મોલેબલ આયર્ન અને કોપરના કાસ્ટ વેલ્ડીંગ ાટે કઈ ફિલર રોડનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Manganese, Bronze, filler rod",
@@ -5156,23 +5156,23 @@
     "subject": "TT",
     "qid": "190",
     "questionEn": "What is the main purpose of the pipes used in petrochemical sector?",
-    "questionGu": "પેટ્રોોકેમિકલ ક્ષેત્રમાં વપરાતા પાઈપોનો મુખ્ય હેતુ શું છે?",
+    "questionGu": "પેટ્રોકેમિકલ ક્ષેત્રમાં વપરાતા પાઈપોનો મુખ્ય હેતુ શું છે?",
     "options": [
       {
         "textEn": "Transport metal",
-        "textGu": "ટ્રાાન્સપોર્ટ મેટલ"
+        "textGu": "ટ્રાન્સપોર્ટ મેટલ"
       },
       {
         "textEn": "Transport sand",
-        "textGu": "ટ્રાાન્સપોર્ટ રેતી"
+        "textGu": "ટ્રાન્સપોર્ટ રેતી"
       },
       {
         "textEn": "Transport scrap",
-        "textGu": "ટ્રાાન્સપોર્ટ સ્ક્રેપ"
+        "textGu": "ટ્રાન્સપોર્ટ સ્ક્રેપ"
       },
       {
         "textEn": "Transport gases",
-        "textGu": "ટ્રાાન્સપોર્ટ વાયુઓ"
+        "textGu": "ટ્રાન્સપોર્ટ વાયુઓ"
       }
     ],
     "correctOptionIndex": 3,
@@ -5632,7 +5632,7 @@
     "subject": "TT",
     "qid": "209",
     "questionEn": "Which material is used for acetylene manifold system?",
-    "questionGu": "એસીટીલીન મેનીફોલ્ડ સિસ્ટમ માટે કઈ સામગ્રીીનો ઉપયોગ થાય છે?",
+    "questionGu": "એસીટીલીન મેનીફોલ્ડ સિસ્ટમ માટે કઈ સામગ્રીનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Copper",
@@ -5752,15 +5752,15 @@
       },
       {
         "textEn": "Phosphor bronze electrode",
-        "textGu": "ફોસ્ફર બ્રોન્ઝ ઇલેક્ટ્રોોડ"
+        "textGu": "ફોસ્ફર બ્રોન્ઝ ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Electrolyte copper",
-        "textGu": "ઇલેક્ટ્રોોલાઇટ કોપર"
+        "textGu": "ઇલેક્ટ્રોલાઇટ કોપર"
       },
       {
         "textEn": "Deoxidized copper electrode",
-        "textGu": "ડીઓક્સિડાઇઝ્ડ કોપર ઇલેક્ટ્રોોડ"
+        "textGu": "ડીઓક્સિડાઇઝ્ડ કોપર ઇલેક્ટ્રોડ"
       }
     ],
     "correctOptionIndex": 0,
@@ -5788,7 +5788,7 @@
       },
       {
         "textEn": "Try square",
-        "textGu": "ટ્રાાય સ્કવેર"
+        "textGu": "ટ્રાય સ્કવેર"
       }
     ],
     "correctOptionIndex": 3,
@@ -5800,11 +5800,11 @@
     "subject": "TT",
     "qid": "215",
     "questionEn": "Which method of cleaning you will used to remove oil grease and paint from the surface of the metals to be welded?",
-    "questionGu": "વેલ્ડિંગ કરવા માટે ધાતુઓની સપાટી પરથી તેલની ગ્રીીસ અને પેઇન્ટને દૂર કરવા માટે તમે કઈ સફાઈ પદ્ધતિનો ઉપયોગ કરશો?",
+    "questionGu": "વેલ્ડિંગ કરવા માટે ધાતુઓની સપાટી પરથી તેલની ગ્રીસ અને પેઇન્ટને દૂર કરવા માટે તમે કઈ સફાઈ પદ્ધતિનો ઉપયોગ કરશો?",
     "options": [
       {
         "textEn": "Using solvents of diluted hydrochloric acid",
-        "textGu": "પાતળા હાઇડ્રોોક્લોરિક એસિડના દ્રાાવકોનો ઉપયોગ"
+        "textGu": "પાતળા હાઇડ્રોક્લોરિક એસિડના દ્રાવકોનો ઉપયોગ"
       },
       {
         "textEn": "Wire brushing",
@@ -5828,7 +5828,7 @@
     "subject": "TT",
     "qid": "216",
     "questionEn": "What kind of pipes are welded by uphill welding technique?",
-    "questionGu": "અપહિલ વેલ્ડીંગ ટેકનીક દ્વાારા કયા પ્રકારના પાઈપોને વેલ્ડ કરવામાં આવે છે?",
+    "questionGu": "અપહિલ વેલ્ડીંગ ટેકનીક દ્વારા કયા પ્રકારના પાઈપોને વેલ્ડ કરવામાં આવે છે?",
     "options": [
       {
         "textEn": "Bigger diameter pipes",
@@ -5864,7 +5864,7 @@
       },
       {
         "textEn": "Determine the material",
-        "textGu": "સામગ્રીી નક્કી કરો"
+        "textGu": "સામગ્રી નક્કી કરો"
       },
       {
         "textEn": "Determine faults and quality weld",
@@ -5872,7 +5872,7 @@
       },
       {
         "textEn": "Determine the electrode fusibility",
-        "textGu": "ઈલેક્ટ્રોોઈડ સુગમતા નક્કી કરો"
+        "textGu": "ઈલેક્ટ્રોઈડ સુગમતા નક્કી કરો"
       }
     ],
     "correctOptionIndex": 2,
@@ -5916,15 +5916,15 @@
     "options": [
       {
         "textEn": "Material and machining",
-        "textGu": "સામગ્રીી અને મશિનિંગ"
+        "textGu": "સામગ્રી અને મશિનિંગ"
       },
       {
         "textEn": "Electrode, power, labour",
-        "textGu": "ઈલેક્ટ્રોોડ પાવર, લેબર"
+        "textGu": "ઈલેક્ટ્રોડ પાવર, લેબર"
       },
       {
         "textEn": "Material and preparation",
-        "textGu": "સામગ્રીી અને તૈયારી"
+        "textGu": "સામગ્રી અને તૈયારી"
       },
       {
         "textEn": "Proportion cost and works cost",
@@ -5956,7 +5956,7 @@
       },
       {
         "textEn": "Free bend test",
-        "textGu": "ફ્રીી બેન્ડ ટેસ્ટ"
+        "textGu": "ફ્રી બેન્ડ ટેસ્ટ"
       }
     ],
     "correctOptionIndex": 0,
@@ -6140,7 +6140,7 @@
     "options": [
       {
         "textEn": "Ultrasonic test",
-        "textGu": "અલ્ટ્રાાસોનિક ટેસ્ટ"
+        "textGu": "અલ્ટ્રાસોનિક ટેસ્ટ"
       },
       {
         "textEn": "Liquid penetrant test",
@@ -6148,7 +6148,7 @@
       },
       {
         "textEn": "Radiographic test",
-        "textGu": "રેડિયોગ્રાાફિક પરીક્ષણ"
+        "textGu": "રેડિયોગ્રાફિક પરીક્ષણ"
       },
       {
         "textEn": "Magnetic test",
@@ -6312,11 +6312,11 @@
       },
       {
         "textEn": "Cryolite and barium chloride",
-        "textGu": "ક્રાાયોલાઇટ અને બેરિયમ ક્લોરાઇડ"
+        "textGu": "ક્રાયોલાઇટ અને બેરિયમ ક્લોરાઇડ"
       },
       {
         "textEn": "Zinc chloride and potassium dichromate",
-        "textGu": "ઝિંક ક્લોરાઇડ અને પોટેશિયમ ડાઇક્રોોમેટ"
+        "textGu": "ઝિંક ક્લોરાઇડ અને પોટેશિયમ ડાઇક્રોમેટ"
       },
       {
         "textEn": "Borax paste",
@@ -6444,7 +6444,7 @@
     "subject": "TT",
     "qid": "238",
     "questionEn": "What gas flame is used to weld 2mm mild steel by brazing method?",
-    "questionGu": "બ્રેઝિંગ પદ્ધતિ દ્વાારા 2mm હળવા સ્ટીલને વેલ્ડ કરવા માટે કઈ ગેસની જ્યોોતનો ઉપયોગ થાય છે?",
+    "questionGu": "બ્રેઝિંગ પદ્ધતિ દ્વારા 2mm હળવા સ્ટીલને વેલ્ડ કરવા માટે કઈ ગેસની જ્યોતનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Neutral flame",
@@ -6456,7 +6456,7 @@
       },
       {
         "textEn": "Oxy-hydrogen flame",
-        "textGu": "ઓક્સી હાય્ડ્રોોજેન"
+        "textGu": "ઓક્સી હાય્ડ્રોજેન"
       },
       {
         "textEn": "Oxidising flame",
@@ -6516,7 +6516,7 @@
       },
       {
         "textEn": "Fillet fracture",
-        "textGu": "ફિલેટ ફ્રેેક્ચર"
+        "textGu": "ફિલેટ ફ્રેક્ચર"
       }
     ],
     "correctOptionIndex": 3,
@@ -6564,7 +6564,7 @@
       },
       {
         "textEn": "Iron, Chromium and Nickel",
-        "textGu": "આયર્ન, ક્રોોમિયમ અને નિકલ"
+        "textGu": "આયર્ન, ક્રોમિયમ અને નિકલ"
       },
       {
         "textEn": "Zinc, Copper and Nickel",
@@ -6612,7 +6612,7 @@
     "subject": "TT",
     "qid": "244",
     "questionEn": "Which flame is suitable for brass welding?",
-    "questionGu": "પિત્તળ વેલ્ડીંગ માટે કઈ જ્યોોત યોગ્ય છે?",
+    "questionGu": "પિત્તળ વેલ્ડીંગ માટે કઈ જ્યોત યોગ્ય છે?",
     "options": [
       {
         "textEn": "Carburizing",
@@ -6696,7 +6696,7 @@
     "subject": "TT",
     "qid": "247",
     "questionEn": "Which type of electrodes are used in oxy - arc cutting?",
-    "questionGu": "ઓક્સી - આર્ક કટીંગમાં કયા પ્રકારના ઇલેક્ટ્રોોડનો ઉપયોગ થાય છે?",
+    "questionGu": "ઓક્સી - આર્ક કટીંગમાં કયા પ્રકારના ઇલેક્ટ્રોડનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Tubular",
@@ -6708,11 +6708,11 @@
       },
       {
         "textEn": "Low - Hydrogen",
-        "textGu": "લો - હાઇડ્રોોજન"
+        "textGu": "લો - હાઇડ્રોજન"
       },
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       }
     ],
     "correctOptionIndex": 0,
@@ -6732,7 +6732,7 @@
       },
       {
         "textEn": "Free bend",
-        "textGu": "ફ્રીી બેન્ડ"
+        "textGu": "ફ્રી બેન્ડ"
       },
       {
         "textEn": "Impact",
@@ -6784,7 +6784,7 @@
     "options": [
       {
         "textEn": "Crack",
-        "textGu": "ક્રેેક"
+        "textGu": "ક્રેક"
       },
       {
         "textEn": "Preheat area",
@@ -6836,7 +6836,7 @@
     "subject": "TT",
     "qid": "258",
     "questionEn": "Which flame is suitable for low carbon steel in OAW?",
-    "questionGu": "OAW માં લો કાર્બન સ્ટીલ માટે કઈ જ્યોોત યોગ્ય છે?",
+    "questionGu": "OAW માં લો કાર્બન સ્ટીલ માટે કઈ જ્યોત યોગ્ય છે?",
     "options": [
       {
         "textEn": "Neutral",
@@ -6864,7 +6864,7 @@
     "subject": "TT",
     "qid": "259",
     "questionEn": "What is the percentage of carbon content in mild steel?",
-    "questionGu": "માઇલ્ડ સ્ટીલમાં કાર્બન સામગ્રીીની ટકાવારી કેટલી છે?",
+    "questionGu": "માઇલ્ડ સ્ટીલમાં કાર્બન સામગ્રીની ટકાવારી કેટલી છે?",
     "options": [
       {
         "textEn": "0.15 to 0.4",
@@ -7260,7 +7260,7 @@
     "options": [
       {
         "textEn": "Electrode arc",
-        "textGu": "ઇલેક્ટ્રોોડ આર્ક"
+        "textGu": "ઇલેક્ટ્રોડ આર્ક"
       },
       {
         "textEn": "Flux coating",
@@ -7484,7 +7484,7 @@
     "options": [
       {
         "textEn": "Ultrasonic test",
-        "textGu": "અલ્ટ્રાાસોનિક પરીક્ષણ"
+        "textGu": "અલ્ટ્રાસોનિક પરીક્ષણ"
       },
       {
         "textEn": "Nick break test",
@@ -7524,7 +7524,7 @@
       },
       {
         "textEn": "Check the trans force test",
-        "textGu": "ટ્રાાન્સ ફોર્સ ટેસ્ટ તપાસો"
+        "textGu": "ટ્રાન્સ ફોર્સ ટેસ્ટ તપાસો"
       }
     ],
     "correctOptionIndex": 1,
@@ -7648,7 +7648,7 @@
     "subject": "TT",
     "qid": "290",
     "questionEn": "Which joints are made by the groove welds in GMA welding?",
-    "questionGu": "GMA વેલ્ડીંગમાં ગ્રુવ વેલ્ડ દ્વાારા કયા સાંધા બનાવવામાં આવે છે?",
+    "questionGu": "GMA વેલ્ડીંગમાં ગ્રુવ વેલ્ડ દ્વારા કયા સાંધા બનાવવામાં આવે છે?",
     "options": [
       {
         "textEn": "T weld",
@@ -7788,7 +7788,7 @@
     "subject": "TT",
     "qid": "295",
     "questionEn": "Which type of electrode provides protective slag in flux cored arc welding?",
-    "questionGu": "ફ્લક્સ કોર્ડ આર્ક વેલ્ડીંગમાં કયા પ્રકારનું ઇલેક્ટ્રોોડ રક્ષણાત્મક સ્લેગ પ્રદાન કરે છે?",
+    "questionGu": "ફ્લક્સ કોર્ડ આર્ક વેલ્ડીંગમાં કયા પ્રકારનું ઇલેક્ટ્રોડ રક્ષણાત્મક સ્લેગ પ્રદાન કરે છે?",
     "options": [
       {
         "textEn": "Shielding gas type only",
@@ -7796,15 +7796,15 @@
       },
       {
         "textEn": "Additional cored flux electrode",
-        "textGu": "વધારાની કોર્ડ ફ્લુક્સ ઇલેક્ટ્રોોડ"
+        "textGu": "વધારાની કોર્ડ ફ્લુક્સ ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "External cored electrode",
-        "textGu": "બાહ્ય કોર્ડ ઇલેક્ટ્રોોડ"
+        "textGu": "બાહ્ય કોર્ડ ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Tubular cored flux electrode",
-        "textGu": "ટ્યુબ્યુલર કોર્ડ ફ્લુક્સ ઇલેક્ટ્રોોડ"
+        "textGu": "ટ્યુબ્યુલર કોર્ડ ફ્લુક્સ ઇલેક્ટ્રોડ"
       }
     ],
     "correctOptionIndex": 3,
@@ -7820,15 +7820,15 @@
     "options": [
       {
         "textEn": "Smooth spray transfer, with minimum slag",
-        "textGu": "ન્યૂનતમ સ્લેગ સાથે સરળ સ્પ્રે ટ્રાાન્સફર"
+        "textGu": "ન્યૂનતમ સ્લેગ સાથે સરળ સ્પ્રે ટ્રાન્સફર"
       },
       {
         "textEn": "Smooth dip transfer",
-        "textGu": "સરળ ડીપ ટ્રાાન્સફર"
+        "textGu": "સરળ ડીપ ટ્રાન્સફર"
       },
       {
         "textEn": "Smooth pulsed transfer",
-        "textGu": "સરળ પાવડર ટ્રાાન્સફર"
+        "textGu": "સરળ પાવડર ટ્રાન્સફર"
       },
       {
         "textEn": "Smooth globular transfer",
@@ -7944,7 +7944,7 @@
       },
       {
         "textEn": "Electrode lead",
-        "textGu": "ઇલેક્ટ્રોોઇડ લીડ"
+        "textGu": "ઇલેક્ટ્રોઇડ લીડ"
       }
     ],
     "correctOptionIndex": 1,
@@ -7984,7 +7984,7 @@
     "subject": "TT",
     "qid": "302",
     "questionEn": "Which welding process granulated flux is fed through hopper to the welding spot?",
-    "questionGu": "કઈ વેલ્ડીંગ પ્રક્રિયામાં ગ્રાાન્યુલેટેડ ફ્લક્સ હોપર દ્વાારા વેલ્ડીંગ સ્પોટ પર આપવામાં આવે છે?",
+    "questionGu": "કઈ વેલ્ડીંગ પ્રક્રિયામાં ગ્રાન્યુલેટેડ ફ્લક્સ હોપર દ્વારા વેલ્ડીંગ સ્પોટ પર આપવામાં આવે છે?",
     "options": [
       {
         "textEn": "GTAW",
@@ -8040,7 +8040,7 @@
     "subject": "TT",
     "qid": "304",
     "questionEn": "Why the welder’s cloth should be free from oil, grease etc, while welding?",
-    "questionGu": "શા માટે વેલ્ડર ના કપડા પર તેલ, ગ્રીીસ વગેરે ના હોવુ જોઇયે?",
+    "questionGu": "શા માટે વેલ્ડર ના કપડા પર તેલ, ગ્રીસ વગેરે ના હોવુ જોઇયે?",
     "options": [
       {
         "textEn": "To deflect the arc rays",
@@ -8136,7 +8136,7 @@
       },
       {
         "textEn": "Electrode wire",
-        "textGu": "ઇલેકટ્રોોડ વાયર"
+        "textGu": "ઇલેકટ્રોડ વાયર"
       },
       {
         "textEn": "CO2 gas",
@@ -8156,7 +8156,7 @@
     "options": [
       {
         "textEn": "Electrode wire",
-        "textGu": "ઇલેકટ્રોોડ વાયર"
+        "textGu": "ઇલેકટ્રોડ વાયર"
       },
       {
         "textEn": "Nozzle",
@@ -8208,7 +8208,7 @@
     "subject": "TT",
     "qid": "310",
     "questionEn": "What is the name of welding process if the arc produced by a consumable metal electrode is protected by inert gas?",
-    "questionGu": "વેલ્ડીંગ પ્રક્રિયાનું નામ શું છે જો ઉપભોક્તા મેટલ ઇલેક્ટ્રોોડ દ્વાારા પેદા કરાયેલું આર્ક ગેસ દ્વાારા સુરક્ષિત છે?",
+    "questionGu": "વેલ્ડીંગ પ્રક્રિયાનું નામ શું છે જો ઉપભોક્તા મેટલ ઇલેક્ટ્રોડ દ્વારા પેદા કરાયેલું આર્ક ગેસ દ્વારા સુરક્ષિત છે?",
     "options": [
       {
         "textEn": "SAW",
@@ -8432,7 +8432,7 @@
     "subject": "TT",
     "qid": "318",
     "questionEn": "Why the regulator is condense and freeze in GMAW?",
-    "questionGu": "GMAW માં રેગ્યુલેટર કન્ડેન્સ અને ફ્રીીઝ શું છે?",
+    "questionGu": "GMAW માં રેગ્યુલેટર કન્ડેન્સ અને ફ્રીઝ શું છે?",
     "options": [
       {
         "textEn": "Moisture",
@@ -8516,7 +8516,7 @@
     "subject": "TT",
     "qid": "321",
     "questionEn": "Which device is used to control the speed of wire electrode in GMAW?",
-    "questionGu": "GMAW માં વાયર ઇલેક્ટ્રોોડની ઝડપને નિયંત્રિત કરવા માટે કયા ઉપકરણનો ઉપયોગ થાય છે?",
+    "questionGu": "GMAW માં વાયર ઇલેક્ટ્રોડની ઝડપને નિયંત્રિત કરવા માટે કયા ઉપકરણનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Torch",
@@ -8656,7 +8656,7 @@
     "subject": "TT",
     "qid": "326",
     "questionEn": "What remedies should be taken to minimize the porosity in GMAW?",
-    "questionGu": "GMAW માં છિદ્રાાળુતા ઘટાડવા માટે કયા ઉપાયો લેવા જોઈએ?",
+    "questionGu": "GMAW માં છિદ્રાળુતા ઘટાડવા માટે કયા ઉપાયો લેવા જોઈએ?",
     "options": [
       {
         "textEn": "Check proper gas flow rate",
@@ -8724,7 +8724,7 @@
       },
       {
         "textEn": "Petrol",
-        "textGu": "પેટ્રોોલ"
+        "textGu": "પેટ્રોલ"
       },
       {
         "textEn": "Fire stick",
@@ -8768,7 +8768,7 @@
     "subject": "TT",
     "qid": "337",
     "questionEn": "What is the use of back strips and bars during welding?",
-    "questionGu": "વેલ્ડીંગ દરમિયાન બેક સ્ટ્રીીપ્સ અને બારનો ઉપયોગ શું છે?",
+    "questionGu": "વેલ્ડીંગ દરમિયાન બેક સ્ટ્રીપ્સ અને બારનો ઉપયોગ શું છે?",
     "options": [
       {
         "textEn": "To minimise the spatter",
@@ -8804,7 +8804,7 @@
       },
       {
         "textEn": "Nitrogen",
-        "textGu": "નાઈટ્રોોજન"
+        "textGu": "નાઈટ્રોજન"
       },
       {
         "textEn": "Ozone",
@@ -8812,7 +8812,7 @@
       },
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       }
     ],
     "correctOptionIndex": 2,
@@ -9076,7 +9076,7 @@
     "subject": "TT",
     "qid": "351",
     "questionEn": "Which is checked by preheated temperature?",
-    "questionGu": "જે પ્રીહિટેડ તાપમાન દ્વાારા ચકાસવામાં આવે છે?",
+    "questionGu": "જે પ્રીહિટેડ તાપમાન દ્વારા ચકાસવામાં આવે છે?",
     "options": [
       {
         "textEn": "Colour crayons",
@@ -9172,7 +9172,7 @@
       },
       {
         "textEn": "Electrode wire",
-        "textGu": "ઇલેક્ટ્રોોડ વાયર"
+        "textGu": "ઇલેક્ટ્રોડ વાયર"
       },
       {
         "textEn": "Nozzle",
@@ -9256,7 +9256,7 @@
       },
       {
         "textEn": "Electrode wire",
-        "textGu": "ઇલેક્ટ્રોોડ વાયર"
+        "textGu": "ઇલેક્ટ્રોડ વાયર"
       },
       {
         "textEn": "Tip",
@@ -9416,7 +9416,7 @@
     "options": [
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       },
       {
         "textEn": "Argon",
@@ -9424,7 +9424,7 @@
       },
       {
         "textEn": "Nitrogen",
-        "textGu": "નાઇટ્રોોજન"
+        "textGu": "નાઇટ્રોજન"
       },
       {
         "textEn": "Oxygen",
@@ -9496,7 +9496,7 @@
     "subject": "TT",
     "qid": "368",
     "questionEn": "What should be the root gap for 3mm thick material in manual CO2 dip transfer welding process?",
-    "questionGu": "મેન્યુઅલ CO2 ડીપ ટ્રાાન્સફર વેલ્ડીંગ પ્રક્રિયામાં 3 મીમી જાડા મટીરીયલ માટે રૂટ ગેપ શું હોવો જોઈએ?",
+    "questionGu": "મેન્યુઅલ CO2 ડીપ ટ્રાન્સફર વેલ્ડીંગ પ્રક્રિયામાં 3 મીમી જાડા મટીરીયલ માટે રૂટ ગેપ શું હોવો જોઈએ?",
     "options": [
       {
         "textEn": "3.2mm",
@@ -9668,7 +9668,7 @@
     "options": [
       {
         "textEn": "Nitrogen",
-        "textGu": "નાઇટ્રોોજન"
+        "textGu": "નાઇટ્રોજન"
       },
       {
         "textEn": "Helium",
@@ -9680,7 +9680,7 @@
       },
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       }
     ],
     "correctOptionIndex": 1,
@@ -9704,11 +9704,11 @@
       },
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       },
       {
         "textEn": "Nitrogen",
-        "textGu": "નાઇટ્રોોજન"
+        "textGu": "નાઇટ્રોજન"
       }
     ],
     "correctOptionIndex": 1,
@@ -9748,7 +9748,7 @@
     "subject": "TT",
     "qid": "378",
     "questionEn": "Which process is variant of gas metal arc welding (GMAW) and uses tubular electrode containing flux in the core?",
-    "questionGu": "કઈ પ્રક્રિયા ગેસ મેટલ આર્ક વેલ્ડીંગ (GMAW) ની વિવિધતા છે અને કોરમાં ફ્લક્સ ધરાવતા ટ્યુબ્યુલર ઇલેક્ટ્રોોડનો ઉપયોગ કરે છે?",
+    "questionGu": "કઈ પ્રક્રિયા ગેસ મેટલ આર્ક વેલ્ડીંગ (GMAW) ની વિવિધતા છે અને કોરમાં ફ્લક્સ ધરાવતા ટ્યુબ્યુલર ઇલેક્ટ્રોડનો ઉપયોગ કરે છે?",
     "options": [
       {
         "textEn": "MAG",
@@ -9776,7 +9776,7 @@
     "subject": "TT",
     "qid": "379",
     "questionEn": "How many types of metal transfer in FCAW process?",
-    "questionGu": "FCAW પ્રક્રિયામાં મેટલ ટ્રાાન્સફર કેટલા પ્રકારના હોય છે?",
+    "questionGu": "FCAW પ્રક્રિયામાં મેટલ ટ્રાન્સફર કેટલા પ્રકારના હોય છે?",
     "options": [
       {
         "textEn": "2",
@@ -9920,7 +9920,7 @@
     "options": [
       {
         "textEn": "Porosity",
-        "textGu": "છિદ્રાાળુતા"
+        "textGu": "છિદ્રાળુતા"
       },
       {
         "textEn": "Undercut",
@@ -10084,7 +10084,7 @@
     "subject": "TT",
     "qid": "393",
     "questionEn": "Which heat treatment process is used to soften the steel?",
-    "questionGu": "સ્ટીલને નરમ બનાવવા માટે કઈ હીટ ટ્રીીટમેન્ટ પ્રક્રિયાનો ઉપયોગ કરવામાં આવે છે?",
+    "questionGu": "સ્ટીલને નરમ બનાવવા માટે કઈ હીટ ટ્રીટમેન્ટ પ્રક્રિયાનો ઉપયોગ કરવામાં આવે છે?",
     "options": [
       {
         "textEn": "Annealing",
@@ -10224,7 +10224,7 @@
     "subject": "TT",
     "qid": "398",
     "questionEn": "Which is the welding process that maintains electric arc between non-consumable electrode and the base metal?",
-    "questionGu": "કઇ વેલ્ડીંગ પ્રક્રિયા છે જે બિન-ઉપભોજ્ય ઇલેક્ટ્રોોડ અને બેઝ મેટલ વચ્ચે ઇલેક્ટ્રિક આર્ક જાળવી રાખે છે?",
+    "questionGu": "કઇ વેલ્ડીંગ પ્રક્રિયા છે જે બિન-ઉપભોજ્ય ઇલેક્ટ્રોડ અને બેઝ મેટલ વચ્ચે ઇલેક્ટ્રિક આર્ક જાળવી રાખે છે?",
     "options": [
       {
         "textEn": "SAW",
@@ -10260,7 +10260,7 @@
       },
       {
         "textEn": "To initiate the arc without touching the electrode on the base metal",
-        "textGu": "બેઝ મેટલ પર ઇલેક્ટ્રોોડને સ્પર્શ કર્યા વગર આર્ક શરૂ કરવા."
+        "textGu": "બેઝ મેટલ પર ઇલેક્ટ્રોડને સ્પર્શ કર્યા વગર આર્ક શરૂ કરવા."
       },
       {
         "textEn": "To produce the AC",
@@ -10308,7 +10308,7 @@
     "subject": "TT",
     "qid": "401",
     "questionEn": "Which welding is done by a small hand weld gun with a non-consumable electrode?",
-    "questionGu": "બિન-ઉપભોજ્ય ઇલેક્ટ્રોોડ સાથે નાની હેન્ડ વેલ્ડ ગન દ્વાારા કયું વેલ્ડીંગ કરવામાં આવે છે?",
+    "questionGu": "બિન-ઉપભોજ્ય ઇલેક્ટ્રોડ સાથે નાની હેન્ડ વેલ્ડ ગન દ્વારા કયું વેલ્ડીંગ કરવામાં આવે છે?",
     "options": [
       {
         "textEn": "GMAW",
@@ -10336,15 +10336,15 @@
     "subject": "TT",
     "qid": "402",
     "questionEn": "Which non-consumable electrode of high melting point is used in TIG welding?",
-    "questionGu": "TIG વેલ્ડીંગમાં ઉચ્ચ ગલનબિંદુના કયા બિન-ઉપયોગી ઇલેક્ટ્રોોડનો ઉપયોગ થાય છે?",
+    "questionGu": "TIG વેલ્ડીંગમાં ઉચ્ચ ગલનબિંદુના કયા બિન-ઉપયોગી ઇલેક્ટ્રોડનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Aluminium electrode",
-        "textGu": "એલ્યુમિનિયમ ઇલેકટ્રોોડ"
+        "textGu": "એલ્યુમિનિયમ ઇલેકટ્રોડ"
       },
       {
         "textEn": "Tungsten electrode",
-        "textGu": "ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "ટંગસ્ટન ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Carbon electrode",
@@ -10364,7 +10364,7 @@
     "subject": "TT",
     "qid": "403",
     "questionEn": "What is the angle of electrode tip by setting DCEN for SS welding by TIG welding process?",
-    "questionGu": "TIG વેલ્ડીંગ પ્રક્રિયા દ્વાારા SS વેલ્ડીંગ માટે DCEN સેટ કરીને ઇલેક્ટ્રોોડ ટીપનો કોણ છે?",
+    "questionGu": "TIG વેલ્ડીંગ પ્રક્રિયા દ્વારા SS વેલ્ડીંગ માટે DCEN સેટ કરીને ઇલેક્ટ્રોડ ટીપનો કોણ છે?",
     "options": [
       {
         "textEn": "45o",
@@ -10392,23 +10392,23 @@
     "subject": "TT",
     "qid": "404",
     "questionEn": "Which type of tungsten electrode is suitable for welding of SS by TIG process with DC?",
-    "questionGu": "TIG સાથે DC ઈજી પ્રક્રિયા દ્વાારા SS વેલ્ડીંગ માટે કયા પ્રકારના ટંગસ્ટન ઇલેક્ટ્રોોડ યોગ્ય છે?",
+    "questionGu": "TIG સાથે DC ઈજી પ્રક્રિયા દ્વારા SS વેલ્ડીંગ માટે કયા પ્રકારના ટંગસ્ટન ઇલેક્ટ્રોડ યોગ્ય છે?",
     "options": [
       {
         "textEn": "Cerium tungsten electrode",
-        "textGu": "સીરીયમ ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "સીરીયમ ટંગસ્ટન ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Thoriated tungsten electrode",
-        "textGu": "થોરેટેડ ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "થોરેટેડ ટંગસ્ટન ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Zirconium tungsten electrode",
-        "textGu": "ઝિર્કોનિયમ ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "ઝિર્કોનિયમ ટંગસ્ટન ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Pure tungsten electrode",
-        "textGu": "શુદ્ધ ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "શુદ્ધ ટંગસ્ટન ઇલેક્ટ્રોડ"
       }
     ],
     "correctOptionIndex": 1,
@@ -10448,7 +10448,7 @@
     "subject": "TT",
     "qid": "406",
     "questionEn": "What is the name of the part of TIG torch for holding tungsten electrode?",
-    "questionGu": "ટંગસ્ટન ઇલેક્ટ્રોોડ ધરાવવા માટે TIG મશાલના ભાગનું નામ શું છે?",
+    "questionGu": "ટંગસ્ટન ઇલેક્ટ્રોડ ધરાવવા માટે TIG મશાલના ભાગનું નામ શું છે?",
     "options": [
       {
         "textEn": "Ceramic nozzle",
@@ -10460,7 +10460,7 @@
       },
       {
         "textEn": "Electrode cap",
-        "textGu": "ઇલેક્ટ્રોોડ કેપ"
+        "textGu": "ઇલેક્ટ્રોડ કેપ"
       },
       {
         "textEn": "Collet",
@@ -10520,7 +10520,7 @@
       },
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       }
     ],
     "correctOptionIndex": 2,
@@ -10680,7 +10680,7 @@
       },
       {
         "textEn": "To hold the electrode",
-        "textGu": "ઇલેક્ટ્રોોડ પકડી રાખવા માટે"
+        "textGu": "ઇલેક્ટ્રોડ પકડી રાખવા માટે"
       },
       {
         "textEn": "To control frequency",
@@ -10728,7 +10728,7 @@
     "subject": "TT",
     "qid": "416",
     "questionEn": "Which metal is welded only by GTAW?",
-    "questionGu": "માત્ર GTAW દ્વાારા કઈ ધાતુને વેલ્ડ કરવામાં આવે છે?",
+    "questionGu": "માત્ર GTAW દ્વારા કઈ ધાતુને વેલ્ડ કરવામાં આવે છે?",
     "options": [
       {
         "textEn": "Thin",
@@ -10764,7 +10764,7 @@
       },
       {
         "textEn": "Engine driver",
-        "textGu": "એન્જિન ડ્રાાઈવર"
+        "textGu": "એન્જિન ડ્રાઈવર"
       },
       {
         "textEn": "Inverter",
@@ -10896,7 +10896,7 @@
     "subject": "TT",
     "qid": "425",
     "questionEn": "Which gases are used as shielding gas in GTAW?",
-    "questionGu": "GTAWમાં ક્યાા ગેસનો ઉપયોગ રક્ષણાત્મક ગેસ તરીકે થાય છે?",
+    "questionGu": "GTAWમાં ક્યા ગેસનો ઉપયોગ રક્ષણાત્મક ગેસ તરીકે થાય છે?",
     "options": [
       {
         "textEn": "Carbon dioxide and Argon",
@@ -10924,7 +10924,7 @@
     "subject": "TT",
     "qid": "426",
     "questionEn": "What type of power source are used in SMAW welding?",
-    "questionGu": "SMAW વેલ્ડીંગમાં કયા પ્રકારના પાવર સ્ત્રોોતનો ઉપયોગ થાય છે?",
+    "questionGu": "SMAW વેલ્ડીંગમાં કયા પ્રકારના પાવર સ્ત્રોતનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Constant frequency",
@@ -11064,23 +11064,23 @@
     "subject": "TT",
     "qid": "434",
     "questionEn": "How much heat is transferred at electrode and work piece while using ACHF in GTAW?",
-    "questionGu": "GTAW માં ACHF નો ઉપયોગ કરતી વખતે ઇલેક્ટ્રોોડ અને વર્ક પીસ પર કેટલી ગરમી ટ્રાાન્સફર થાય છે?",
+    "questionGu": "GTAW માં ACHF નો ઉપયોગ કરતી વખતે ઇલેક્ટ્રોડ અને વર્ક પીસ પર કેટલી ગરમી ટ્રાન્સફર થાય છે?",
     "options": [
       {
         "textEn": "30% at electrode and 70% at work piece",
-        "textGu": "ઇલેક્ટ્રોોડ પર 30% અને વર્કપીસ પર 70%"
+        "textGu": "ઇલેક્ટ્રોડ પર 30% અને વર્કપીસ પર 70%"
       },
       {
         "textEn": "10% at electrode and 90% at work piece",
-        "textGu": "ઇલેક્ટ્રોોડ પર 10% અને વર્કપીસ પર 90%"
+        "textGu": "ઇલેક્ટ્રોડ પર 10% અને વર્કપીસ પર 90%"
       },
       {
         "textEn": "50% at electrode and 50% at work piece",
-        "textGu": "ઇલેક્ટ્રોોડ પર 50% અને વર્કપીસ પર 50%"
+        "textGu": "ઇલેક્ટ્રોડ પર 50% અને વર્કપીસ પર 50%"
       },
       {
         "textEn": "70% at electrode and 30% at work piece",
-        "textGu": "ઇલેક્ટ્રોોડ પર 70% અને વર્કપીસ પર 30%"
+        "textGu": "ઇલેક્ટ્રોડ પર 70% અને વર્કપીસ પર 30%"
       }
     ],
     "correctOptionIndex": 2,
@@ -11092,23 +11092,23 @@
     "subject": "TT",
     "qid": "435",
     "questionEn": "Which electrode is especially used for AC welding in aluminium and aluminium alloys?",
-    "questionGu": "એલ્યુમિનિયમ અને એલ્યુમિનિયમ એલોય્સમાં AC વેલ્ડીંગ માટે ખાસ કરીને કયા ઇલેક્ટ્રોોડનો ઉપયોગ થાય છે?",
+    "questionGu": "એલ્યુમિનિયમ અને એલ્યુમિનિયમ એલોય્સમાં AC વેલ્ડીંગ માટે ખાસ કરીને કયા ઇલેક્ટ્રોડનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "2% ceriated tungsten electrode",
-        "textGu": "2% સિરિયેટેડ ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "2% સિરિયેટેડ ટંગસ્ટન ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "2% lanthanated tungsten electrode",
-        "textGu": "2% લેન્થેનેટેડ ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "2% લેન્થેનેટેડ ટંગસ્ટન ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "2% thoriated tungsten electrode",
-        "textGu": "2% થોરિએટેડ ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "2% થોરિએટેડ ટંગસ્ટન ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Pure tungsten electrode",
-        "textGu": "શુદ્ધ ટંગસ્ટન ઇલેક્ટ્રોોડ"
+        "textGu": "શુદ્ધ ટંગસ્ટન ઇલેક્ટ્રોડ"
       }
     ],
     "correctOptionIndex": 3,
@@ -11120,7 +11120,7 @@
     "subject": "TT",
     "qid": "436",
     "questionEn": "What is the colour code of \"EWTH-1\" tungsten electrode?",
-    "questionGu": "ETH-1 ટંગસ્ટન ઈલેક્ટ્રોોડનો કલર કોડ શું છે?",
+    "questionGu": "ETH-1 ટંગસ્ટન ઈલેક્ટ્રોડનો કલર કોડ શું છે?",
     "options": [
       {
         "textEn": "Red",
@@ -11148,7 +11148,7 @@
     "subject": "TT",
     "qid": "437",
     "questionEn": "What is the diameters of tungsten electrode?",
-    "questionGu": "ટંગસ્ટન ઇલેક્ટ્રોોડનો વ્યાસ કેટલો છે?",
+    "questionGu": "ટંગસ્ટન ઇલેક્ટ્રોડનો વ્યાસ કેટલો છે?",
     "options": [
       {
         "textEn": "8.5mm to 10.5mm",
@@ -11344,23 +11344,23 @@
     "subject": "TT",
     "qid": "444",
     "questionEn": "Which material is used to make electrode in spot welding?",
-    "questionGu": "સ્પોટ વેલ્ડીંગમાં ઇલેક્ટ્રોોડ બનાવવા માટે કઈ સામગ્રીીનો ઉપયોગ થાય છે?",
+    "questionGu": "સ્પોટ વેલ્ડીંગમાં ઇલેક્ટ્રોડ બનાવવા માટે કઈ સામગ્રીનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Iron electrode",
-        "textGu": "આયર્ન ઇલેક્ટ્રોોડ"
+        "textGu": "આયર્ન ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Copper alloy electrodes",
-        "textGu": "કોપર એલોય ઇલેક્ટ્રોોડસ"
+        "textGu": "કોપર એલોય ઇલેક્ટ્રોડસ"
       },
       {
         "textEn": "Silicon electrodes",
-        "textGu": "સિલિકોન ઇલેક્ટ્રોોડ્સ"
+        "textGu": "સિલિકોન ઇલેક્ટ્રોડ્સ"
       },
       {
         "textEn": "Cast iron electrodes",
-        "textGu": "કાસ્ટ આયર્ન ઇલેક્ટ્રોોડ્સ"
+        "textGu": "કાસ્ટ આયર્ન ઇલેક્ટ્રોડ્સ"
       }
     ],
     "correctOptionIndex": 1,
@@ -11372,7 +11372,7 @@
     "subject": "TT",
     "qid": "445",
     "questionEn": "Which resistance welding machine is provided with an electrode in wheel shape?",
-    "questionGu": "કયા પ્રતિકાર વેલ્ડીંગ મશીનને વ્હીલ આકારમાં ઇલેક્ટ્રોોડ આપવામાં આવે છે?",
+    "questionGu": "કયા પ્રતિકાર વેલ્ડીંગ મશીનને વ્હીલ આકારમાં ઇલેક્ટ્રોડ આપવામાં આવે છે?",
     "options": [
       {
         "textEn": "Spot welding",
@@ -11408,7 +11408,7 @@
       },
       {
         "textEn": "Electrode",
-        "textGu": "ઇલેક્ટ્રોોડ"
+        "textGu": "ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Air cylinder",
@@ -11428,11 +11428,11 @@
     "subject": "TT",
     "qid": "447",
     "questionEn": "Which electrode is movable in spot welding?",
-    "questionGu": "સ્પોટ વેલ્ડીંગમાં કયો ઇલેક્ટ્રોોડ જંગમ છે?",
+    "questionGu": "સ્પોટ વેલ્ડીંગમાં કયો ઇલેક્ટ્રોડ જંગમ છે?",
     "options": [
       {
         "textEn": "Lower electrode",
-        "textGu": "લોઅર ઇલેક્ટ્રોોડ"
+        "textGu": "લોઅર ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Both moved",
@@ -11444,7 +11444,7 @@
       },
       {
         "textEn": "Upper electrode",
-        "textGu": "અપર ઇલેક્ટ્રોોડ"
+        "textGu": "અપર ઇલેક્ટ્રોડ"
       }
     ],
     "correctOptionIndex": 3,
@@ -11460,7 +11460,7 @@
     "options": [
       {
         "textEn": "Electrode",
-        "textGu": "ઇલેક્ટ્રોોડ"
+        "textGu": "ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Outer gasket",
@@ -11488,7 +11488,7 @@
     "options": [
       {
         "textEn": "Electrode",
-        "textGu": "ઇલેક્ટ્રોોડ"
+        "textGu": "ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Resistor",
@@ -11512,7 +11512,7 @@
     "subject": "TT",
     "qid": "450",
     "questionEn": "Which electrode is used in plasma arc welding?",
-    "questionGu": "પ્લાઝમા આર્ક વેલ્ડીંગમાં કયા ઇલેક્ટ્રોોડનો ઉપયોગ થાય છે?",
+    "questionGu": "પ્લાઝમા આર્ક વેલ્ડીંગમાં કયા ઇલેક્ટ્રોડનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Tungsten",
@@ -11540,7 +11540,7 @@
     "subject": "TT",
     "qid": "451",
     "questionEn": "Which gas is suitable for welding of stainless steel, nickel alloys by plasma arc welding?",
-    "questionGu": "પ્લાઝ્મા આર્ક વેલ્ડીંગ દ્વાારા સ્ટેનલેસ સ્ટીલ, નિકલ એલોય્સના વેલ્ડીંગ માટે કઈ ગેસ યોગ્ય છે?",
+    "questionGu": "પ્લાઝ્મા આર્ક વેલ્ડીંગ દ્વારા સ્ટેનલેસ સ્ટીલ, નિકલ એલોય્સના વેલ્ડીંગ માટે કઈ ગેસ યોગ્ય છે?",
     "options": [
       {
         "textEn": "Argon",
@@ -11556,7 +11556,7 @@
       },
       {
         "textEn": "Hydrogen",
-        "textGu": "હાઇડ્રોોજન"
+        "textGu": "હાઇડ્રોજન"
       }
     ],
     "correctOptionIndex": 3,
@@ -11568,7 +11568,7 @@
     "subject": "TT",
     "qid": "452",
     "questionEn": "Which gas is suitable for welding of carbon steel and titanium by plasma arc welding process?",
-    "questionGu": "પ્લાઝ્મા આર્ક વેલ્ડીંગ પ્રક્રિયા દ્વાારા કાર્બન સ્ટીલ અને ટાઇટેનિયમના વેલ્ડીંગ માટે કઈ ગેસ યોગ્ય છે?",
+    "questionGu": "પ્લાઝ્મા આર્ક વેલ્ડીંગ પ્રક્રિયા દ્વારા કાર્બન સ્ટીલ અને ટાઇટેનિયમના વેલ્ડીંગ માટે કઈ ગેસ યોગ્ય છે?",
     "options": [
       {
         "textEn": "Helium",
@@ -11608,11 +11608,11 @@
       },
       {
         "textEn": "Ultra violet light",
-        "textGu": "અલ્ટ્રાા વાયોલેટ પ્રકાશ"
+        "textGu": "અલ્ટ્રા વાયોલેટ પ્રકાશ"
       },
       {
         "textEn": "Infrared light",
-        "textGu": "ઇન્ફ્રાારેડ પ્રકાશ"
+        "textGu": "ઇન્ફ્રારેડ પ્રકાશ"
       }
     ],
     "correctOptionIndex": 0,
@@ -11656,7 +11656,7 @@
     "options": [
       {
         "textEn": "Electrode",
-        "textGu": "ઇલેક્ટ્રોોડ"
+        "textGu": "ઇલેક્ટ્રોડ"
       },
       {
         "textEn": "Swirl ring",
@@ -11708,15 +11708,15 @@
     "subject": "TT",
     "qid": "459",
     "questionEn": "Where arc is formed in transferred arc process?",
-    "questionGu": "ટ્રાાન્સફર્ડ આર્ક પ્રક્રિયામાં ચાપ ક્યાંાં બને છે?",
+    "questionGu": "ટ્રાન્સફર્ડ આર્ક પ્રક્રિયામાં ચાપ ક્યાંાં બને છે?",
     "options": [
       {
         "textEn": "Electrode and Water cooled nozzle",
-        "textGu": "ઇલેક્ટ્રોોડ અને વોટર કૂલ્ડ નોઝલ"
+        "textGu": "ઇલેક્ટ્રોડ અને વોટર કૂલ્ડ નોઝલ"
       },
       {
         "textEn": "Electrode and Workpiece",
-        "textGu": "ઇલેક્ટ્રોોડ અને વર્કપીસ"
+        "textGu": "ઇલેક્ટ્રોડ અને વર્કપીસ"
       },
       {
         "textEn": "Water cooled nozzle and Plenum chamber",
@@ -11904,7 +11904,7 @@
     "subject": "TT",
     "qid": "468",
     "questionEn": "What is the wear caused by liquids or gases striking metal parts at high speed?",
-    "questionGu": "હાઇ સ્પીડ પર ધાતુના ભાગોને હરાવીને પ્રવાહી અથવા ગેસ દ્વાારા પહેરવામાં આવતી વસ્ત્રોો શું છે?",
+    "questionGu": "હાઇ સ્પીડ પર ધાતુના ભાગોને હરાવીને પ્રવાહી અથવા ગેસ દ્વારા પહેરવામાં આવતી વસ્ત્રો શું છે?",
     "options": [
       {
         "textEn": "Friction",
@@ -11932,11 +11932,11 @@
     "subject": "TT",
     "qid": "469",
     "questionEn": "What is the process to paint with particles by electro static charging?",
-    "questionGu": "ઇલેક્ટ્રોો સ્ટેટિક ચાર્જિંગ દ્વાારા કણો વડે રંગ કરવાની પ્રક્રિયા શું છે?",
+    "questionGu": "ઇલેક્ટ્રો સ્ટેટિક ચાર્જિંગ દ્વારા કણો વડે રંગ કરવાની પ્રક્રિયા શું છે?",
     "options": [
       {
         "textEn": "Electro plating",
-        "textGu": "ઇલેક્ટ્રોોપ્લેટિંગ"
+        "textGu": "ઇલેક્ટ્રોપ્લેટિંગ"
       },
       {
         "textEn": "Metal",
@@ -12080,7 +12080,7 @@
       },
       {
         "textEn": "Source",
-        "textGu": "સ્ત્રોોત"
+        "textGu": "સ્ત્રોત"
       },
       {
         "textEn": "Evaporated material",
@@ -12496,11 +12496,11 @@
     "options": [
       {
         "textEn": "Evaporated material",
-        "textGu": "બાષ્પીભવન સામગ્રીી"
+        "textGu": "બાષ્પીભવન સામગ્રી"
       },
       {
         "textEn": "Source",
-        "textGu": "સ્ત્રોોત"
+        "textGu": "સ્ત્રોત"
       },
       {
         "textEn": "Vacuum evaporation chamber",
@@ -12524,7 +12524,7 @@
     "options": [
       {
         "textEn": "Electrostatic spray gun",
-        "textGu": "ઇલેક્ટ્રોોસ્ટેટિક સ્પ્રે ગન"
+        "textGu": "ઇલેક્ટ્રોસ્ટેટિક સ્પ્રે ગન"
       },
       {
         "textEn": "Metal spray gun",
@@ -12552,19 +12552,19 @@
     "options": [
       {
         "textEn": "To improve ductility of material",
-        "textGu": "સામગ્રીીની લવચીકતા સુધારવા માટે"
+        "textGu": "સામગ્રીની લવચીકતા સુધારવા માટે"
       },
       {
         "textEn": "To improve conductivity of material",
-        "textGu": "સામગ્રીીની વાહકતા સુધારવા માટે"
+        "textGu": "સામગ્રીની વાહકતા સુધારવા માટે"
       },
       {
         "textEn": "To improve strength of material",
-        "textGu": "સામગ્રીીની મજબૂતાઈ સુધારવા માટે"
+        "textGu": "સામગ્રીની મજબૂતાઈ સુધારવા માટે"
       },
       {
         "textEn": "To improve the resistance of the material against the corrosion",
-        "textGu": "કાટ સામે સામગ્રીીના પ્રતિકારને સુધારવા માટે"
+        "textGu": "કાટ સામે સામગ્રીના પ્રતિકારને સુધારવા માટે"
       }
     ],
     "correctOptionIndex": 3,
@@ -12576,7 +12576,7 @@
     "subject": "TT",
     "qid": "492",
     "questionEn": "Which is the process to paint with particles by electrostatic charging?",
-    "questionGu": "ઈલેક્ટ્રોોસ્ટેટિક ચાર્જિંગ દ્વાારા કણો સાથે રંગ કરવાની પ્રક્રિયા કઈ છે?",
+    "questionGu": "ઈલેક્ટ્રોસ્ટેટિક ચાર્જિંગ દ્વારા કણો સાથે રંગ કરવાની પ્રક્રિયા કઈ છે?",
     "options": [
       {
         "textEn": "Thermal spraying",
@@ -12584,7 +12584,7 @@
       },
       {
         "textEn": "Electro plating",
-        "textGu": "ઇલેક્ટ્રોો પ્લેટિંગ"
+        "textGu": "ઇલેક્ટ્રો પ્લેટિંગ"
       },
       {
         "textEn": "Powder coating",
@@ -12704,7 +12704,7 @@
       },
       {
         "textEn": "Electrodes",
-        "textGu": "ઇલેક્ટ્રોોડ્સ"
+        "textGu": "ઇલેક્ટ્રોડ્સ"
       }
     ],
     "correctOptionIndex": 1,
@@ -12772,7 +12772,7 @@
     "subject": "TT",
     "qid": "499",
     "questionEn": "Which electrodes are used to server Abrasion - Resistance for hard facing in MMAW process?",
-    "questionGu": "MMAW પ્રક્રિયામાં હાર્ડ ફેસિંગ માટે ઘર્ષણ - પ્રતિકારને સર્વ કરવા માટે કયા ઇલેક્ટ્રોોડનો ઉપયોગ થાય છે?",
+    "questionGu": "MMAW પ્રક્રિયામાં હાર્ડ ફેસિંગ માટે ઘર્ષણ - પ્રતિકારને સર્વ કરવા માટે કયા ઇલેક્ટ્રોડનો ઉપયોગ થાય છે?",
     "options": [
       {
         "textEn": "Cast iron",
@@ -12784,7 +12784,7 @@
       },
       {
         "textEn": "Chromium and Tungsten carbide",
-        "textGu": "ક્રોોમિયમ અને ટંગસ્ટન કાર્બાઇડ"
+        "textGu": "ક્રોમિયમ અને ટંગસ્ટન કાર્બાઇડ"
       },
       {
         "textEn": "Mild steel",

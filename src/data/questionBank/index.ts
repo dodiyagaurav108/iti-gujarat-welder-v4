@@ -296,6 +296,7 @@ function computeBankContentHash(questions: Question[]): string {
   for (const q of questions) {
     feed(q.uid);
     feed(`:${q.correctOptionIndex}:`);
+    feed(`${q.questionEn}|${q.questionGu}|`);
     for (const opt of q.options) {
       feed(`${opt.id || ''}|${opt.textEn}|${opt.textGu}|${opt.imageKey || ''};`);
     }

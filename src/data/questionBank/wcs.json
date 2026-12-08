@@ -16,7 +16,7 @@
       },
       {
         "textEn": "Metric and International",
-        "textGu": "મેટ્રિક અને આંતરરાષ્ટ્રીીય"
+        "textGu": "મેટ્રિક અને આંતરરાષ્ટ્રીય"
       },
       {
         "textEn": "British and Metric",
@@ -76,7 +76,7 @@
       },
       {
         "textEn": "Micron",
-        "textGu": "માઇક્રોોન"
+        "textGu": "માઇક્રોન"
       }
     ],
     "correctOptionIndex": 2,
@@ -228,7 +228,7 @@
     "subject": "WCS",
     "qid": "509",
     "questionEn": "Which property of a metal possessed by it melts when heat is applied?",
-    "questionGu": "જ્યાારે ગરમી લાગુ પડે છે ત્યારે ધાતુની કઇ સંપત્તિ ઓગળે છે?",
+    "questionGu": "જ્યારે ગરમી લાગુ પડે છે ત્યારે ધાતુની કઇ સંપત્તિ ઓગળે છે?",
     "options": [
       {
         "textEn": "Malleability",
@@ -452,7 +452,7 @@
     "subject": "WCS",
     "qid": "517",
     "questionEn": "What is the flow of electrons in any conductor?",
-    "questionGu": "કોઈપણ કંડક્ટરમાં ઇલેક્ટ્રોોનનો પ્રવાહ શું છે?",
+    "questionGu": "કોઈપણ કંડક્ટરમાં ઇલેક્ટ્રોનનો પ્રવાહ શું છે?",
     "options": [
       {
         "textEn": "Current",

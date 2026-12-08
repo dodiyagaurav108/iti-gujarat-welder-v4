@@ -4,7 +4,7 @@
     "subject": "ED",
     "qid": "521",
     "questionEn": "Identify the conventional symbol of material?",
-    "questionGu": "સામગ્રીીના પરંપરાગત પ્રતીકને ઓળખો?",
+    "questionGu": "સામગ્રીના પરંપરાગત પ્રતીકને ઓળખો?",
     "options": [
       {
         "textEn": "Asbestos",
@@ -36,7 +36,7 @@
     "subject": "ED",
     "qid": "522",
     "questionEn": "Identify the conventional symbol of material?",
-    "questionGu": "સામગ્રીીના પરંપરાગત પ્રતીકને ઓળખો?",
+    "questionGu": "સામગ્રીના પરંપરાગત પ્રતીકને ઓળખો?",
     "options": [
       {
         "textEn": "Glass",
@@ -84,7 +84,7 @@
       },
       {
         "textEn": "French curve",
-        "textGu": "ફ્રેેન્ચ વળાંક"
+        "textGu": "ફ્રેન્ચ વળાંક"
       }
     ],
     "correctOptionIndex": 2,
@@ -192,7 +192,7 @@
     "subject": "ED",
     "qid": "527",
     "questionEn": "Identify the conventional symbol of material?",
-    "questionGu": "સામગ્રીીના પરંપરાગત પ્રતીકને ઓળખો?",
+    "questionGu": "સામગ્રીના પરંપરાગત પ્રતીકને ઓળખો?",
     "options": [
       {
         "textEn": "Lead",
@@ -316,7 +316,7 @@
     "subject": "ED",
     "qid": "531",
     "questionEn": "Which drawing dimension is correct as per IS standard?",
-    "questionGu": "IS સ્ટાન્ડર્ડ મુજબ કયું ડ્રોોઇંગ પરિમાણ સાચું છે?",
+    "questionGu": "IS સ્ટાન્ડર્ડ મુજબ કયું ડ્રોઇંગ પરિમાણ સાચું છે?",
     "options": [
       {
         "textEn": "A",
@@ -416,7 +416,7 @@
     "options": [
       {
         "textEn": "Cross pein hammer",
-        "textGu": "ક્રોોસ પેઈન હેમર"
+        "textGu": "ક્રોસ પેઈન હેમર"
       },
       {
         "textEn": "Ball pein hammer",
@@ -488,7 +488,7 @@
       },
       {
         "textEn": "Cross pein hammer",
-        "textGu": "ક્રોોસ પેઈન હેમર"
+        "textGu": "ક્રોસ પેઈન હેમર"
       },
       {
         "textEn": "Ball pein hammer",
@@ -572,7 +572,7 @@
     "subject": "ED",
     "qid": "539",
     "questionEn": "Which drawing dimension is correct as per standard drawing practice?",
-    "questionGu": "સ્ટાન્ડર્ડ ડ્રોોઈંગ પ્રેક્ટિસ મુજબ કયું ડ્રોોઈંગ પરિમાણ સાચું છે?",
+    "questionGu": "સ્ટાન્ડર્ડ ડ્રોઈંગ પ્રેક્ટિસ મુજબ કયું ડ્રોઈંગ પરિમાણ સાચું છે?",
     "options": [
       {
         "textEn": "A",
@@ -604,7 +604,7 @@
     "subject": "ED",
     "qid": "540",
     "questionEn": "Which single stroke inclined letter 'A' is correct as per IS standard?",
-    "questionGu": "કયો સિંગલ સ્ટ્રોોક વાળો અક્ષર 'A' IS ધોરણ મુજબ સાચો છે?",
+    "questionGu": "કયો સિંગલ સ્ટ્રોક વાળો અક્ષર 'A' IS ધોરણ મુજબ સાચો છે?",
     "options": [
       {
         "textEn": "A",
